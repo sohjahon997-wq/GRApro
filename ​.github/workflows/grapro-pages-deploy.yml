@@ -1,0 +1,52 @@
+name: GRApro Build and Pages Deploy
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "grapro-pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare site
+        shell: bash
+        run: |
+          set -euo pipefail
+          OUT="$RUNNER_TEMP/site"
+          rm -rf "$OUT"
+          mkdir -p "$OUT"
+
+          if [[ -f "GRApro_FINAL_BUNDLE_16.2.0.zip" ]]; then
+            python -c 'import sys, zipfile; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])' "GRApro_FINAL_BUNDLE_16.2.0.zip" "$OUT"
+          else
+            cp -r . "$OUT"
+          fi
+
+          rm -rf "$OUT/.git" "$OUT/.github" "$OUT/node_modules" "$OUT/server"
+          echo "OUT=$OUT" >> "$GITHUB_ENV"
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ env.OUT }}
+
+      - name: Deploy to Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
