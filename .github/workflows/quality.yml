@@ -1,0 +1,195 @@
+
+name: GRApro CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: grapro-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Quality checks and production build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Verify GRApro source files are in repository root
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          required_files=(
+            "index.html"
+            "GRApro_FINAL.html"
+            "config.js"
+            "manifest.webmanifest"
+            "sw.js"
+            "privacy.html"
+            "assets/app.js"
+            "assets/app.css"
+            "data/content.js"
+            "server/package.json"
+            "server/index.js"
+            "server/Dockerfile"
+            "qa/runtime-logic-test.js"
+            "qa/audit-release.py"
+            "tools/build_release.py"
+            "docker-compose.yml"
+            "Caddyfile"
+            ".gitignore"
+            ".github/workflows/quality.yml"
+          )
+
+          missing=()
+
+          for file in "${required_files[@]}"; do
+            if [[ ! -f "$file" ]]; then
+              missing+=("$file")
+            fi
+          done
+
+          if (( ${#missing[@]} > 0 )); then
+            echo "::error title=GRApro source files missing::The GRApro ZIP contents are not extracted into the repository root."
+
+            printf 'Missing required file: %s\n' "${missing[@]}"
+
+            echo "Required action: extract GRApro_FINAL_BUNDLE_16.2.0.zip on your computer, then upload ALL extracted files and folders to the repository root. Do not upload only the ZIP file."
+
+            exit 1
+          fi
+
+          if [[ -f ".env" || -f "server/.env" ]]; then
+            echo "::error title=Secret file detected::Remove .env and server/.env from GitHub. Keep real secrets only in the deployment environment."
+            exit 1
+          fi
+
+          echo "GRApro 16.2.0 source tree verified."
+
+      - name: Install backend dependencies
+        working-directory: server
+        run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+
+      - name: Check backend server
+        working-directory: server
+        run: npm run check
+
+      - name: Check JavaScript syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --check config.js
+          node --check assets/app.js
+          node --check data/content.js
+          node --check server/index.js
+          node --check sw.js
+          node --check qa/runtime-logic-test.js
+
+      - name: Run learner logic and render tests
+        run: node qa/runtime-logic-test.js
+
+      - name: Run static, content and release audit
+        run: python qa/audit-release.py
+
+      - name: Build release ZIP and standalone HTML
+        run: python tools/build_release.py
+
+      - name: Verify release outputs and SHA-256
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/GRApro_FINAL_BUNDLE.zip
+          test -s dist/GRApro_FINAL_BUNDLE.sha256
+          test -s dist/GRApro_FINAL.html
+
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          import zipfile
+
+          archive = Path("dist/GRApro_FINAL_BUNDLE.zip")
+
+          with zipfile.ZipFile(archive) as zf:
+              bad = zf.testzip()
+
+              if bad:
+                  raise SystemExit(f"ZIP CRC error: {bad}")
+
+              names = set(zf.namelist())
+
+              required = {
+                  "index.html",
+                  "GRApro_FINAL.html",
+                  "server/index.js",
+                  "server/Dockerfile",
+                  "privacy.html",
+                  "icons/icon-192.png",
+                  "icons/icon-512.png",
+                  ".gitignore",
+              }
+
+              missing = sorted(required - names)
+
+              if missing:
+                  raise SystemExit(
+                      f"Release ZIP missing files: {missing}"
+                  )
+
+          checksum_file = Path(
+              "dist/GRApro_FINAL_BUNDLE.sha256"
+          )
+
+          expected = checksum_file.read_text(
+              encoding="utf-8"
+          ).split()[0]
+
+          actual = hashlib.sha256(
+              archive.read_bytes()
+          ).hexdigest()
+
+          if expected != actual:
+              raise SystemExit("Release ZIP SHA-256 mismatch")
+
+          print(
+              f"Release ZIP verified: {len(names)} files; SHA-256 OK"
+          )
+          PY
+
+      - name: Build production Docker image
+        run: docker build --pull --file server/Dockerfile --tag grapro-ci:${{ github.sha }} .
+
+      - name: Upload verified release artifacts
+        if: success()
+        uses: actions/upload-artifact@v7
+        with:
+          name: GRApro-16.2.0-release-${{ github.run_number }}-${{ github.run_attempt }}
+          path: |
+            dist/GRApro_FINAL_BUNDLE.zip
+            dist/GRApro_FINAL_BUNDLE.sha256
+            dist/GRApro_FINAL.html
+            qa/validation-report.json
+            qa/runtime-logic-report.json
+            qa/release-manifest.json
+            qa/checksums.sha256
+          if-no-files-found: error
+          retention-days: 14
