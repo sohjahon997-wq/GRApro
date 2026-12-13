@@ -1,0 +1,99 @@
+
+name: GRApro CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: GRApro tests and release
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Extract GRApro ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          ZIP="$GITHUB_WORKSPACE/GRApro_FINAL_BUNDLE_16.2.0.zip"
+          SRC="$RUNNER_TEMP/grapro-source"
+
+          if [[ ! -f "$ZIP" ]]; then
+            echo "::error::Upload GRApro_FINAL_BUNDLE_16.2.0.zip to the repository root."
+            exit 1
+          fi
+
+          rm -rf "$SRC"
+          mkdir -p "$SRC"
+
+          python - "$ZIP" "$SRC" <<'PY'
+          import sys, zipfile
+          from pathlib import PurePosixPath
+
+          archive, destination = sys.argv[1:]
+          with zipfile.ZipFile(archive) as z:
+              bad = z.testzip()
+              if bad:
+                  raise SystemExit(f"Corrupt ZIP entry: {bad}")
+              for item in z.infolist():
+                  path = PurePosixPath(item.filename)
+                  if path.is_absolute() or ".." in path.parts:
+                      raise SystemExit(f"Unsafe ZIP path: {item.filename}")
+              z.extractall(destination)
+          PY
+
+          for file in index.html assets/app.js data/content.js server/package.json server/index.js qa/runtime-logic-test.js qa/audit-release.py tools/build_release.py; do
+            if [[ ! -f "$SRC/$file" ]]; then
+              echo "::error::ZIP is missing: $file"
+              exit 1
+            fi
+          done
+
+          echo "GRAPO_DIR=$SRC" >> "$GITHUB_ENV"
+
+      - name: Check JavaScript
+        run: |
+          cd "$GRAPO_DIR"
+          for file in config.js assets/app.js data/content.js server/index.js sw.js qa/runtime-logic-test.js; do
+            node --check "$file"
+          done
+
+      - name: Run GRApro tests
+        run: |
+          cd "$GRAPO_DIR"
+          node qa/runtime-logic-test.js
+          python qa/audit-release.py
+
+      - name: Build release ZIP
+        run: |
+          cd "$GRAPO_DIR"
+          python tools/build_release.py
+          test -s dist/GRApro_FINAL_BUNDLE.zip
+          test -s dist/GRApro_FINAL_BUNDLE.sha256
+          test -s dist/GRApro_FINAL.html
+
+      - name: Upload release files
+        uses: actions/upload-artifact@v7
+        with:
+          name: GRApro-16.2.0-release
+          path: |
+            ${{ runner.temp }}/grapro-source/dist/GRApro_FINAL_BUNDLE.zip
+            ${{ runner.temp }}/grapro-source/dist/GRApro_FINAL_BUNDLE.sha256
+            ${{ runner.temp }}/grapro-source/dist/GRApro_FINAL.html
+          if-no-files-found: error
+          retention-days: 14
