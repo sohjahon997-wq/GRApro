@@ -1,0 +1,408 @@
+{
+  "source": "Destination B2: Grammar & Vocabulary with Answer Key, Malcolm Mann and Steve Taylore-Knowles",
+  "grammar_vocabulary_pairs": [
+    {
+      "id": "GP-01",
+      "destination_grammar_unit": 1,
+      "grammar_title_en": "Present time",
+      "grammar_title_uz": "Hozirgi zamon",
+      "grammar_printed_page": 6,
+      "paired_vocabulary_unit": 2,
+      "vocabulary_title_en": "Travel and transport",
+      "vocabulary_title_uz": "Sayohat va transport",
+      "vocabulary_printed_page": 12,
+      "review_printed_page": 16,
+      "bridge_strands": [
+        "F02",
+        "F05"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-02",
+      "destination_grammar_unit": 3,
+      "grammar_title_en": "Past time",
+      "grammar_title_uz": "O‘tgan zamon",
+      "grammar_printed_page": 18,
+      "paired_vocabulary_unit": 4,
+      "vocabulary_title_en": "Hobbies, sport and games",
+      "vocabulary_title_uz": "Qiziqishlar, sport va o‘yinlar",
+      "vocabulary_printed_page": 24,
+      "review_printed_page": 28,
+      "bridge_strands": [
+        "F03"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-03",
+      "destination_grammar_unit": 5,
+      "grammar_title_en": "Future time / time clauses / prepositions of time and place",
+      "grammar_title_uz": "Kelasi zamon / vaqt ergash gaplari / vaqt va joy predloglari",
+      "grammar_printed_page": 30,
+      "paired_vocabulary_unit": 6,
+      "vocabulary_title_en": "Science and technology",
+      "vocabulary_title_uz": "Fan va texnologiya",
+      "vocabulary_printed_page": 36,
+      "review_printed_page": 40,
+      "bridge_strands": [
+        "F04",
+        "F14"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-04",
+      "destination_grammar_unit": 7,
+      "grammar_title_en": "Articles / countable and uncountable nouns / quantifiers",
+      "grammar_title_uz": "Artikllar / sanaladigan va sanalmaydigan otlar / miqdor",
+      "grammar_printed_page": 42,
+      "paired_vocabulary_unit": 8,
+      "vocabulary_title_en": "The media",
+      "vocabulary_title_uz": "Ommaviy axborot vositalari",
+      "vocabulary_printed_page": 48,
+      "review_printed_page": 52,
+      "bridge_strands": [
+        "F10",
+        "F11"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-05",
+      "destination_grammar_unit": 9,
+      "grammar_title_en": "Conditionals: zero, first, second, third, mixed, inverted; unless, in case, as/so long as, provided that",
+      "grammar_title_uz": "Shart gaplar: zero, first, second, third, mixed, inversion; unless, in case, as/so long as, provided that",
+      "grammar_printed_page": 54,
+      "paired_vocabulary_unit": 10,
+      "vocabulary_title_en": "People and society",
+      "vocabulary_title_uz": "Odamlar va jamiyat",
+      "vocabulary_printed_page": 60,
+      "review_printed_page": 64,
+      "bridge_strands": [
+        "F03",
+        "F07",
+        "F18"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-06",
+      "destination_grammar_unit": 11,
+      "grammar_title_en": "Comparatives and superlatives / so, such, enough, too",
+      "grammar_title_uz": "Qiyosiy va orttirma darajalar / so, such, enough, too",
+      "grammar_printed_page": 66,
+      "paired_vocabulary_unit": 12,
+      "vocabulary_title_en": "The law and crime",
+      "vocabulary_title_uz": "Qonun va jinoyat",
+      "vocabulary_printed_page": 72,
+      "review_printed_page": 76,
+      "bridge_strands": [
+        "F13"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-07",
+      "destination_grammar_unit": 13,
+      "grammar_title_en": "Modals: ability, permission, advice, criticism, obligation, necessity and degrees of certainty",
+      "grammar_title_uz": "Modallar: qobiliyat, ruxsat, maslahat, tanqid, majburiyat, zarurat va ishonch darajalari",
+      "grammar_printed_page": 78,
+      "paired_vocabulary_unit": 14,
+      "vocabulary_title_en": "Health and fitness",
+      "vocabulary_title_uz": "Salomatlik va jismoniy faollik",
+      "vocabulary_printed_page": 84,
+      "review_printed_page": 88,
+      "bridge_strands": [
+        "F07"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-08",
+      "destination_grammar_unit": 15,
+      "grammar_title_en": "The passive / the causative / direct and indirect objects",
+      "grammar_title_uz": "Passive / causative / bevosita va bilvosita to‘ldiruvchilar",
+      "grammar_printed_page": 94,
+      "paired_vocabulary_unit": 16,
+      "vocabulary_title_en": "Food and drink",
+      "vocabulary_title_uz": "Oziq-ovqat va ichimlik",
+      "vocabulary_printed_page": 100,
+      "review_printed_page": 104,
+      "bridge_strands": [
+        "F01",
+        "F08"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-09",
+      "destination_grammar_unit": 17,
+      "grammar_title_en": "-ing form or infinitive / prefer, would rather, had better / infinitives of purpose",
+      "grammar_title_uz": "-ing yoki infinitive / prefer, would rather, had better / maqsad infinitivi",
+      "grammar_printed_page": 106,
+      "paired_vocabulary_unit": 18,
+      "vocabulary_title_en": "Education and learning",
+      "vocabulary_title_uz": "Ta’lim va o‘rganish",
+      "vocabulary_printed_page": 112,
+      "review_printed_page": 116,
+      "bridge_strands": [
+        "F07",
+        "F09",
+        "F15"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit. The multi-word-verb foundation checkpoint is placed here because it supports the module’s verb-pattern awareness and the vocabulary strand."
+    },
+    {
+      "id": "GP-10",
+      "destination_grammar_unit": 19,
+      "grammar_title_en": "Questions / question tags / indirect questions",
+      "grammar_title_uz": "Savollar / question tags / bilvosita savollar",
+      "grammar_printed_page": 118,
+      "paired_vocabulary_unit": 20,
+      "vocabulary_title_en": "Weather and the environment",
+      "vocabulary_title_uz": "Ob-havo va atrof-muhit",
+      "vocabulary_printed_page": 124,
+      "review_printed_page": 128,
+      "bridge_strands": [
+        "F05",
+        "F06"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-11",
+      "destination_grammar_unit": 21,
+      "grammar_title_en": "Reported speech / reported questions / reporting verbs",
+      "grammar_title_uz": "Reported speech / reported questions / reporting verbs",
+      "grammar_printed_page": 130,
+      "paired_vocabulary_unit": 22,
+      "vocabulary_title_en": "Money and shopping",
+      "vocabulary_title_uz": "Pul va xarid",
+      "vocabulary_printed_page": 136,
+      "review_printed_page": 140,
+      "bridge_strands": [
+        "F06",
+        "F16"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-12",
+      "destination_grammar_unit": 23,
+      "grammar_title_en": "Relative clauses / participles",
+      "grammar_title_uz": "Relative clauses / participle shakllari",
+      "grammar_printed_page": 142,
+      "paired_vocabulary_unit": 24,
+      "vocabulary_title_en": "Entertainment",
+      "vocabulary_title_uz": "Ko‘ngilochar soha",
+      "vocabulary_printed_page": 148,
+      "review_printed_page": 152,
+      "bridge_strands": [
+        "F09",
+        "F17"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-13",
+      "destination_grammar_unit": 25,
+      "grammar_title_en": "Unreal past / wishes / contrast",
+      "grammar_title_uz": "Unreal past / wish / qarama-qarshilik",
+      "grammar_printed_page": 154,
+      "paired_vocabulary_unit": 26,
+      "vocabulary_title_en": "Fashion and design",
+      "vocabulary_title_uz": "Moda va dizayn",
+      "vocabulary_printed_page": 160,
+      "review_printed_page": 164,
+      "bridge_strands": [
+        "F03",
+        "F18"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    },
+    {
+      "id": "GP-14",
+      "destination_grammar_unit": 27,
+      "grammar_title_en": "Inversions / possessives",
+      "grammar_title_uz": "Inversion / egalik shakllari",
+      "grammar_printed_page": 166,
+      "paired_vocabulary_unit": 28,
+      "vocabulary_title_en": "Work and business",
+      "vocabulary_title_uz": "Ish va biznes",
+      "vocabulary_printed_page": 172,
+      "review_printed_page": 176,
+      "bridge_strands": [
+        "F06",
+        "F11",
+        "F12",
+        "F18"
+      ],
+      "learning_relationship": "Complete or retrieve only the prerequisite strands indicated by diagnostic evidence; then work through this Destination B2 grammar module and its paired vocabulary unit."
+    }
+  ],
+  "reviews": [
+    {
+      "review": 1,
+      "units": [
+        1,
+        2
+      ],
+      "printed_page": 16
+    },
+    {
+      "review": 2,
+      "units": [
+        3,
+        4
+      ],
+      "printed_page": 28
+    },
+    {
+      "review": 3,
+      "units": [
+        5,
+        6
+      ],
+      "printed_page": 40
+    },
+    {
+      "review": 4,
+      "units": [
+        7,
+        8
+      ],
+      "printed_page": 52
+    },
+    {
+      "review": 5,
+      "units": [
+        9,
+        10
+      ],
+      "printed_page": 64
+    },
+    {
+      "review": 6,
+      "units": [
+        11,
+        12
+      ],
+      "printed_page": 76
+    },
+    {
+      "review": 7,
+      "units": [
+        13,
+        14
+      ],
+      "printed_page": 88
+    },
+    {
+      "review": 8,
+      "units": [
+        15,
+        16
+      ],
+      "printed_page": 104
+    },
+    {
+      "review": 9,
+      "units": [
+        17,
+        18
+      ],
+      "printed_page": 116
+    },
+    {
+      "review": 10,
+      "units": [
+        19,
+        20
+      ],
+      "printed_page": 128
+    },
+    {
+      "review": 11,
+      "units": [
+        21,
+        22
+      ],
+      "printed_page": 140
+    },
+    {
+      "review": 12,
+      "units": [
+        23,
+        24
+      ],
+      "printed_page": 152
+    },
+    {
+      "review": 13,
+      "units": [
+        25,
+        26
+      ],
+      "printed_page": 164
+    },
+    {
+      "review": 14,
+      "units": [
+        27,
+        28
+      ],
+      "printed_page": 176
+    }
+  ],
+  "progress_tests": [
+    {
+      "title": "Progress Test 1",
+      "units": "1–14",
+      "printed_page": 90
+    },
+    {
+      "title": "Progress Test 2",
+      "units": "15–28",
+      "printed_page": 178
+    }
+  ],
+  "reference_section": [
+    {
+      "title": "Irregular verbs",
+      "printed_page": 182
+    },
+    {
+      "title": "Verbs + infinitive/-ing patterns with meaning changes",
+      "printed_page": 184
+    },
+    {
+      "title": "Reporting verb patterns",
+      "printed_page": 185
+    },
+    {
+      "title": "Glossary",
+      "printed_page": 186
+    },
+    {
+      "title": "Phrasal verbs database",
+      "printed_page": 198
+    },
+    {
+      "title": "Phrases and collocations database",
+      "printed_page": 203
+    },
+    {
+      "title": "Word patterns database",
+      "printed_page": 208
+    },
+    {
+      "title": "Word formation database",
+      "printed_page": 210
+    },
+    {
+      "title": "US English vs UK English: vocabulary and spelling",
+      "printed_page": 212
+    }
+  ]
+}

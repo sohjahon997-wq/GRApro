@@ -1,0 +1,1239 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-10",
+  "order": 10,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "Questions and question forms",
+  "title_uz": "Savol shakllari",
+  "vocabulary_topic_en": "Weather and the environment",
+  "vocabulary_topic_uz": "Ob-havo va atrof-muhit",
+  "grammar_scope": "Questions; question tags; indirect questions.",
+  "grammar_scope_uz": "Savol shakllari; question tags; indirect questions.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "OPG Units 1–3 sentence structure; Units 31–43; present/past/future auxiliaries.",
+  "opg_cross_reference": "Units 31–43, especially auxiliaries, wh-questions, tags, negatives and short answers.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 19,
+      "printed_grammar_page": 118,
+      "pdf_page_range": [
+        120,
+        121
+      ],
+      "scope_basis": "Questions; question tags; indirect questions."
+    },
+    "paired_vocabulary": {
+      "unit": 20,
+      "printed_page": 124
+    },
+    "review": "Review 10 — Units 19–20 (book p.128)",
+    "review_printed_page": 128,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Units 31–43, especially auxiliaries, wh-questions, tags, negatives and short answers."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Direct questions and auxiliary choice",
+      "title_uz": "To‘g‘ri savollar va yordamchi fe’l",
+      "core_en": "Most questions require an auxiliary before the subject. The auxiliary reflects tense, aspect or modality.",
+      "core_uz": "Ko‘p savollarda yordamchi fe’l egadan oldin keladi. U zamon, aspekt yoki modal ma’noni ko‘rsatadi.",
+      "form": "Auxiliary + subject + main verb; wh-word + auxiliary + subject + verb. Be and modal verbs invert directly.",
+      "meaning_en": "The question word identifies the missing information. Subject questions behave differently because the question word itself is the subject.",
+      "meaning_uz": "Savol so‘zi qaysi bo‘lak o‘rnida kelayotganini aniqlang. Ega haqida so‘ralganda tuzilish object haqida so‘raladigan savoldan farq qiladi.",
+      "use_en": "Identify the subject first. If who/what asks about the subject, do not add do-support unnecessarily.",
+      "use_uz": "Avval gap egasini aniqlang. Who/what egani so‘rasa, ortiqcha do/does/did yordamchisini qo‘shmang.",
+      "contrast_en": "“Who approved the plan?” (subject question) versus “Who did the team consult?” (object question).",
+      "contrast_uz": "“Who approved the plan?” — ega haqida. “Who did the team consult?” — object haqida.",
+      "examples": [
+        {
+          "en": "Which route did the committee select?",
+          "uz": "Qo‘mita qaysi yo‘nalishni tanladi?",
+          "note": "Object question with did."
+        },
+        {
+          "en": "Who organised the consultation?",
+          "uz": "Maslahatlashuvni kim tashkil qildi?",
+          "note": "Subject question."
+        }
+      ],
+      "watch_en": "Do not use the same question pattern for subject and object questions.",
+      "watch_uz": "Ega haqida va to‘ldiruvchi haqida berilgan savollarda bir xil qolipni ishlatmang.",
+      "id": "GP-10-L01",
+      "order": 1,
+      "form_uz": "Wh-word noma’lum ma’lumotni bildiradi. Subject question’da who/what gapning egasi bo‘lgani uchun odatda do-support kerak bo‘lmaydi."
+    },
+    {
+      "title_en": "Indirect questions",
+      "title_uz": "Bilvosita savollar",
+      "core_en": "Indirect questions make enquiries more polite or less direct. The embedded question uses statement word order.",
+      "core_uz": "Bilvosita savollar murojaatni muloyimroq yoki bilvosita qiladi. Ichki savolda odatiy darak gap tartibi ishlatiladi.",
+      "form": "Introductory phrase + question word/if/whether + subject + verb. Do not invert the embedded clause.",
+      "meaning_en": "The whole sentence may be a question, but the embedded clause is not formed like a direct question.",
+      "meaning_uz": "Bilvosita savol odobli yoki murakkabroq savol berish usuli bo‘lishi mumkin. Ichki bo‘lakda direct question inversion ishlatilmaydi.",
+      "use_en": "Use whether/if for yes-no information and a wh-word for specific information.",
+      "use_uz": "Yes/no ma’lumot uchun if/whether; aniq ma’lumot uchun wh-word ishlating. Keyin subject + verb tartibini saqlang.",
+      "contrast_en": "“Could you tell me where the archive is?” not a second inversion after where.",
+      "contrast_uz": "“Could you tell me where the archive is?” — where dan keyin “is the archive” emas, “the archive is” keladi.",
+      "examples": [
+        {
+          "en": "Do you know whether the meeting has been moved?",
+          "uz": "Uchrashuv boshqa vaqtga ko‘chirilganmi, bilasizmi?",
+          "note": "Embedded yes/no question."
+        },
+        {
+          "en": "Could you explain why the figures changed?",
+          "uz": "Raqamlar nega o‘zgarganini tushuntira olasizmi?",
+          "note": "Embedded wh-question."
+        }
+      ],
+      "watch_en": "After the introductory phrase, do not keep the direct-question word order inside the clause.",
+      "watch_uz": "Kirish iborasidan keyin ichki qismda direct question tartibini saqlab qolmang.",
+      "id": "GP-10-L02",
+      "order": 2,
+      "form_uz": "Indirect question’da tashqi gap savol bo‘lsa ham, ichki clause odatdagi darak gap tartibida keladi."
+    },
+    {
+      "title_en": "Question tags and response patterns",
+      "title_uz": "Question tag va javob qoliplari",
+      "core_en": "Question tags invite confirmation, check information or show the speaker’s expectation. The tag usually reflects the main clause auxiliary and polarity.",
+      "core_uz": "Question tag tasdiq so‘rash, ma’lumotni tekshirish yoki gapiruvchining kutishini ko‘rsatish uchun ishlatiladi. Tag odatda asosiy gapning yordamchi fe’li va inkor/tasdiqiga mos keladi.",
+      "form": "Positive statement + negative tag; negative statement + positive tag. Use the matching auxiliary and pronoun. Intonation affects the speaker’s intention.",
+      "meaning_en": "A rising tag often asks a genuine question; a falling tag may expect agreement, although context matters.",
+      "meaning_uz": "Ko‘tariluvchi ohang haqiqiy savolni, pasayuvchi ohang esa tasdiq kutishni bildirishi mumkin. Biroq ohang kontekstga bog‘liq.",
+      "use_en": "Find the main verb phrase, choose its auxiliary, then replace the subject with the correct pronoun.",
+      "use_uz": "Asosiy fe’l birikmasini toping, uning yordamchi fe’lini aniqlang va subjectni mos olmosh bilan almashtiring.",
+      "contrast_en": "“The report is ready, isn’t it?” / “The figures haven’t changed, have they?”",
+      "contrast_uz": "“The report is ready, isn’t it?” / “The figures haven’t changed, have they?”",
+      "examples": [
+        {
+          "en": "You sent the final version, didn’t you?",
+          "uz": "Yakuniy versiyani yubordingiz, shundaymi?",
+          "note": "Positive statement + negative tag."
+        },
+        {
+          "en": "They aren’t joining us, are they?",
+          "uz": "Ular bizga qo‘shilmayapti, shundaymi?",
+          "note": "Negative statement + positive tag."
+        }
+      ],
+      "watch_en": "Avoid mechanically adding do to every tag. Reuse the auxiliary in the main clause where possible.",
+      "watch_uz": "Har bir tagga mexanik ravishda do qo‘shmang. Imkon bo‘lsa, asosiy gapdagi yordamchi fe’lni qayta ishlating.",
+      "id": "GP-10-L03",
+      "order": 3,
+      "form_uz": "Question tag asosiy gapning auxiliary fe’li va subject olmoshiga moslanadi; odatda darak gapdan keyin inkor tag, inkor gapdan keyin darak tag keladi."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "forecast",
+        "uz": "prognoz",
+        "definition_en": "a statement about what is likely to happen",
+        "definition_uz": "prognoz",
+        "example_en": "The forecast predicts heavy rain."
+      },
+      {
+        "term": "drought",
+        "uz": "qurg‘oqchilik",
+        "definition_en": "a long period with little or no rain",
+        "definition_uz": "qurg‘oqchilik",
+        "example_en": "The region experienced a drought."
+      },
+      {
+        "term": "emission",
+        "uz": "chiqindi gaz",
+        "definition_en": "gas released into the air",
+        "definition_uz": "chiqindi gaz",
+        "example_en": "Transport emissions are being monitored."
+      },
+      {
+        "term": "biodiversity",
+        "uz": "biologik xilma-xillik",
+        "definition_en": "the variety of living things in an area",
+        "definition_uz": "biologik xilma-xillik",
+        "example_en": "Biodiversity supports healthy ecosystems."
+      },
+      {
+        "term": "conservation",
+        "uz": "muhofaza qilish",
+        "definition_en": "protection of nature or resources",
+        "definition_uz": "muhofaza qilish",
+        "example_en": "Conservation projects need local support."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "dry up",
+        "uz": "qurib qolmoq",
+        "definition_en": "to become dry or to stop supplying something",
+        "definition_uz": "qurib qolmoq yoki ta’minot/to‘xtovsiz oqim tugamoq",
+        "example_en": "The small lake may dry up in summer."
+      },
+      {
+        "term": "die out",
+        "uz": "yo‘qolib ketmoq",
+        "definition_en": "to disappear completely over time",
+        "definition_uz": "vaqt o‘tishi bilan butunlay yo‘qolib ketmoq",
+        "example_en": "Some species are at risk of dying out."
+      },
+      {
+        "term": "cut back on",
+        "uz": "kamaytirmoq",
+        "definition_en": "to reduce the amount of money, time or resources used",
+        "definition_uz": "sarflanadigan pul, vaqt yoki resurs miqdorini kamaytirmoq",
+        "example_en": "The city plans to cut back on waste."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "weather conditions",
+        "uz": "ob-havo sharoiti",
+        "definition_en": "the state of the atmosphere at a particular time and place",
+        "definition_uz": "muayyan vaqt va joydagi ob-havo holati",
+        "example_en": "Severe weather conditions delayed the event."
+      },
+      {
+        "term": "climate change",
+        "uz": "iqlim o‘zgarishi",
+        "definition_en": "long-term changes in average weather patterns",
+        "definition_uz": "iqlimning uzoq muddatli o‘zgarishi",
+        "example_en": "The report examines the effects of climate change."
+      },
+      {
+        "term": "renewable resources",
+        "uz": "qayta tiklanuvchi resurslar",
+        "definition_en": "natural resources that can be replenished over time",
+        "definition_uz": "vaqt o‘tishi bilan tabiiy ravishda qayta tiklanadigan resurslar",
+        "example_en": "The project explores how renewable resources can reduce reliance on fossil fuels."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "be affected by + noun",
+        "uz": "…ta’sirida bo‘lmoq",
+        "definition_en": "to be influenced or changed by something",
+        "definition_uz": "biror narsa ta’sirida o‘zgarmoq yoki ta’sirlanmoq",
+        "example_en": "The valley is affected by seasonal flooding."
+      },
+      {
+        "term": "ask about + noun",
+        "uz": "…haqida so‘ramoq",
+        "definition_en": "to request information on a topic or thing",
+        "definition_uz": "mavzu yoki narsa haqida ma’lumot so‘ramoq",
+        "example_en": "Residents asked about water quality."
+      }
+    ],
+    "formation": [
+      {
+        "term": "environment → environmental → environmentally",
+        "uz": "environment / environmental / environmentally",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "Environmental data is published annually."
+      },
+      {
+        "term": "predict → prediction → predictable",
+        "uz": "predict / prediction / predictable",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The forecast was difficult to predict."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "A weather consultation",
+    "title_uz": "Ob-havo bo‘yicha maslahatlashuv",
+    "text_en": "The environmental office held a public consultation about seasonal flooding. Residents asked when the river level would be measured again and whether new warning signs would be installed. An officer explained that the next survey would begin after the heavy rain ended. The chair checked the audience’s understanding: “You have all received the information sheet, haven’t you?” One resident asked where the emergency maps were kept. Another wanted to know whether the proposed route was accessible at night. The office promised to publish answers to the remaining questions online.",
+    "tasks_en": [
+      "Identify direct and indirect questions.",
+      "Notice statement word order inside indirect questions.",
+      "Explain the polarity and auxiliary in the question tag."
+    ],
+    "tasks_uz": [
+      "Direct va indirect savollarni aniqlang.",
+      "Indirect savollarning ichida darak gap tartibi qanday saqlanishini kuzating.",
+      "Question tag’ning polarity va auxiliary qismini tushuntiring."
+    ],
+    "questions": [
+      {
+        "prompt_en": "Which is an indirect question?",
+        "prompt_uz": "Qaysi variant indirect question hisoblanadi?",
+        "options": [
+          "When will the river be measured?",
+          "Residents asked when the river would be measured.",
+          "Will the river be measured?"
+        ],
+        "correct_index": 1,
+        "feedback_en": "The reported/embedded question uses statement order.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-10-R01"
+      },
+      {
+        "prompt_en": "Why is “haven’t you?” used?",
+        "prompt_uz": "Nega “haven’t you?” question tag’i ishlatilgan?",
+        "options": [
+          "It is a negative tag after a positive statement",
+          "It asks a new wh-question",
+          "It changes the tense to future"
+        ],
+        "correct_index": 0,
+        "feedback_en": "The main clause is positive present perfect, so the tag is negative.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-10-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "Interview about local weather",
+    "title_uz": "Mahalliy ob-havo haqida intervyu",
+    "script_en": "Could you tell me whether the river level is measured every day? Residents also asked when the next public update would appear. The officer said that the new signs were being prepared. You have received the safety map, haven’t you? One visitor wanted to know where the nearest shelter was located.",
+    "tasks_en": [
+      "Find indirect questions.",
+      "Identify the question tag and its polarity."
+    ],
+    "tasks_uz": [
+      "Indirect savollarni toping.",
+      "Question tag va uning darak/inkor munosabatini aniqlang."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "Who ___ the survey?",
+      "prompt_uz": "So‘rovnomani kim o‘tkazdi?",
+      "options": [
+        "did organise",
+        "organised",
+        "does organised"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Who is the subject, so no do-support is needed.",
+      "feedback_uz": "Who gapning egasi bo‘lib turibdi; subject question’da do-support kerak emas.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-10-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Could you tell me where the office ___?",
+      "prompt_uz": "Ofis qayerda ... ayta olasizmi?",
+      "options": [
+        "is",
+        "is it",
+        "does"
+      ],
+      "correct_index": 0,
+      "feedback_en": "An indirect question uses statement word order.",
+      "feedback_uz": "Indirect question ichida subject + verb tartibi saqlanadi: the office is.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-10-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The team has finished, ___?",
+      "prompt_uz": "Jamoa tugatdi, shundaymi?",
+      "options": [
+        "has it",
+        "hasn’t it",
+        "doesn’t it"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Positive present-perfect statement takes a negative tag with has.",
+      "feedback_uz": "Present Perfect ijobiy gapga mos tag hasn’t it bo‘ladi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-10-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Do you know ___ the update is available?",
+      "prompt_uz": "Yangilanish mavjudmi, bilasizmi?",
+      "options": [
+        "is whether",
+        "whether",
+        "whether is"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Whether introduces an embedded yes/no question in statement order.",
+      "feedback_uz": "Whether ichki yes/no savolni statement word order bilan kiritadi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-10-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Which is an object question?",
+      "prompt_uz": "Qaysi biri to‘ldiruvchi haqida savol?",
+      "options": [
+        "Who approved the plan?",
+        "Who did the manager contact?",
+        "Who arrived first?"
+      ],
+      "correct_index": 1,
+      "feedback_en": "The manager is the subject; who is the object.",
+      "feedback_uz": "The manager — subject, who — object; shu sabab did yordamchisi kerak.",
+      "error_class": 0,
+      "evidence_dimension": "understanding",
+      "id": "GP-10-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "They aren’t changing the route, ___?",
+      "prompt_uz": "Ular yo‘nalishni o‘zgartirmayapti, shundaymi?",
+      "options": [
+        "are they",
+        "aren’t they",
+        "do they"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Negative statement takes a positive tag with matching auxiliary.",
+      "feedback_uz": "Inkor gapga ijobiy tag qo‘shiladi; they olmoshi va are yordamchisi mos.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-10-P06"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Interview report",
+    "title_uz": "Intervyu hisoboti",
+    "prompt_en": "Write 120–160 words reporting a short interview about local weather or the environment. Include at least two indirect questions and one question tag in the dialogue notes.",
+    "prompt_uz": "Mahalliy ob-havo yoki atrof-muhit haqida qisqa intervyuni 120–160 so‘zda bayon qiling. Kamida ikkita indirect question va suhbat qaydlarida bitta question tag ishlating.",
+    "success_criteria": [
+      "Keep statement word order in indirect questions.",
+      "Distinguish subject and object questions.",
+      "Match tags to the main clause auxiliary and polarity.",
+      "Keep reported information clear."
+    ],
+    "success_criteria_uz": [
+      "Savol so‘zi subjectmi yoki objectmi — aniqlang.",
+      "Indirect question ichida statement word order saqlang.",
+      "Question tag’ni asosiy gapdagi auxiliary va subjectga moslang.",
+      "Question tag va indirect question shakllarida rasmiylik darajasi hamda yordamchi fe’l mosligini saqlang."
+    ],
+    "word_count_min": 120,
+    "word_count_max": 160
+  },
+  "speaking_task": {
+    "title_en": "Conduct a short interview",
+    "title_uz": "Qisqa intervyu o‘tkazish",
+    "prompt_en": "Interview a partner about local weather or environmental conditions. Ask direct and indirect questions, then summarise one answer using a question tag for confirmation.",
+    "prompt_uz": "Sherigingizdan mahalliy ob-havo yoki ekologik sharoit haqida intervyu oling. To‘g‘ri va bilvosita savollar bering, so‘ng bitta javobni tasdiqlash uchun question tag ishlatib umumlashtiring.",
+    "success_criteria": [
+      "Are direct and indirect question orders distinct?",
+      "Are tags matched correctly?",
+      "Are follow-up questions relevant?"
+    ],
+    "success_criteria_uz": [
+      "Subject va object savollari farqlanganmi?",
+      "Indirect question ichida inversion yo‘qmi?",
+      "Question tag polarity va auxiliary to‘g‘rimi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Direct questions and auxiliary choice",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Direct savollar va auxiliary tanlovi"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Direct questions and auxiliary choice",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Direct savollar va auxiliary tanlovi"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Direct questions and auxiliary choice",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Direct questions and auxiliary choice. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Direct questions and auxiliary choice. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Direct savollar va auxiliary tanlovi"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "Indirect questions",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Indirect savollar"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "Indirect questions",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Indirect questions. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: Indirect questions. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Indirect savollar"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Direct questions and auxiliary choice",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Direct savollar va auxiliary tanlovi"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Direct questions and auxiliary choice",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Direct savollar va auxiliary tanlovi"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Question tags and response patterns",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Question tag va javob qoliplari"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Question tags and response patterns",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Question tag va javob qoliplari"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Question tags and response patterns",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Question tags and response patterns. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Question tags and response patterns. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Question tag va javob qoliplari"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Question tags and response patterns",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Question tags and response patterns. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Question tags and response patterns. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Question tag va javob qoliplari"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Question tags and response patterns",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Question tags and response patterns. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Question tags and response patterns. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Question tag va javob qoliplari"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Question tags and response patterns",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Question tags and response patterns. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Question tags and response patterns. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Weather and the environment in original sentences.",
+          "description_uz": "Ob-havo va atrof-muhit mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Question tag va javob qoliplari"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Direct questions and auxiliary choice",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Direct savollar va auxiliary tanlovi"
+    }
+  ],
+  "review_checkpoint": "Review 10 — Units 19–20 (book p.128)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}

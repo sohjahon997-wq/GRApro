@@ -1,0 +1,49 @@
+{
+  "id": "./index.html",
+  "name": "GRApro · B1 to B2+ Grammar Learning",
+  "short_name": "GRApro",
+  "description": "One continuous offline-first English grammar learning journey from B1 foundations through B2 to independent B2+ use.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f1",
+  "theme_color": "#1e6b4b",
+  "orientation": "portrait-primary",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today’s tasks",
+      "short_name": "Today",
+      "url": "./index.html?view=today"
+    },
+    {
+      "name": "Learning path",
+      "short_name": "Path",
+      "url": "./index.html?view=path"
+    }
+  ],
+  "version": "16.2.0"
+}

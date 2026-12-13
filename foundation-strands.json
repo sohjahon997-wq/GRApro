@@ -1,0 +1,2800 @@
+[
+  {
+    "id": "F01",
+    "title_en": "Words, clauses and objects",
+    "title_uz": "So‘z turkumlari, gap va to‘ldiruvchilar",
+    "units": [
+      1,
+      2,
+      3
+    ],
+    "unit_references": [
+      {
+        "unit": 1,
+        "title": "Word classes: nouns, verbs, adjectives, etc.",
+        "printed_page": 2
+      },
+      {
+        "unit": 2,
+        "title": "Sentence structure: subject, verb, object, etc.",
+        "printed_page": 4
+      },
+      {
+        "unit": 3,
+        "title": "Direct and indirect objects",
+        "printed_page": 6
+      }
+    ],
+    "focus_en": "A sentence is not a string of memorised word positions. Learners identify the job each word performs, locate the clause core, and see how objects complete the verb meaning.",
+    "focus_uz": "Gap yodlangan so‘z tartibigina emas. O‘quvchi so‘zning gapdagi vazifasini, gapning grammatik yadrosini va fe’l ma’nosini to‘ldiradigan objectlarni aniqlaydi.",
+    "scope_en": "Word classes; subject–verb–object; direct and indirect objects; basic clause patterns.",
+    "meaning_en": "Word class tells you a word’s function in its sentence. Sentence structure shows how the core elements relate. A direct object receives the action; an indirect object identifies the recipient or beneficiary.",
+    "meaning_uz": "So‘z turkumi so‘zning aynan shu gapdagi vazifasini bildiradi. Gap tuzilishi asosiy bo‘laklarning aloqasini ko‘rsatadi. Direct object harakat ta’sir qilgan narsani, indirect object esa qabul qiluvchini yoki manfaatdor shaxsni bildiradi.",
+    "use_en": "Do not label a word by appearance alone: the same form can do different jobs. Find the verb first, then ask who/what performs it and what completes it.",
+    "use_uz": "So‘zga faqat tashqi ko‘rinishiga qarab turkum bermang: bir shakl turli vazifada kelishi mumkin. Avval fe’lni toping, keyin kim/nima bajarayotgani va fe’l ma’nosini nima to‘ldirishini aniqlang.",
+    "examples": [
+      {
+        "en": "The editor sent the reporter a revised schedule.",
+        "uz": "Muharrir muxbirga yangilangan jadvalni yubordi.",
+        "note": "sent = verb; the reporter = recipient; a revised schedule = direct object."
+      },
+      {
+        "en": "The new timetable looks reliable.",
+        "uz": "Yangi jadval ishonchli ko‘rinadi.",
+        "note": "looks links the subject to a description; reliable is not an object."
+      }
+    ],
+    "learning_risk_en": "A learner may recognise individual words but fail to see the clause relationship. Repair by marking verb, subject and complements in meaningful examples before analysing long sentences.",
+    "learning_risk_uz": "O‘quvchi alohida so‘zlarni tanishi, ammo gap bo‘laklari munosabatini ko‘rmasligi mumkin. Tuzatish: uzun gaplarga o‘tishdan oldin mazmunli misollarda fe’l, ega va to‘ldiruvchilarni belgilash.",
+    "outcomes_en": [
+      "Identify common word classes in context.",
+      "Mark the clause core and distinguish object roles.",
+      "Explain how a change in word order affects emphasis or interpretation."
+    ],
+    "evidence_en": "The learner can map a short authentic-style sentence into functions and explain the role of each core element.",
+    "evidence_uz": "O‘quvchi qisqa kontekstli gapni grammatik vazifalarga ajratib, asosiy bo‘laklarning rolini izohlay oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 3,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "So‘z turkumlari; ega–fe’l–object; bevosita va bilvosita to‘ldiruvchilar; asosiy gap qoliplari.",
+    "prerequisites": [],
+    "next_b2_modules": [
+      "GP-08"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Keng tarqalgan so‘z turkumlarini kontekstda aniqlash.",
+      "Gapning grammatik yadrosini belgilash va object vazifalarini farqlash.",
+      "So‘z tartibi o‘zgarishi urg‘u yoki talqinga qanday ta’sir qilishini tushuntirish."
+    ],
+    "form_en": "Word class depends on its job in the clause. A basic clause can be mapped as subject + verb, with an object, complement or adverbial where required. Some verbs allow two object patterns.",
+    "form_uz": "So‘z turkumi uning gapdagi vazifasiga bog‘liq. Asosiy gap qolipi ega + fe’l bo‘lib, zaruratga qarab object, complement yoki adverbial bilan to‘ldiriladi. Ayrim fe’llar ikki xil object qolipini oladi.",
+    "contrast_en": "A word’s form does not fix its word class in every sentence; analyse its role. Objects complete verbs, while subject complements describe or identify the subject.",
+    "contrast_uz": "So‘zning shakli har bir gapda uning turkumini avtomatik belgilamaydi; vazifasini tahlil qiling. Object fe’l ma’nosini to‘ldiradi, subject complement esa egani tavsiflaydi yoki aniqlaydi.",
+    "transfer_task_en": "Write two original sentences: one with a direct and indirect object, and one with a subject complement. Label the clause roles.",
+    "transfer_task_uz": "Ikkita original gap yozing: birida direct va indirect object, ikkinchisida subject complement bo‘lsin. Gap bo‘laklarini belgilang.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F02",
+    "title_en": "Present forms and present perfect",
+    "title_uz": "Hozirgi shakllar va Present Perfect",
+    "units": [
+      4,
+      5,
+      6,
+      7,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "unit_references": [
+      {
+        "unit": 4,
+        "title": "The present continuous",
+        "printed_page": 8
+      },
+      {
+        "unit": 5,
+        "title": "The present simple",
+        "printed_page": 10
+      },
+      {
+        "unit": 6,
+        "title": "Present continuous or simple?",
+        "printed_page": 12
+      },
+      {
+        "unit": 7,
+        "title": "State verbs and action verbs",
+        "printed_page": 14
+      },
+      {
+        "unit": 11,
+        "title": "The present perfect (1)",
+        "printed_page": 26
+      },
+      {
+        "unit": 12,
+        "title": "The present perfect (2): just, already, yet; for and since",
+        "printed_page": 28
+      },
+      {
+        "unit": 13,
+        "title": "The present perfect (3): ever, this week, etc.",
+        "printed_page": 30
+      },
+      {
+        "unit": 14,
+        "title": "Present perfect or past simple? (1)",
+        "printed_page": 32
+      },
+      {
+        "unit": 15,
+        "title": "Present perfect or past simple? (2)",
+        "printed_page": 34
+      },
+      {
+        "unit": 16,
+        "title": "The present perfect continuous",
+        "printed_page": 38
+      },
+      {
+        "unit": 17,
+        "title": "Present perfect continuous or simple?",
+        "printed_page": 40
+      }
+    ],
+    "focus_en": "Choose a present form by the meaning the speaker intends: routine, temporary activity, state, present result, life experience, or duration continuing to now.",
+    "focus_uz": "Present shaklni vaqt so‘ziga qarab emas, so‘zlovchi ifodalamoqchi bo‘lgan ma’noga qarab tanlash: odat, vaqtinchalik jarayon, holat, hozirgi natija, tajriba yoki hozirgacha davom etgan muddat.",
+    "scope_en": "Present simple/continuous; state and action verbs; present perfect simple/continuous; just/already/yet; for/since; ever/never; present-perfect vs past-simple choice.",
+    "meaning_en": "Simple forms often present habits, facts and states; continuous forms present activities, temporary situations and developing trends. Present perfect connects an earlier event/state to now; simple often foregrounds result or experience, while continuous foregrounds duration/activity.",
+    "meaning_uz": "Simple shakllar odat, fakt va holatlarni; continuous shakllar jarayon, vaqtinchalik vaziyat va rivojlanayotgan tendensiyani ko‘rsatadi. Present Perfect o‘tgan holatni hozir bilan bog‘laydi: simple ko‘pincha natija/tajriba, continuous esa davomiylik/jarayonni oldinga chiqaradi.",
+    "use_en": "Separate a finished past time from an unfinished period or a present consequence. Stative verbs usually resist continuous forms, but some verbs change meaning across uses.",
+    "use_uz": "Tugagan o‘tgan vaqtni hali davom etayotgan davr yoki hozirgi natijadan farqlang. Stative fe’llar odatda continuous shaklda kelmaydi, biroq ayrim fe’llar qo‘llanishiga qarab ma’nosini o‘zgartiradi.",
+    "examples": [
+      {
+        "en": "The archive opens at nine, but the team is testing a new system this week.",
+        "uz": "Arxiv soat to‘qqizda ochiladi, biroq jamoa shu hafta yangi tizimni sinayapti.",
+        "note": "Routine vs temporary process."
+      },
+      {
+        "en": "We have checked the figures, so the report is ready.",
+        "uz": "Raqamlarni tekshirdik, shuning uchun hisobot tayyor.",
+        "note": "Past action with a present result."
+      },
+      {
+        "en": "She has been researching the topic since March.",
+        "uz": "U mart oyidan beri mavzuni tadqiq qilyapti.",
+        "note": "Activity and duration up to now."
+      }
+    ],
+    "learning_risk_en": "Do not let “for/since/now/already” decide the answer mechanically. Ask whether the speaker stresses a state, completed result, experience or ongoing activity.",
+    "learning_risk_uz": "“For/since/now/already” so‘zlari javobni avtomatik belgilashiga yo‘l qo‘ymang. So‘zlovchi holat, tugallangan natija, tajriba yoki davom etayotgan jarayonni ta’kidlayaptimi — shuni aniqlang.",
+    "outcomes_en": [
+      "Contrast routine, current activity and changing situations.",
+      "Connect past events to present result, experience and duration.",
+      "Justify simple/continuous and present-perfect/past-simple choices in context."
+    ],
+    "evidence_en": "The learner can select and justify a present-time form across a short text, dialogue and an independent account.",
+    "evidence_uz": "O‘quvchi qisqa matn, dialog va mustaqil bayonda present shaklni tanlab, tanlov sababini izohlay oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 6,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Present Simple/Continuous; stative va action fe’llar; Present Perfect Simple/Continuous; just/already/yet; for/since; ever/never; Present Perfect va Past Simple tanlovi.",
+    "prerequisites": [
+      "F01"
+    ],
+    "next_b2_modules": [
+      "GP-01",
+      "GP-05"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Odat, hozirgi faoliyat va o‘zgarayotgan vaziyatlarni farqlash.",
+      "O‘tgan voqealarni hozirgi natija, tajriba va davomiylik bilan bog‘lash.",
+      "Kontekstda Simple/Continuous va Present Perfect/Past Simple tanlovini asoslash."
+    ],
+    "form_en": "Present simple: base verb (he/she/it + -s); do/does in questions and negatives. Present continuous: am/is/are + -ing. Present perfect simple: have/has + past participle. Present perfect continuous: have/has been + -ing.",
+    "form_uz": "Present Simple: fe’lning asosiy shakli (he/she/it bilan -s); savol va inkorda do/does. Present Continuous: am/is/are + -ing. Present Perfect Simple: have/has + past participle. Present Perfect Continuous: have/has been + -ing.",
+    "contrast_en": "Routine vs temporary process; state vs action meaning; present connection vs finished past time; result/experience vs ongoing activity.",
+    "contrast_uz": "Odat va vaqtinchalik jarayon; holat va harakat ma’nosi; hozir bilan aloqa va tugagan o‘tgan vaqt; natija/tajriba va davom etayotgan faoliyatni farqlang.",
+    "transfer_task_en": "Describe one routine, one temporary change, one present result and one activity continuing to now. Explain why each present form fits.",
+    "transfer_task_uz": "Bitta odat, vaqtinchalik o‘zgarish, hozirgi natija va hozirgacha davom etayotgan faoliyatni tasvirlang. Har bir present shaklini nega tanlaganingizni izohlang.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F03",
+    "title_en": "Past time and narrative sequence",
+    "title_uz": "O‘tgan zamon va voqealar ketma-ketligi",
+    "units": [
+      8,
+      9,
+      10,
+      18,
+      19,
+      20,
+      21
+    ],
+    "unit_references": [
+      {
+        "unit": 8,
+        "title": "The past simple",
+        "printed_page": 18
+      },
+      {
+        "unit": 9,
+        "title": "The past continuous",
+        "printed_page": 20
+      },
+      {
+        "unit": 10,
+        "title": "Past continuous or simple?",
+        "printed_page": 22
+      },
+      {
+        "unit": 18,
+        "title": "The past perfect",
+        "printed_page": 42
+      },
+      {
+        "unit": 19,
+        "title": "Review of the past simple, continuous and perfect",
+        "printed_page": 44
+      },
+      {
+        "unit": 20,
+        "title": "The past perfect continuous",
+        "printed_page": 46
+      },
+      {
+        "unit": 21,
+        "title": "Review of present and past tenses",
+        "printed_page": 50
+      }
+    ],
+    "focus_en": "Build a clear timeline: background in progress, completed events, earlier past events, and duration leading up to a past reference point.",
+    "focus_uz": "Aniq vaqt chizig‘ini tuzing: davom etayotgan fon, tugallangan voqealar, undan oldin sodir bo‘lgan hodisalar va o‘tgan vaqt nuqtasigacha davom etgan jarayon.",
+    "scope_en": "Past simple/continuous; past perfect simple/continuous; narrative sequencing; present-and-past review.",
+    "meaning_en": "Past simple moves the story forward. Past continuous provides background or an action in progress. Past perfect places an event before another past reference point; continuous perfect can foreground duration or activity.",
+    "meaning_uz": "Past Simple hikoyani oldinga siljitadi. Past Continuous fon yoki davom etayotgan harakatni beradi. Past Perfect boshqa o‘tgan vaqt nuqtasidan oldingi hodisani ko‘rsatadi; perfect continuous esa davomiylik yoki jarayonni ta’kidlaydi.",
+    "use_en": "Use past perfect when the earlier-than-past relationship matters, not simply because a sentence contains two past verbs. Keep the story’s reference point clear.",
+    "use_uz": "Ikki o‘tgan fe’l borligi uchun avtomatik Past Perfect ishlatmang. Oldin-keyin munosabati muhim bo‘lsa va hikoyaning vaqt nuqtasi aniq bo‘lsa, undan foydalaning.",
+    "examples": [
+      {
+        "en": "The lights went out while the audience was taking their seats.",
+        "uz": "Tomoshabinlar joylariga o‘tirayotganida chiroqlar o‘chdi.",
+        "note": "Completed event interrupts background action."
+      },
+      {
+        "en": "By the time the team arrived, the exhibition had closed.",
+        "uz": "Jamoa yetib kelguniga qadar ko‘rgazma yopilgan edi.",
+        "note": "Earlier past event."
+      },
+      {
+        "en": "He had been waiting for an hour before the doors opened.",
+        "uz": "Eshiklar ochilishidan oldin u bir soat kutgan edi.",
+        "note": "Duration before a past point."
+      }
+    ],
+    "learning_risk_en": "A frequent difficulty is flattening every past event into one tense. Repair by drawing a three-point timeline and labelling background, main event and prior event.",
+    "learning_risk_uz": "Ko‘p uchraydigan qiyinchilik — barcha o‘tgan voqealarni bitta zamonga tushirib yuborish. Tuzatish: uch nuqtali vaqt chizig‘ida fon, asosiy voqea va undan oldingi hodisani belgilang.",
+    "outcomes_en": [
+      "Sequence past events and identify the narrative reference point.",
+      "Contrast past simple and continuous in context.",
+      "Use past perfect forms only when the time relationship requires them."
+    ],
+    "evidence_en": "The learner can tell a coherent past narrative and explain why the chosen forms show the sequence.",
+    "evidence_uz": "O‘quvchi izchil o‘tgan voqeani hikoya qiladi va tanlangan shakllar voqealar ketma-ketligini qanday ko‘rsatishini izohlaydi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 5,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Past Simple/Continuous; Past Perfect Simple/Continuous; hikoya ketma-ketligi; hozirgi va o‘tgan zamonlarni takrorlash.",
+    "prerequisites": [
+      "F01",
+      "F02"
+    ],
+    "next_b2_modules": [
+      "GP-02",
+      "GP-05",
+      "GP-13"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "O‘tgan voqealarni ketma-ket joylashtirish va hikoyadagi vaqt nuqtasini aniqlash.",
+      "Kontekstda Past Simple va Past Continuous farqini ko‘rsatish.",
+      "Past Perfect shakllarini faqat vaqt munosabati talab qilganda ishlatish."
+    ],
+    "form_en": "Past simple: past form (V2); past continuous: was/were + -ing; past perfect: had + past participle; past perfect continuous: had been + -ing.",
+    "form_uz": "Past Simple: fe’lning o‘tgan shakli (V2); Past Continuous: was/were + -ing; Past Perfect: had + past participle; Past Perfect Continuous: had been + -ing.",
+    "contrast_en": "Past simple advances events; past continuous sets background; past perfect places an event before a past reference point.",
+    "contrast_uz": "Past Simple voqeani oldinga olib boradi; Past Continuous fonni beradi; Past Perfect o‘tgan nuqtadan oldin sodir bo‘lgan voqeani ko‘rsatadi.",
+    "transfer_task_en": "Tell a short past story with a main event, background action and an earlier event. Make the time sequence clear.",
+    "transfer_task_uz": "Asosiy voqea, fon harakati va undan oldingi voqeani o‘z ichiga olgan qisqa o‘tgan zamon hikoyasini yozing. Vaqt ketma-ketligini aniq ko‘rsating.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F04",
+    "title_en": "Future time and time clauses",
+    "title_uz": "Kelasi zamon va vaqt ergash gaplari",
+    "units": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "unit_references": [
+      {
+        "unit": 22,
+        "title": "Introduction to the future",
+        "printed_page": 56
+      },
+      {
+        "unit": 23,
+        "title": "Will and shall",
+        "printed_page": 58
+      },
+      {
+        "unit": 24,
+        "title": "Be going to",
+        "printed_page": 60
+      },
+      {
+        "unit": 25,
+        "title": "Will and be going to",
+        "printed_page": 62
+      },
+      {
+        "unit": 26,
+        "title": "Present tenses for the future",
+        "printed_page": 64
+      },
+      {
+        "unit": 27,
+        "title": "When I get there, before you leave, etc.",
+        "printed_page": 66
+      },
+      {
+        "unit": 28,
+        "title": "Will be doing",
+        "printed_page": 70
+      },
+      {
+        "unit": 29,
+        "title": "Will have done and was going to",
+        "printed_page": 72
+      },
+      {
+        "unit": 30,
+        "title": "Review of the future",
+        "printed_page": 74
+      }
+    ],
+    "focus_en": "Present future meaning as prediction, intention, arrangement, timetable, process at a future point, or completion before a future point.",
+    "focus_uz": "Kelajak ma’nosini bashorat, niyat, kelishilgan reja, jadval, kelajakdagi jarayon yoki kelajak nuqtasigacha tugallanish sifatida ifodalash.",
+    "scope_en": "Will/shall; be going to; present forms for future; time clauses; future continuous; future perfect; was going to.",
+    "meaning_en": "The form reflects the speaker’s view of the future: prediction/decision, prior intention/evidence, arrangement/timetable, activity in progress, or completed-by-then action.",
+    "meaning_uz": "Shakl so‘zlovchining kelajak haqidagi nuqtayi nazarini bildiradi: bashorat/qaror, oldindan niyat/dalil, kelishuv/jadval, davom etayotgan jarayon yoki kelajak vaqtigacha tugallangan ish.",
+    "use_en": "After time linkers such as when, before and as soon as, use the present form for a future reference in the time clause. Do not confuse a timetable with a personal arrangement.",
+    "use_uz": "When, before, as soon as kabi vaqt bog‘lovchilaridan keyingi vaqt ergash gapida kelajak ma’nosi bo‘lsa ham present shakl ishlatiladi. Jadvalni shaxsiy kelishuv bilan aralashtirmang.",
+    "examples": [
+      {
+        "en": "The research team is meeting the council on Friday.",
+        "uz": "Tadqiqot jamoasi juma kuni kengash bilan uchrashadi.",
+        "note": "Arranged future."
+      },
+      {
+        "en": "By June, the engineers will have completed the bridge inspection.",
+        "uz": "Iyun oyigacha muhandislar ko‘prik tekshiruvini tugatgan bo‘lishadi.",
+        "note": "Future perfect completion."
+      },
+      {
+        "en": "I will call you as soon as the train arrives.",
+        "uz": "Poyezd yetib kelishi bilan sizga qo‘ng‘iroq qilaman.",
+        "note": "Present form in future time clause."
+      }
+    ],
+    "learning_risk_en": "Choosing a tense only from “tomorrow/next week” misses intention and viewpoint. Ask what kind of future the speaker is expressing.",
+    "learning_risk_uz": "Faqat “tomorrow/next week” ga qarab zamon tanlash niyat va nuqtayi nazarni e’tibordan chetda qoldiradi. So‘zlovchi qanday kelajakni ifodalamoqchi ekanini so‘rang.",
+    "outcomes_en": [
+      "Distinguish prediction, intention, arrangement and timetable.",
+      "Use future continuous and future perfect from a stated reference point.",
+      "Build accurate time clauses."
+    ],
+    "evidence_en": "The learner can explain future choices in a plan, forecast and schedule.",
+    "evidence_uz": "O‘quvchi reja, bashorat va jadvalda kelajak shakli tanlovini izohlay oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 4,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Will/shall; be going to; kelajak uchun present shakllar; vaqt ergash gaplari; Future Continuous; Future Perfect; was going to.",
+    "prerequisites": [
+      "F02",
+      "F03"
+    ],
+    "next_b2_modules": [
+      "GP-03"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Taxmin, niyat, kelishilgan reja va jadvalni farqlash.",
+      "Kelajakdagi ma’lum nuqtadan Future Continuous va Future Perfect ishlatish.",
+      "Payt ergash gaplarini to‘g‘ri tuzish."
+    ],
+    "form_en": "Future reference may use will/shall + base verb, be going to + base verb, present simple or continuous, will be + -ing, and will have + past participle. Time clauses after when/before/as soon as normally use a present form for future reference.",
+    "form_uz": "Kelajak ma’nosi will/shall + asosiy fe’l, be going to + fe’l, Present Simple yoki Continuous, will be + -ing va will have + past participle orqali berilishi mumkin. When/before/as soon as kabi vaqt ergash gaplarida kelajak ma’nosi uchun odatda present shakli ishlatiladi.",
+    "contrast_en": "Will can express a decision/prediction; going to often reflects intention/evidence; present continuous often signals an arrangement; future perfect marks completion by a future point.",
+    "contrast_uz": "Will qaror/bashoratni; going to niyat/dalilga asoslangan bashoratni; Present Continuous kelishilgan rejani; Future Perfect kelajakdagi nuqtagacha tugallanishni bildiradi.",
+    "transfer_task_en": "Explain a plan using an intention, an arrangement and a future deadline. Add one time clause with when/before/as soon as.",
+    "transfer_task_uz": "Niyat, kelishilgan reja va kelajakdagi muddatni ifodalab rejangizni tushuntiring. When/before/as soon as bilan bitta vaqt ergash gapini qo‘shing.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F05",
+    "title_en": "Have, short forms and emphasis",
+    "title_uz": "Have, qisqartmalar va ta’kid",
+    "units": [
+      31,
+      32,
+      33
+    ],
+    "unit_references": [
+      {
+        "unit": 31,
+        "title": "The verb have",
+        "printed_page": 78
+      },
+      {
+        "unit": 32,
+        "title": "Short forms, e.g. it’s, don’t",
+        "printed_page": 80
+      },
+      {
+        "unit": 33,
+        "title": "Emphatic do",
+        "printed_page": 82
+      }
+    ],
+    "focus_en": "Read auxiliary and lexical uses accurately, recognise spoken contractions, and understand how emphatic do changes the force of a statement.",
+    "focus_uz": "Yordamchi va mustaqil have fe’lini farqlash, og‘zaki qisqartmalarni anglash va emphatic do gapdagi ta’kidni qanday o‘zgartirishini tushunish.",
+    "scope_en": "Have as possession/experience/auxiliary; short forms; emphatic do/does/did.",
+    "meaning_en": "A form may serve as a main verb or auxiliary. Contractions represent common spoken forms. Emphatic do adds contrast, insistence or correction to an affirmative statement.",
+    "meaning_uz": "Have mustaqil fe’l yoki yordamchi vazifasida kelishi mumkin. Qisqartmalar og‘zaki nutqdagi odatiy shakllarni beradi. Emphatic do tasdiq gapga qarama-qarshilik, qat’iylik yoki tuzatish ohangini qo‘shadi.",
+    "use_en": "Do not treat emphatic do as a new tense. It is an emphasis device; stress and context help carry the meaning.",
+    "use_uz": "Emphatic do ni yangi zamon deb qabul qilmang. U ta’kid vositasi; urg‘u va kontekst ma’noni ochadi.",
+    "examples": [
+      {
+        "en": "I do understand the concern, but the evidence is incomplete.",
+        "uz": "Xavotirni tushunaman, lekin dalillar to‘liq emas.",
+        "note": "Emphasis / contrast."
+      },
+      {
+        "en": "They’ve already sent the revised file.",
+        "uz": "Ular yangilangan faylni allaqachon yuborishgan.",
+        "note": "Contraction in natural speech/writing."
+      }
+    ],
+    "learning_risk_en": "Learners may focus on contractions as spelling trivia. Link them to listening recognition and the grammatical job of the auxiliary.",
+    "learning_risk_uz": "Qisqartmalarni faqat imlo detali deb ko‘rish mumkin. Ularni listeningda tanish va yordamchi fe’lning grammatik vazifasi bilan bog‘lang.",
+    "outcomes_en": [
+      "Identify main and auxiliary uses of have.",
+      "Expand and recognise common short forms.",
+      "Interpret emphatic do in context."
+    ],
+    "evidence_en": "The learner can understand ordinary contracted speech and explain emphasis without changing tense meaning.",
+    "evidence_uz": "O‘quvchi odatiy qisqartirilgan nutqni tushunadi va zamon ma’nosini o‘zgartirmasdan ta’kidni izohlaydi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 2,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Have: egalik/tajriba/yordamchi fe’l; qisqartmalar; emphatic do/does/did.",
+    "prerequisites": [
+      "F01",
+      "F02"
+    ],
+    "next_b2_modules": [
+      "GP-01",
+      "GP-10"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Have fe’lining asosiy va yordamchi vazifalarini aniqlash.",
+      "Keng tarqalgan qisqartmalarni to‘liq shaklga yoyish va tanish.",
+      "Kontekstda emphatic do urg‘usini talqin qilish."
+    ],
+    "form_en": "Have can be a main verb or an auxiliary. Contractions combine a subject/verb or auxiliary/negator (e.g. they have → they’ve). Emphatic do/does/did + base verb strengthens an affirmative statement.",
+    "form_uz": "Have asosiy yoki yordamchi fe’l bo‘lishi mumkin. Qisqartmalar ega va fe’lni yoki yordamchi fe’l va inkorni birlashtiradi. Ta’kidlovchi do/does/did + asosiy fe’l tasdiq gapni kuchaytiradi.",
+    "contrast_en": "Have meaning possession is a main verb; have in have finished is an auxiliary. Emphatic do strengthens an affirmative statement, not a question.",
+    "contrast_uz": "Egalik ma’nosidagi have asosiy fe’l; have finished tarkibidagi have yordamchi fe’l. Ta’kidlovchi do tasdiq gapni kuchaytiradi, savol yasamaydi.",
+    "transfer_task_en": "Write one sentence where have is a main verb, one where it is an auxiliary, and one emphatic do sentence.",
+    "transfer_task_uz": "Have asosiy fe’l bo‘lgan, yordamchi fe’l bo‘lgan va emphatic do ishlatilgan bittadan gap yozing.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F06",
+    "title_en": "Questions, negatives and responses",
+    "title_uz": "Savollar, inkor va javob shakllari",
+    "units": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "unit_references": [
+      {
+        "unit": 34,
+        "title": "Yes/no questions",
+        "printed_page": 84
+      },
+      {
+        "unit": 35,
+        "title": "Short answers, e.g. Yes, it is.",
+        "printed_page": 86
+      },
+      {
+        "unit": 36,
+        "title": "Wh-questions",
+        "printed_page": 88
+      },
+      {
+        "unit": 37,
+        "title": "Subject/object questions",
+        "printed_page": 90
+      },
+      {
+        "unit": 38,
+        "title": "Prepositions in wh-questions",
+        "printed_page": 92
+      },
+      {
+        "unit": 39,
+        "title": "Who, what or which?",
+        "printed_page": 94
+      },
+      {
+        "unit": 40,
+        "title": "Negative statements",
+        "printed_page": 98
+      },
+      {
+        "unit": 41,
+        "title": "Negative questions",
+        "printed_page": 100
+      },
+      {
+        "unit": 42,
+        "title": "Question tags",
+        "printed_page": 102
+      },
+      {
+        "unit": 43,
+        "title": "So/Neither do I and I think so",
+        "printed_page": 104
+      }
+    ],
+    "focus_en": "Control question formation by identifying the question focus, auxiliary, subject and expected response; use negative forms and agreement responses appropriately.",
+    "focus_uz": "Savolning maqsadi, yordamchi fe’l, ega va kutilgan javobni aniqlab savol tuzish; inkor shakllari va tasdiqlovchi/inkor javoblarni vaziyatga mos ishlatish.",
+    "scope_en": "Yes/no and wh-questions; subject/object questions; prepositions in questions; negatives; question tags; so/neither and I think so.",
+    "meaning_en": "Question structure changes depending on whether the question word is the subject or object. Auxiliaries support inversion; tags check or invite confirmation; so/neither responses agree with a previous statement.",
+    "meaning_uz": "Savol tuzilishi so‘roq so‘zi ega yoki object ekaniga qarab o‘zgaradi. Yordamchi fe’l inversiyani ta’minlaydi; question tag tasdiq so‘raydi; so/neither oldingi fikrga qo‘shilishni bildiradi.",
+    "use_en": "Do not insert do-support when the question word itself is the subject. Match the tag auxiliary and polarity to the main clause.",
+    "use_uz": "So‘roq so‘zining o‘zi ega bo‘lsa, do-support ni avtomatik qo‘shmang. Tag yordamchi fe’li va inkor/tasdiq shaklini asosiy gapga moslang.",
+    "examples": [
+      {
+        "en": "Who approved the final version?",
+        "uz": "Yakuniy versiyani kim tasdiqladi?",
+        "note": "Subject question: who is the subject."
+      },
+      {
+        "en": "You have checked the figures, haven’t you?",
+        "uz": "Raqamlarni tekshirdingiz, shundaymi?",
+        "note": "Positive clause, negative tag."
+      },
+      {
+        "en": "“I don’t enjoy rushed deadlines.” “Neither do I.”",
+        "uz": "“Shoshilinch muddatlar menga yoqmaydi.” “Menga ham.”",
+        "note": "Agreement with a negative statement."
+      }
+    ],
+    "learning_risk_en": "Learners may memorise a single question pattern and overapply it. Sort examples by subject question, object question and auxiliary-supported question.",
+    "learning_risk_uz": "O‘quvchi bitta savol qolipini yodlab, hamma joyga qo‘llashi mumkin. Misollarni subject question, object question va auxiliary bilan tuzilgan savolga ajrating.",
+    "outcomes_en": [
+      "Form yes/no and wh-questions.",
+      "Distinguish subject and object questions.",
+      "Use negatives, tags and agreement responses accurately."
+    ],
+    "evidence_en": "The learner can ask for information, clarify a point and respond naturally in a short exchange.",
+    "evidence_uz": "O‘quvchi ma’lumot so‘raydi, fikrni aniqlashtiradi va qisqa suhbatda tabiiy javob beradi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 4,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Yes/no va wh-savollar; subject/object savollar; savollardagi predloglar; inkor; question tags; so/neither va I think so.",
+    "prerequisites": [
+      "F01",
+      "F05"
+    ],
+    "next_b2_modules": [
+      "GP-10",
+      "GP-11",
+      "GP-14"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Yes/no va wh-savollarni tuzish.",
+      "Subject va object questionlarni farqlash.",
+      "Inkor, question tag va qo‘shilish javoblarini to‘g‘ri ishlatish."
+    ],
+    "form_en": "Yes/no questions usually place an auxiliary before the subject. Wh-questions use wh-word + auxiliary + subject + verb, except when the wh-word itself is the subject. Tags repeat the auxiliary with opposite polarity in the usual pattern.",
+    "form_uz": "Yes/no savollarda odatda yordamchi fe’l egadan oldin keladi. Wh-savollarda wh-so‘z + yordamchi fe’l + ega + fe’l qolipi ishlatiladi; wh-so‘zning o‘zi ega bo‘lsa, tartib boshqacha. Question tag odatda yordamchi fe’lni qarama-qarshi inkor/tasdiq bilan qaytaradi.",
+    "contrast_en": "Subject questions do not normally use do-support; object questions do. Negative tags normally follow affirmative clauses and vice versa.",
+    "contrast_uz": "Subject question odatda do-support talab qilmaydi; object question esa talab qiladi. Tasdiq gapdan keyin odatda inkor tag, inkor gapdan keyin tasdiq tag keladi.",
+    "transfer_task_en": "Ask one yes/no question, one subject question, one object question and one indirect question about the same situation.",
+    "transfer_task_uz": "Bir vaziyat bo‘yicha yes/no, subject, object va indirect question turlaridan bittadan savol tuzing.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F07",
+    "title_en": "Modal verbs and stance",
+    "title_uz": "Modal fe’llar va so‘zlovchi munosabati",
+    "units": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "unit_references": [
+      {
+        "unit": 44,
+        "title": "Ability: can, could and be able to",
+        "printed_page": 108
+      },
+      {
+        "unit": 45,
+        "title": "Permission: can, may, could and be allowed to",
+        "printed_page": 110
+      },
+      {
+        "unit": 46,
+        "title": "Possibility and certainty: may, might, could, must, etc.",
+        "printed_page": 112
+      },
+      {
+        "unit": 47,
+        "title": "Necessity: must and have to",
+        "printed_page": 114
+      },
+      {
+        "unit": 48,
+        "title": "Necessity: mustn’t, needn’t, etc.",
+        "printed_page": 116
+      },
+      {
+        "unit": 49,
+        "title": "Should, ought to, had better and be supposed to",
+        "printed_page": 118
+      },
+      {
+        "unit": 50,
+        "title": "Asking people to do things",
+        "printed_page": 120
+      },
+      {
+        "unit": 51,
+        "title": "Suggestions, offers and invitations",
+        "printed_page": 122
+      },
+      {
+        "unit": 52,
+        "title": "Will, would, shall and should",
+        "printed_page": 124
+      },
+      {
+        "unit": 53,
+        "title": "It may/could/must have been, etc.",
+        "printed_page": 126
+      }
+    ],
+    "focus_en": "Choose a modal by the relationship being expressed: ability, permission, possibility, certainty, obligation, advice, request, offer or deduction about the past.",
+    "focus_uz": "Modalni ifodalanayotgan munosabatga qarab tanlash: qobiliyat, ruxsat, ehtimol, ishonch, majburiyat, maslahat, iltimos, taklif yoki o‘tgan voqea haqidagi xulosa.",
+    "scope_en": "Can/could/be able to; may/might; must; have to; mustn’t/needn’t; should/ought to/had better; request, offer and past deduction patterns.",
+    "meaning_en": "Modals encode the speaker’s judgement, not just the event. The same situation can be framed as obligation, advice, possibility or deduction depending on the speaker’s purpose.",
+    "meaning_uz": "Modallar faqat voqeani emas, so‘zlovchining bahosini ham bildiradi. Bir vaziyat maqsadga qarab majburiyat, maslahat, ehtimol yoki xulosa sifatida ifodalanishi mumkin.",
+    "use_en": "Separate “not necessary” from “not allowed”; distinguish strong deduction from obligation; choose the form that fits time and degree of certainty.",
+    "use_uz": "“Kerak emas” ma’nosini “taqiqlangan” ma’nosidan ajrating; kuchli xulosani majburiyatdan farqlang; vaqt va ishonch darajasiga mos shaklni tanlang.",
+    "examples": [
+      {
+        "en": "Visitors must wear safety glasses in the laboratory.",
+        "uz": "Tashrifchilar laboratoriyada himoya ko‘zoynagi taqishi shart.",
+        "note": "Obligation."
+      },
+      {
+        "en": "You needn’t print the form; a digital copy is accepted.",
+        "uz": "Blankani chop etishingiz shart emas; raqamli nusxa qabul qilinadi.",
+        "note": "Lack of necessity."
+      },
+      {
+        "en": "The lights are on; someone must be inside.",
+        "uz": "Chiroqlar yoniq; ichkarida kimdir bo‘lsa kerak.",
+        "note": "Deduction."
+      }
+    ],
+    "learning_risk_en": "A common problem is treating every modal as a direct translation of “kerak”. Use a meaning scale: permission, ability, possibility, advice, obligation, prohibition, deduction.",
+    "learning_risk_uz": "Har bir modalni “kerak” deb tarjima qilish katta muammo. Ma’no shkalasidan foydalaning: ruxsat, qobiliyat, ehtimol, maslahat, majburiyat, taqiq, xulosa.",
+    "outcomes_en": [
+      "Classify a modal by function and strength.",
+      "Distinguish obligation, prohibition and lack of necessity.",
+      "Use past modal forms to make deductions about earlier events."
+    ],
+    "evidence_en": "The learner can justify modal choices in advice, rules, requests and evidence-based conclusions.",
+    "evidence_uz": "O‘quvchi maslahat, qoida, iltimos va dalilga asoslangan xulosalarda modal tanlovini asoslay oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 4,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Qobiliyat, ruxsat, ehtimol, ishonch; must/have to; mustn’t/needn’t; maslahat; iltimos, taklif; o‘tgan voqea haqidagi modal xulosa.",
+    "prerequisites": [
+      "F02",
+      "F05",
+      "F06"
+    ],
+    "next_b2_modules": [
+      "GP-05",
+      "GP-07",
+      "GP-09"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Modal fe’lni vazifasi va kuch darajasi bo‘yicha tasniflash.",
+      "Majburiyat, taqiq va majburiyat yo‘qligini farqlash.",
+      "O‘tgan voqealar haqida xulosa qilish uchun past modal shakllarini ishlatish."
+    ],
+    "form_en": "Core modals are followed by the bare infinitive. Semi-modals use patterns such as have to + infinitive and be able/allowed to + infinitive. Past deduction often uses modal + have + past participle.",
+    "form_uz": "Asosiy modal fe’llardan keyin bare infinitive keladi. Yarim modal shakllar have to + infinitive va be able/allowed to + infinitive kabi qoliplardan foydalanadi. O‘tgan voqea haqidagi xulosa modal + have + past participle bilan berilishi mumkin.",
+    "contrast_en": "Mustn’t = prohibition; don’t have to/needn’t = no necessity. Must for deduction is not the same as must for obligation.",
+    "contrast_uz": "Mustn’t — taqiq; don’t have to/needn’t — majburiyat yo‘qligi. Xulosa bildiruvchi must majburiyat bildiruvchi must bilan bir xil emas.",
+    "transfer_task_en": "Give advice, state an obligation, explain a prohibition and make a deduction about a past event. Name the modal meaning each time.",
+    "transfer_task_uz": "Maslahat bering, majburiyatni ayting, taqiqni ifodalang va o‘tgan voqea haqida xulosa qiling. Har safar modal ma’nosini ko‘rsating.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F08",
+    "title_en": "Passive voice and causative structures",
+    "title_uz": "Majhul nisbat va causative tuzilmalar",
+    "units": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "unit_references": [
+      {
+        "unit": 54,
+        "title": "Passive verb forms",
+        "printed_page": 130
+      },
+      {
+        "unit": 55,
+        "title": "Active and passive (1)",
+        "printed_page": 132
+      },
+      {
+        "unit": 56,
+        "title": "Active and passive (2)",
+        "printed_page": 134
+      },
+      {
+        "unit": 57,
+        "title": "Special passive structures",
+        "printed_page": 136
+      },
+      {
+        "unit": 58,
+        "title": "Have something done",
+        "printed_page": 138
+      },
+      {
+        "unit": 59,
+        "title": "To be done and being done",
+        "printed_page": 140
+      }
+    ],
+    "focus_en": "Choose active or passive according to information focus, and express processes, results and arranged services with suitable passive or causative forms.",
+    "focus_uz": "Axborot markaziga qarab active yoki passive tanlash; jarayon, natija va tashkil qilingan xizmatlarni mos passive yoki causative shaklda ifodalash.",
+    "scope_en": "Passive forms across tenses; active/passive contrast; special passive structures; have something done; to be done/being done.",
+    "meaning_en": "Active foregrounds the agent or actor. Passive foregrounds the affected participant, process or result when the agent is unknown, obvious or less important. Causative patterns show that someone arranges for another person to do a service.",
+    "meaning_uz": "Active bajaruvchini oldinga chiqaradi. Passive esa bajaruvchi noma’lum, ayon yoki unchalik muhim bo‘lmaganda ta’sirlangan narsa, jarayon yoki natijani ta’kidlaydi. Causative biror ishni boshqaga bajartirishni bildiradi.",
+    "use_en": "Passive still needs the correct tense of be plus the past participle. Do not use passive simply to sound formal; choose it because the information focus requires it.",
+    "use_uz": "Passive’da ham be fe’lining to‘g‘ri zamoni va past participle kerak. Faqat rasmiyroq eshitilishi uchun passive tanlamang; axborot markazi talab qilsa ishlating.",
+    "examples": [
+      {
+        "en": "The results will be published after the review.",
+        "uz": "Natijalar tekshiruvdan keyin e’lon qilinadi.",
+        "note": "Focus on results, agent unimportant."
+      },
+      {
+        "en": "We had the heating system repaired last week.",
+        "uz": "O‘tgan hafta isitish tizimini ta’mirlatdik.",
+        "note": "Causative: arranged service."
+      }
+    ],
+    "learning_risk_en": "Learners may mechanically move the object to the front without checking the verb’s form or the intended focus. Rebuild the sentence from tense + be + participle and state why passive is useful.",
+    "learning_risk_uz": "O‘quvchi objectni oldinga ko‘chirib, fe’l shakli va axborot markazini tekshirmasligi mumkin. Gapni zamon + be + participle orqali qayta tuzing va passive nima uchun kerakligini ayting.",
+    "outcomes_en": [
+      "Form passive structures in the main tense patterns.",
+      "Choose active/passive by discourse focus.",
+      "Use causative and special passive patterns in context."
+    ],
+    "evidence_en": "The learner can rewrite a process description and explain the information-focus decision.",
+    "evidence_uz": "O‘quvchi jarayon tavsifini qayta tuzib, axborot markazi bo‘yicha tanlovini izohlay oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 3,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Turli zamonlardagi passive; active/passive taqqoslash; maxsus passive tuzilmalar; have something done; to be done/being done.",
+    "prerequisites": [
+      "F01",
+      "F02",
+      "F03"
+    ],
+    "next_b2_modules": [
+      "GP-08"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Asosiy zamon shakllarida passive konstruksiyalarni tuzish.",
+      "Diskurs urg‘usiga qarab active/passive tanlash.",
+      "Kontekstda causative va maxsus passive qoliplarini qo‘llash."
+    ],
+    "form_en": "Passive: an appropriate form of be + past participle. Causative: have/get + object + past participle. The choice of object pattern depends on the verb and what the speaker foregrounds.",
+    "form_uz": "Passive: be fe’lining kerakli shakli + past participle. Causative: have/get + object + past participle. Object qolipi fe’lga va so‘zlovchi nimani oldinga chiqarishiga bog‘liq.",
+    "contrast_en": "Passive focuses on receiver/process; active focuses on agent. Causative means the subject arranges for someone else to do the work.",
+    "contrast_uz": "Passive qabul qiluvchi/jarayonni; active bajaruvchini oldinga chiqaradi. Causative esa ega ishni boshqa birovga bajartirganini bildiradi.",
+    "transfer_task_en": "Describe a process in the passive and a service you arranged using have/get something done. Explain why the focus changes.",
+    "transfer_task_uz": "Jarayonni passive shaklda va o‘zingiz tashkil qilgan xizmatni have/get something done bilan tasvirlang. Urg‘u nima uchun o‘zgarishini izohlang.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F09",
+    "title_en": "Infinitives, -ing forms and verb patterns",
+    "title_uz": "Infinitive, -ing va fe’l qoliplari",
+    "units": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "unit_references": [
+      {
+        "unit": 60,
+        "title": "Verb + to-infinitive",
+        "printed_page": 144
+      },
+      {
+        "unit": 61,
+        "title": "Verb + -ing form",
+        "printed_page": 146
+      },
+      {
+        "unit": 62,
+        "title": "Verb + to-infinitive or verb + -ing form?",
+        "printed_page": 148
+      },
+      {
+        "unit": 63,
+        "title": "Like, start, etc.",
+        "printed_page": 150
+      },
+      {
+        "unit": 64,
+        "title": "Remember, regret, try, etc.",
+        "printed_page": 152
+      },
+      {
+        "unit": 65,
+        "title": "Verb + object + to-infinitive or -ing form",
+        "printed_page": 156
+      },
+      {
+        "unit": 66,
+        "title": "Question word + to-infinitive",
+        "printed_page": 158
+      },
+      {
+        "unit": 67,
+        "title": "Adjective + to-infinitive",
+        "printed_page": 160
+      },
+      {
+        "unit": 68,
+        "title": "For with the to-infinitive",
+        "printed_page": 162
+      },
+      {
+        "unit": 69,
+        "title": "The infinitive with and without to",
+        "printed_page": 164
+      },
+      {
+        "unit": 70,
+        "title": "Verb/adjective + preposition + -ing form",
+        "printed_page": 166
+      },
+      {
+        "unit": 71,
+        "title": "Afraid to do or afraid of doing?",
+        "printed_page": 168
+      },
+      {
+        "unit": 72,
+        "title": "Used to do and be used to doing",
+        "printed_page": 170
+      },
+      {
+        "unit": 73,
+        "title": "Preposition or linking word + -ing form",
+        "printed_page": 172
+      },
+      {
+        "unit": 74,
+        "title": "See it happen or see it happening?",
+        "printed_page": 174
+      },
+      {
+        "unit": 75,
+        "title": "Some structures with the -ing form",
+        "printed_page": 176
+      }
+    ],
+    "focus_en": "Learn the pattern with the whole phrase, then interpret meaning where changing the complement changes the meaning or viewpoint.",
+    "focus_uz": "Qolipni butun birikma bilan o‘rganing; to‘ldiruvchi shakli o‘zgarganda ma’no yoki nuqtayi nazar ham o‘zgaradigan joylarni farqlang.",
+    "scope_en": "Verb + to-infinitive/-ing; verb + object + complement; adjective + infinitive; preposition + -ing; remember/stop/try/regret; perception verbs; used to/be used to; purpose.",
+    "meaning_en": "The following form is often selected by the governing verb, adjective or preposition. Some verbs accept both patterns with a meaning difference; perception constructions distinguish a whole event from an action in progress.",
+    "meaning_uz": "Keyingi shakl ko‘pincha uni boshqarayotgan fe’l, sifat yoki predlogga bog‘liq. Ayrim fe’llar ikkala qolipni ham qabul qiladi, ammo ma’no farqlanadi; perception tuzilmalarida to‘liq voqea va davom etayotgan jarayon farqlanishi mumkin.",
+    "use_en": "Do not memorise “-ing always means ongoing” or “to always means future”. Record the verb pattern and the meaning in a complete example.",
+    "use_uz": "“-ing doim davomiylik” yoki “to doim kelajak” deb yodlamang. Fe’l qolipi va ma’noni to‘liq misolda qayd eting.",
+    "examples": [
+      {
+        "en": "The panel decided to postpone the vote.",
+        "uz": "Hay’at ovoz berishni kechiktirishga qaror qildi.",
+        "note": "Verb pattern: decide + to-infinitive."
+      },
+      {
+        "en": "She avoided answering the question.",
+        "uz": "U savolga javob berishdan qochdi.",
+        "note": "Verb pattern: avoid + -ing."
+      },
+      {
+        "en": "I remember locking the archive, but I forgot to set the alarm.",
+        "uz": "Arxivni qulflaganim esimda, ammo signalni yoqishni unutdim.",
+        "note": "Remember/forget patterns contrast completed memory and intended action."
+      }
+    ],
+    "learning_risk_en": "The main risk is learning isolated lists without noticing the governing word and meaning shift. Build a personal pattern bank with verb + complement + example + meaning.",
+    "learning_risk_uz": "Asosiy xavf — boshqaruvchi so‘z va ma’no o‘zgarishini ko‘rmasdan alohida ro‘yxatlarni yodlash. Fe’l + to‘ldiruvchi + misol + ma’nodan iborat shaxsiy qoliplar bankini yarating.",
+    "outcomes_en": [
+      "Recognise common verb/adjective/preposition patterns.",
+      "Contrast infinitive and -ing where meaning changes.",
+      "Use perception, used-to and purpose structures accurately."
+    ],
+    "evidence_en": "The learner can select a complement pattern and explain its effect in a new context.",
+    "evidence_uz": "O‘quvchi yangi kontekstda to‘ldiruvchi qolipini tanlaydi va uning ma’noga ta’sirini izohlaydi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 6,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Verb + to-infinitive/-ing; verb + object + complement; adjective + infinitive; preposition + -ing; remember/stop/try/regret; perception verbs; used to/be used to; maqsad.",
+    "prerequisites": [
+      "F07"
+    ],
+    "next_b2_modules": [
+      "GP-09",
+      "GP-12"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Fe’l, sifat va predlogdan keyin keladigan keng tarqalgan qoliplarni tanish.",
+      "Ma’no o‘zgaradigan joylarda infinitive va -ing shakllarini farqlash.",
+      "Perception, used-to va maqsad konstruksiyalarini to‘g‘ri ishlatish."
+    ],
+    "form_en": "Verb patterns include to-infinitive, bare infinitive and -ing form. Prepositions are normally followed by -ing. Some verbs change meaning with the pattern; purpose can be expressed with to / in order to / so as to / so that.",
+    "form_uz": "Fe’l qoliplari to-infinitive, bare infinitive va -ing shaklini o‘z ichiga oladi. Predlogdan keyin odatda -ing keladi. Ayrim fe’llarda qolip o‘zgarsa ma’no ham o‘zgaradi; maqsad to / in order to / so as to / so that bilan ifodalanadi.",
+    "contrast_en": "Some patterns are fixed; some verbs accept both forms with a meaning change. Remember to do = remember a duty; remember doing = recall a past action.",
+    "contrast_uz": "Ayrim qoliplar qat’iy; ayrim fe’llar ikkala shaklni oladi, ammo ma’no o‘zgaradi. Remember to do — bajarilishi kerak bo‘lgan ishni eslash; remember doing — o‘tgan ishni esga olish.",
+    "transfer_task_en": "Write four sentences using different verb patterns: -ing, to-infinitive, a meaning-changing pair and a purpose infinitive.",
+    "transfer_task_uz": "Turli fe’l qoliplarini qo‘llab to‘rtta gap yozing: -ing, to-infinitive, ma’nosi o‘zgaradigan juftlik va maqsad infinitivi.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F10",
+    "title_en": "Nouns, countability and agreement",
+    "title_uz": "Otlar, sanalish va moslashuv",
+    "units": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "unit_references": [
+      {
+        "unit": 76,
+        "title": "Countable and uncountable nouns",
+        "printed_page": 180
+      },
+      {
+        "unit": 77,
+        "title": "A carton of milk, a piece of information, etc.",
+        "printed_page": 182
+      },
+      {
+        "unit": 78,
+        "title": "Nouns that can be either countable or uncountable",
+        "printed_page": 184
+      },
+      {
+        "unit": 79,
+        "title": "Agreement",
+        "printed_page": 186
+      },
+      {
+        "unit": 80,
+        "title": "Singular or plural?",
+        "printed_page": 188
+      },
+      {
+        "unit": 81,
+        "title": "Pair nouns and group nouns",
+        "printed_page": 190
+      },
+      {
+        "unit": 82,
+        "title": "Two nouns together",
+        "printed_page": 192
+      }
+    ],
+    "focus_en": "Control noun phrase structure and agreement by understanding countability, number, group nouns and noun combinations.",
+    "focus_uz": "Sanalish, birlik-ko‘plik, jamoa otlari va ot birikmalarini tushunib, noun phrase va agreementni boshqarish.",
+    "scope_en": "Countable/uncountable nouns; partitives; variable countability; agreement; singular/plural; pair/group nouns; noun+noun compounds.",
+    "meaning_en": "Countability affects determiners and quantifiers. Agreement depends on the grammatical head and the meaning of certain collective expressions. Noun compounds usually have a head noun that controls the central meaning.",
+    "meaning_uz": "Sanalish artikl va quantifier tanloviga ta’sir qiladi. Agreement grammatik bosh so‘zga va ayrim collective ifodalarning ma’nosiga bog‘liq. Noun compound odatda markaziy ma’noni boshqaradigan bosh otga ega.",
+    "use_en": "Do not assume a word is always countable or uncountable; check the intended meaning. Use a partitive when an uncountable noun needs a countable unit.",
+    "use_uz": "So‘z har doim sanaladigan yoki sanalmaydigan bo‘ladi deb o‘ylamang; mo‘ljallangan ma’noni tekshiring. Sanalmaydigan otga sanaladigan birlik kerak bo‘lsa partitive ishlating.",
+    "examples": [
+      {
+        "en": "The equipment is stored in two large cases.",
+        "uz": "Uskunalar ikkita katta qutida saqlanadi.",
+        "note": "Equipment is uncountable in this use; cases are countable."
+      },
+      {
+        "en": "A pair of scissors was left on the desk.",
+        "uz": "Stol ustida bir qaychi qolib ketgan edi.",
+        "note": "Pair noun controls agreement in this construction."
+      }
+    ],
+    "learning_risk_en": "Learners often focus on the nearest noun rather than the head of the noun phrase. Underline the head noun before choosing the verb or quantifier.",
+    "learning_risk_uz": "O‘quvchi noun phrase boshini emas, eng yaqin otni ko‘rib qolishi mumkin. Fe’l yoki quantifier tanlashdan oldin bosh otning tagini chizing.",
+    "outcomes_en": [
+      "Classify noun meanings by countability.",
+      "Use units/partitives and agreement patterns.",
+      "Analyse compounds and pair/group nouns."
+    ],
+    "evidence_en": "The learner can edit a descriptive paragraph for noun phrase accuracy and agreement.",
+    "evidence_uz": "O‘quvchi tavsifiy matndagi noun phrase va agreement xatolarini tahrir qila oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 3,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Sanaladigan/sanalmaydigan otlar; o‘lchov birliklari; sanalishning o‘zgarishi; agreement; birlik/ko‘plik; juft/jamoa otlari; ot+ot birikmalari.",
+    "prerequisites": [
+      "F01"
+    ],
+    "next_b2_modules": [
+      "GP-04",
+      "GP-08"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Ot ma’nosini countability bo‘yicha tasniflash.",
+      "O‘lchov birliklari/partitive va agreement qoliplarini ishlatish.",
+      "Qo‘shma otlar hamda juft/guruh otlarini tahlil qilish."
+    ],
+    "form_en": "Nouns may be countable or uncountable; countable nouns have singular/plural forms and quantifier choices depend on countability. Agreement is controlled by the grammatical head, not automatically by the nearest noun.",
+    "form_uz": "Otlar sanaladigan yoki sanalmaydigan bo‘ladi; sanaladigan otlar birlik/ko‘plik shakliga ega. Miqdor bildiruvchi birlik tanlovi sanalishga bog‘liq. Fe’l moslashuvi ko‘pincha eng yaqin otga emas, grammatik bosh so‘zga qarab belgilanadi.",
+    "contrast_en": "Countability controls determiners and plural forms. In complex subjects, locate the head noun before choosing singular/plural agreement.",
+    "contrast_uz": "Sanalish determiner va ko‘plik shakliga ta’sir qiladi. Murakkab egada birlik/ko‘plikni tanlashdan oldin bosh otni toping.",
+    "transfer_task_en": "Describe a workplace or study area using countable and uncountable nouns, measure phrases and correct agreement.",
+    "transfer_task_uz": "Ish yoki o‘qish joyini sanaladigan/sanalmaydigan otlar, measure phrase va to‘g‘ri subject–verb agreement bilan tasvirlang.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F11",
+    "title_en": "Articles, determiners and quantifiers",
+    "title_uz": "Artikllar, determiners va miqdor bildiruvchilar",
+    "units": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ],
+    "unit_references": [
+      {
+        "unit": 83,
+        "title": "A/an and the (1)",
+        "printed_page": 196
+      },
+      {
+        "unit": 84,
+        "title": "A/an and the (2)",
+        "printed_page": 198
+      },
+      {
+        "unit": 85,
+        "title": "A/an, one and some",
+        "printed_page": 200
+      },
+      {
+        "unit": 86,
+        "title": "Cars or the cars?",
+        "printed_page": 202
+      },
+      {
+        "unit": 87,
+        "title": "Prison, school, bed, etc.",
+        "printed_page": 204
+      },
+      {
+        "unit": 88,
+        "title": "On Friday, for lunch, etc.",
+        "printed_page": 206
+      },
+      {
+        "unit": 89,
+        "title": "Quite a, such a, what a, etc.",
+        "printed_page": 208
+      },
+      {
+        "unit": 90,
+        "title": "Place names and the",
+        "printed_page": 210
+      },
+      {
+        "unit": 91,
+        "title": "This, that, these and those",
+        "printed_page": 216
+      },
+      {
+        "unit": 92,
+        "title": "My, your, etc. and mine, yours, etc.",
+        "printed_page": 218
+      },
+      {
+        "unit": 93,
+        "title": "The possessive form and of",
+        "printed_page": 220
+      },
+      {
+        "unit": 94,
+        "title": "Some and any",
+        "printed_page": 222
+      },
+      {
+        "unit": 95,
+        "title": "A lot of, many, much, (a) few and (a) little",
+        "printed_page": 224
+      },
+      {
+        "unit": 96,
+        "title": "All, half, most, some, no and none",
+        "printed_page": 226
+      },
+      {
+        "unit": 97,
+        "title": "Every, each, whole, both, either and neither",
+        "printed_page": 228
+      }
+    ],
+    "focus_en": "Build noun phrases from reference and quantity: whether a listener can identify the referent, whether it is general or specific, and how much or how many is meant.",
+    "focus_uz": "Noun phrase’ni referent va miqdor asosida tuzing: tinglovchi nimani nazarda tutayotganingizni aniqlay oladimi, ma’no umumiy yoki aniqmi, qancha/n nechta nazarda tutilgan?",
+    "scope_en": "A/an/the/zero article; one/some; general vs specific reference; institutional/place expressions; time phrases; demonstratives; possessive determiners/pronouns; some/any; quantity words; each/every/both/either/neither.",
+    "meaning_en": "Articles signal how a noun is introduced or identified. Determiners specify reference, ownership or quantity. Quantifier choice depends on countability and whether the meaning is total, partial, small or large quantity.",
+    "meaning_uz": "Article otni qanday tanishtirish yoki aniqlashni ko‘rsatadi. Determiner referent, egalik yoki miqdorni belgilaydi. Quantifier tanlovi sanalish va umumiy, qisman, oz yoki ko‘p miqdor ma’nosiga bog‘liq.",
+    "use_en": "Avoid translating articles directly from Uzbek. Decide whether the noun is identifiable to the reader, whether it is one of many, and whether the reference is general.",
+    "use_uz": "Artikllarni o‘zbekchadan to‘g‘ridan-to‘g‘ri tarjima qilmang. Ot tinglovchi uchun aniqmi, ko‘plardan bittasimi yoki umumiy ma’nodami — shuni aniqlang.",
+    "examples": [
+      {
+        "en": "The report compares several solutions; one option is cheaper than the others.",
+        "uz": "Hisobot bir nechta yechimni taqqoslaydi; variantlardan biri boshqalaridan arzonroq.",
+        "note": "Specific report, set of options, one member of a set."
+      },
+      {
+        "en": "Few applicants met every requirement.",
+        "uz": "Kam sonli nomzod barcha talabga javob berdi.",
+        "note": "Few = small number; every = each item in the set."
+      }
+    ],
+    "learning_risk_en": "A major issue is treating article choice as a word-by-word translation exercise. Read the whole discourse and track whether the referent is new, known or general.",
+    "learning_risk_uz": "Asosiy muammo — article tanlovini so‘zma-so‘z tarjimaga aylantirish. Butun matnni o‘qib, referent yangi, ma’lum yoki umumiy ekanini kuzating.",
+    "outcomes_en": [
+      "Choose articles from reference and identifiability.",
+      "Control possessive and demonstrative forms.",
+      "Select quantifiers by countability and intended amount."
+    ],
+    "evidence_en": "The learner can edit a full paragraph for reference, article and quantity accuracy.",
+    "evidence_uz": "O‘quvchi butun paragrafdagi referent, article va miqdor shakllarini tahrir qila oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 5,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "A/an/the/nol article; one/some; umumiy va aniq referent; joy/muassasa ifodalari; vaqt birikmalari; ko‘rsatish va egalik determiners; some/any; miqdor so‘zlari; each/every/both/either/neither.",
+    "prerequisites": [
+      "F10"
+    ],
+    "next_b2_modules": [
+      "GP-04",
+      "GP-14"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Referentning aniqligi va ma’lumligiga qarab artikl tanlash.",
+      "Egalik va ko‘rsatish shakllarini boshqarish.",
+      "Sanalish va ko‘zlangan miqdorga qarab quantifier tanlash."
+    ],
+    "form_en": "Articles and determiners precede nouns; choice depends on identifiability, reference and countability. Quantifiers include some/any, much/many, few/little, each/every, both/either/neither and related forms.",
+    "form_uz": "Artikl va determiner ot oldidan keladi; tanlov otning tinglovchiga qanchalik ma’lumligi, referenti va sanalishiga bog‘liq. Miqdor bildiruvchilarga some/any, much/many, few/little, each/every, both/either/neither va boshqa shakllar kiradi.",
+    "contrast_en": "A/an introduces a non-identified singular count noun; the points to an identifiable reference; zero article often expresses general meaning. Much/many and few/little depend on countability.",
+    "contrast_uz": "A/an hali aniqlanmagan birlik sanaladigan otni kiritadi; the ma’lum referentni ko‘rsatadi; artiklsiz shakl ko‘pincha umumiy ma’no beradi. Much/many va few/little sanalishga bog‘liq.",
+    "transfer_task_en": "Write a short notice using a/an, the, zero article, two quantifiers and one possessive determiner. Explain each choice.",
+    "transfer_task_uz": "A/an, the, artiklsiz shakl, ikkita quantifier va bitta possessive determiner ishlatilgan qisqa e’lon yozing. Tanlovlarni izohlang.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F12",
+    "title_en": "Pronouns and reference",
+    "title_uz": "Olmoshlar va referent",
+    "units": [
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+    ],
+    "unit_references": [
+      {
+        "unit": 98,
+        "title": "Personal pronouns, e.g. I, you",
+        "printed_page": 232
+      },
+      {
+        "unit": 99,
+        "title": "There and it",
+        "printed_page": 234
+      },
+      {
+        "unit": 100,
+        "title": "Reflexive pronouns",
+        "printed_page": 236
+      },
+      {
+        "unit": 101,
+        "title": "Emphatic pronouns and each other",
+        "printed_page": 238
+      },
+      {
+        "unit": 102,
+        "title": "The pronoun one/ones",
+        "printed_page": 240
+      },
+      {
+        "unit": 103,
+        "title": "Everyone, something, etc.",
+        "printed_page": 242
+      }
+    ],
+    "focus_en": "Make reference clear and avoid repetition by selecting the right pronoun form and checking what it refers to.",
+    "focus_uz": "To‘g‘ri olmosh shaklini tanlab, uning nimaga ishora qilayotganini tekshirish orqali referentni aniq saqlash va takrorni kamaytirish.",
+    "scope_en": "Personal pronouns; there/it; reflexive and emphatic pronouns; each other; one/ones; indefinite pronouns.",
+    "meaning_en": "Pronouns point back to people, things or ideas, or introduce an expected subject. Form depends on grammatical role; reference must be recoverable from context.",
+    "meaning_uz": "Olmoshlar odam, narsa yoki fikrga qayta ishora qiladi yoki kutilgan ega vazifasini bajaradi. Shakl grammatik vazifaga bog‘liq; referent kontekstdan aniqlanishi kerak.",
+    "use_en": "A pronoun can be grammatically correct but unclear if two possible antecedents are nearby. Repeat the noun when clarity is more important than avoiding repetition.",
+    "use_uz": "Olmosh grammatik jihatdan to‘g‘ri bo‘lsa ham, yonma-yon ikkita ehtimoliy referent tursa noaniq bo‘lishi mumkin. Aniqlik takrordan muhim bo‘lsa, otni qayta ishlating.",
+    "examples": [
+      {
+        "en": "The two departments support each other during the audit.",
+        "uz": "Audit davomida ikki bo‘lim bir-birini qo‘llab-quvvatlaydi.",
+        "note": "Reciprocal reference."
+      },
+      {
+        "en": "The old model is reliable, but the newer one is lighter.",
+        "uz": "Eski model ishonchli, ammo yangiroq modeli yengilroq.",
+        "note": "One substitutes for a singular countable noun."
+      }
+    ],
+    "learning_risk_en": "Learners may choose pronoun form but lose the referent across a paragraph. Trace each pronoun to its antecedent and check number/person.",
+    "learning_risk_uz": "O‘quvchi olmosh shaklini tanlaydi, ammo paragraf davomida referentni yo‘qotishi mumkin. Har bir olmoshni antecedentiga bog‘lab, son va shaxsni tekshiring.",
+    "outcomes_en": [
+      "Choose pronoun forms by grammatical role.",
+      "Use reflexive, emphatic and reciprocal forms meaningfully.",
+      "Keep reference clear across sentences."
+    ],
+    "evidence_en": "The learner can revise a paragraph to remove ambiguous reference while preserving cohesion.",
+    "evidence_uz": "O‘quvchi bog‘liqlikni saqlagan holda noaniq referentlarni bartaraf etib paragrafni tahrirlay oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 3,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Personal pronouns; there/it; reflexive va emphatic pronouns; each other; one/ones; noaniq olmoshlar.",
+    "prerequisites": [
+      "F10",
+      "F11"
+    ],
+    "next_b2_modules": [
+      "GP-14"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Grammatik vazifaga qarab olmosh shaklini tanlash.",
+      "Reflexive, emphatic va reciprocal shakllarni ma’noli ishlatish.",
+      "Gaplar orasida olmosh nimaga ishora qilayotganini aniq saqlash."
+    ],
+    "form_en": "Pronouns take forms according to grammatical role. Possessive determiners precede nouns; possessive pronouns replace a noun phrase. Reflexive, reciprocal and indefinite pronouns serve distinct reference functions.",
+    "form_uz": "Olmosh shakli gapdagi grammatik vazifaga qarab tanlanadi. Egalik determinativlari otdan oldin keladi; egalik olmoshlari esa ot birikmasining o‘rnini bosadi. O‘zlik, o‘zaro va noaniq olmoshlar turli referens vazifasini bajaradi.",
+    "contrast_en": "A possessive determiner needs a noun after it; a possessive pronoun stands alone. Reflexive forms point back to the subject; each other expresses reciprocal action.",
+    "contrast_uz": "Egalik determinatividan keyin ot keladi; egalik olmoshi mustaqil ishlatiladi. Reflexive shakl egaga qaytadi; each other o‘zaro harakatni bildiradi.",
+    "transfer_task_en": "Write a short paragraph using an object pronoun, a possessive pronoun, a reflexive or reciprocal form and one/ones. Keep reference clear.",
+    "transfer_task_uz": "Object pronoun, possessive pronoun, reflexive yoki reciprocal shakl hamda one/ones qatnashgan qisqa paragraf yozing. Referent aniq bo‘lsin.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F13",
+    "title_en": "Adjectives, adverbs and comparison",
+    "title_uz": "Sifatlar, ravishlar va taqqoslash",
+    "units": [
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ],
+    "unit_references": [
+      {
+        "unit": 104,
+        "title": "Adjectives",
+        "printed_page": 246
+      },
+      {
+        "unit": 105,
+        "title": "The order of adjectives",
+        "printed_page": 248
+      },
+      {
+        "unit": 106,
+        "title": "The old, the rich, etc.",
+        "printed_page": 250
+      },
+      {
+        "unit": 107,
+        "title": "Interesting and interested",
+        "printed_page": 252
+      },
+      {
+        "unit": 108,
+        "title": "Adjective or adverb? (1)",
+        "printed_page": 254
+      },
+      {
+        "unit": 109,
+        "title": "Adjective or adverb? (2)",
+        "printed_page": 256
+      },
+      {
+        "unit": 110,
+        "title": "Comparative and superlative forms",
+        "printed_page": 260
+      },
+      {
+        "unit": 111,
+        "title": "Comparative and superlative patterns (1)",
+        "printed_page": 264
+      },
+      {
+        "unit": 112,
+        "title": "Comparative and superlative patterns (2)",
+        "printed_page": 266
+      },
+      {
+        "unit": 113,
+        "title": "Adverbs and word order",
+        "printed_page": 270
+      },
+      {
+        "unit": 114,
+        "title": "Yet, still and already",
+        "printed_page": 274
+      },
+      {
+        "unit": 115,
+        "title": "Adverbs of degree, e.g. very, quite",
+        "printed_page": 276
+      },
+      {
+        "unit": 116,
+        "title": "Quite and rather",
+        "printed_page": 278
+      },
+      {
+        "unit": 117,
+        "title": "Too and enough",
+        "printed_page": 280
+      }
+    ],
+    "focus_en": "Describe qualities, manner, degree and comparison precisely; keep the grammatical role of each modifier clear.",
+    "focus_uz": "Xususiyat, usul, daraja va taqqoslashni aniq ifodalash; har bir modifierning grammatik vazifasini to‘g‘ri saqlash.",
+    "scope_en": "Adjective function/order; the + adjective groups; -ed/-ing adjectives; adjective/adverb distinction; comparative/superlative patterns; adverb position; degree adverbs; too/enough.",
+    "meaning_en": "Adjectives typically modify nouns or complement subjects; adverbs modify verbs, adjectives, other adverbs or clauses. Comparative forms express relative difference; degree words adjust intensity or sufficiency.",
+    "meaning_uz": "Sifat odatda otni aniqlaydi yoki ega haqida ma’lumot beradi; ravish fe’l, sifat, boshqa ravish yoki butun gapni o‘zgartiradi. Comparative nisbiy farqni; degree so‘zlari kuch yoki yetarlilikni bildiradi.",
+    "use_en": "Meaning and position matter: “hard” and “hardly” are not interchangeable; “too” signals excess, while “enough” signals sufficiency.",
+    "use_uz": "Ma’no va o‘rin muhim: “hard” va “hardly” bir-birining o‘rnida kelmaydi; “too” ortiqchalikni, “enough” yetarlilikni bildiradi.",
+    "examples": [
+      {
+        "en": "The revised process is considerably more efficient.",
+        "uz": "Yangilangan jarayon ancha samaraliroq.",
+        "note": "Adverb modifies comparative adjective."
+      },
+      {
+        "en": "The instructions were clear enough for new staff.",
+        "uz": "Ko‘rsatmalar yangi xodimlar uchun yetarlicha aniq edi.",
+        "note": "Enough after adjective."
+      }
+    ],
+    "learning_risk_en": "Learners often add modifiers without checking their scope or position. Underline the word being modified, then place the adverb where its meaning is clear.",
+    "learning_risk_uz": "O‘quvchi modifier qo‘shadi-yu, uning qaysi so‘zga tegishli ekanini yoki o‘rnini tekshirmaydi. O‘zgartirilayotgan so‘zning tagini chizing, so‘ng ravishni ma’no aniq bo‘ladigan joyga qo‘ying.",
+    "outcomes_en": [
+      "Distinguish adjective and adverb roles.",
+      "Build comparative/superlative patterns and degree.",
+      "Edit modifier order and placement."
+    ],
+    "evidence_en": "The learner can make precise comparisons and edit a description for modifier accuracy.",
+    "evidence_uz": "O‘quvchi aniq taqqoslash tuzadi va tavsifdagi modifierlarni to‘g‘ri joylashtiradi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 5,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Sifat vazifasi va tartibi; the + adjective; -ed/-ing sifatlar; adjective/adverb farqi; comparative/superlative; ravish o‘rni; daraja ravishlari; too/enough.",
+    "prerequisites": [
+      "F10",
+      "F11"
+    ],
+    "next_b2_modules": [
+      "GP-06"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Sifat va ravish vazifalarini farqlash.",
+      "Comparative/superlative va daraja qoliplarini tuzish.",
+      "Aniqlovchi/ravish tartibi va joylashuvini tahrirlash."
+    ],
+    "form_en": "Adjectives modify nouns or act as complements; adverbs modify verbs, adjectives, other adverbs or clauses. Comparison uses comparative/superlative patterns; degree and position affect meaning.",
+    "form_uz": "Sifatlar otni aniqlaydi yoki kesim tarkibida keladi; ravishlar fe’l, sifat, boshqa ravish yoki butun gapni o‘zgartiradi. Taqqoslash comparative/superlative qoliplari bilan tuziladi; daraja va o‘rin ma’noga ta’sir qiladi.",
+    "contrast_en": "An adjective describes a noun; an adverb modifies an action or degree. Too signals excess; enough signals sufficiency.",
+    "contrast_uz": "Sifat otni tavsiflaydi; ravish harakat yoki darajani o‘zgartiradi. Too ortiqchalikni, enough yetarlilikni bildiradi.",
+    "transfer_task_en": "Compare two options using an adjective, an adverb, a comparative and too/enough. Check word order.",
+    "transfer_task_uz": "Ikki variantni sifat, ravish, comparative va too/enough bilan taqqoslang. So‘z tartibini tekshiring.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F14",
+    "title_en": "Prepositions of time, place and pattern",
+    "title_uz": "Vaqt, joy va qolip predloglari",
+    "units": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "unit_references": [
+      {
+        "unit": 118,
+        "title": "Prepositions of place",
+        "printed_page": 284
+      },
+      {
+        "unit": 119,
+        "title": "In, on and at (place)",
+        "printed_page": 288
+      },
+      {
+        "unit": 120,
+        "title": "In, on and at (time)",
+        "printed_page": 290
+      },
+      {
+        "unit": 121,
+        "title": "For, since, ago and before",
+        "printed_page": 292
+      },
+      {
+        "unit": 122,
+        "title": "During or while? By or until? As or like?",
+        "printed_page": 294
+      },
+      {
+        "unit": 123,
+        "title": "Preposition + noun, e.g. on holiday",
+        "printed_page": 296
+      },
+      {
+        "unit": 124,
+        "title": "Noun + preposition, e.g. trouble with",
+        "printed_page": 298
+      },
+      {
+        "unit": 125,
+        "title": "Adjective + preposition, e.g. proud of",
+        "printed_page": 300
+      }
+    ],
+    "focus_en": "Learn prepositions as relationships and as parts of fixed word patterns, not as isolated one-to-one translations.",
+    "focus_uz": "Predloglarni bittalab tarjima qilinadigan so‘z sifatida emas, munosabat va turg‘un so‘z qolipining qismi sifatida o‘rganish.",
+    "scope_en": "Place prepositions; in/on/at for place and time; for/since/ago/before; during/while/by/until/as/like; preposition+noun; noun+preposition; adjective+preposition.",
+    "meaning_en": "Prepositions locate events in space or time and are also selected by nouns/adjectives. The correct choice depends on the relation and the lexical pattern.",
+    "meaning_uz": "Predloglar voqeani makon yoki vaqtga joylashtiradi, shuningdek ot/sifat tomonidan boshqarilishi mumkin. To‘g‘ri tanlov munosabat va leksik qolipga bog‘liq.",
+    "use_en": "Do not build a universal translation table. Learn a phrase as a unit and compare contrasts in meaningful contexts.",
+    "use_uz": "Barcha vaziyatga mos universal tarjima jadvali tuzmang. Birikmani yaxlit o‘rganing va farqlarni mazmunli kontekstda taqqoslang.",
+    "examples": [
+      {
+        "en": "The workshop runs from Tuesday until Thursday.",
+        "uz": "Seminar seshanbadan payshanbagacha davom etadi.",
+        "note": "Time span boundary."
+      },
+      {
+        "en": "She is responsible for quality control.",
+        "uz": "U sifat nazorati uchun mas’ul.",
+        "note": "Adjective + preposition pattern."
+      }
+    ],
+    "learning_risk_en": "Memorising only “in = ichida” or “at = da” creates transfer errors. Store prepositions in phrase frames with a sample sentence.",
+    "learning_risk_uz": "Faqat “in = ichida” yoki “at = da” deb yodlash ko‘chirish xatolarini keltiradi. Predloglarni namuna gapli birikma qolipida saqlang.",
+    "outcomes_en": [
+      "Locate time and place relations.",
+      "Contrast common time prepositions.",
+      "Learn noun/adjective + preposition patterns as chunks."
+    ],
+    "evidence_en": "The learner can use prepositional phrases accurately in an itinerary and a formal description.",
+    "evidence_uz": "O‘quvchi marshrut va rasmiy tavsifda predlogli birikmalarni to‘g‘ri ishlata oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 4,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Joy predloglari; in/on/at (joy va vaqt); for/since/ago/before; during/while/by/until/as/like; preposition+noun; noun+preposition; adjective+preposition.",
+    "prerequisites": [
+      "F02",
+      "F03"
+    ],
+    "next_b2_modules": [
+      "GP-03"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Vaqt va joy munosabatlarini aniqlash.",
+      "Keng tarqalgan vaqt predloglarini taqqoslash.",
+      "Ot/sifat + predlog qoliplarini yaxlit birikma sifatida o‘rganish."
+    ],
+    "form_en": "Prepositions form relations of time/place and lexical patterns. Learn in/on/at by relation and phrase; contrast for/since/ago/before, during/while and by/until in context.",
+    "form_uz": "Predloglar vaqt/joy munosabatini hamda leksik qoliplarni hosil qiladi. In/on/at ni munosabat va birikma asosida o‘rganing; for/since/ago/before, during/while va by/until farqlarini kontekstda ajrating.",
+    "contrast_en": "During is followed by a noun phrase; while introduces a clause. By marks a deadline; until marks continuation up to a point.",
+    "contrast_uz": "During dan keyin ot birikmasi; while dan keyin gap keladi. By muddatning oxirgi chegarasini, until esa shu nuqtagacha davom etishni bildiradi.",
+    "transfer_task_en": "Describe a schedule and a location using in/on/at, for/since and by/until. Include during or while correctly.",
+    "transfer_task_uz": "Jadval va joyni in/on/at, for/since hamda by/until bilan tasvirlang. During yoki while ni to‘g‘ri ishlating.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F15",
+    "title_en": "Prepositional verbs and phrasal verbs",
+    "title_uz": "Predlogli va phrasal fe’llar",
+    "units": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ],
+    "unit_references": [
+      {
+        "unit": 126,
+        "title": "Prepositional verbs, e.g. wait for",
+        "printed_page": 304
+      },
+      {
+        "unit": 127,
+        "title": "Verb + object + preposition",
+        "printed_page": 306
+      },
+      {
+        "unit": 128,
+        "title": "Phrasal verbs (1)",
+        "printed_page": 308
+      },
+      {
+        "unit": 129,
+        "title": "Phrasal verbs (2)",
+        "printed_page": 310
+      },
+      {
+        "unit": 130,
+        "title": "Phrasal verbs (3)",
+        "printed_page": 312
+      },
+      {
+        "unit": 131,
+        "title": "Verb + adverb + preposition",
+        "printed_page": 314
+      }
+    ],
+    "focus_en": "Treat multi-word verbs as lexical units and pay attention to particle, object position and meaning in context.",
+    "focus_uz": "Ko‘p so‘zli fe’llarni leksik birlik sifatida o‘rganish; particle, object o‘rni va kontekstdagi ma’noga e’tibor berish.",
+    "scope_en": "Prepositional verbs; verb+object+preposition; phrasal verbs; verb+adverb+preposition.",
+    "meaning_en": "A prepositional verb selects a preposition as part of its pattern. A phrasal verb combines a verb and particle; some are separable, and the object position can be constrained.",
+    "meaning_uz": "Prepositional verb o‘z qolipida predlogni talab qiladi. Phrasal verb fe’l va particledan tuziladi; ayrimlari ajraladi va object o‘rni bo‘yicha cheklovlar bo‘ladi.",
+    "use_en": "Do not infer meaning from each word separately. Record the full verb phrase, transitivity, separability and one natural context.",
+    "use_uz": "Ma’noni har bir so‘zdan alohida taxmin qilmang. To‘liq fe’l birikmasi, transitivity, ajralish imkoniyati va tabiiy kontekstni qayd eting.",
+    "examples": [
+      {
+        "en": "The committee looked into the complaint.",
+        "uz": "Qo‘mita shikoyatni tekshirdi.",
+        "note": "Prepositional verb as a unit."
+      },
+      {
+        "en": "Please turn the projector off before leaving.",
+        "uz": "Ketishdan oldin projektorni o‘chirib qo‘ying.",
+        "note": "Separable phrasal verb with noun object."
+      }
+    ],
+    "learning_risk_en": "The common problem is storing only a rough translation and losing grammar behaviour. Add a pattern field to every vocabulary note.",
+    "learning_risk_uz": "Keng tarqalgan muammo — faqat taxminiy tarjimani saqlab, grammatik xususiyatini unutish. Har bir lug‘at qaydiga qolip maydonini qo‘shing.",
+    "outcomes_en": [
+      "Distinguish prepositional and phrasal verb patterns.",
+      "Identify separable and inseparable behaviour where relevant.",
+      "Use multi-word verbs in context."
+    ],
+    "evidence_en": "The learner can interpret and use a selected multi-word verb in a new short text.",
+    "evidence_uz": "O‘quvchi tanlangan ko‘p so‘zli fe’lni yangi qisqa matnda tushunadi va ishlatadi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 3,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Prepositional verbs; verb+object+preposition; phrasal verbs; verb+adverb+preposition.",
+    "prerequisites": [
+      "F14"
+    ],
+    "next_b2_modules": [],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Prepositional va phrasal verb qoliplarini farqlash.",
+      "Kerakli joyda ajraladigan va ajralmaydigan xususiyatlarni aniqlash.",
+      "Ko‘p so‘zli fe’llarni kontekstda ishlatish."
+    ],
+    "form_en": "A prepositional verb selects a preposition; a phrasal verb combines a verb and particle, sometimes with a second particle. Transitive phrasal verbs may be separable or inseparable; pronoun objects have position constraints.",
+    "form_uz": "Prepositional verb ma’lum predlogni talab qiladi; phrasal verb fe’l va particle, ba’zan ikkinchi particle bilan birikadi. O‘timli phrasal verb ajraladigan yoki ajralmaydigan bo‘lishi mumkin; olmosh objectning o‘rni cheklangan.",
+    "contrast_en": "A prepositional verb keeps its selected preposition; a separable phrasal verb may place a noun object between verb and particle, but pronouns normally go there.",
+    "contrast_uz": "Prepositional verb o‘z predlogini saqlaydi; ajraladigan phrasal verbda ot object fe’l va particle orasiga kirishi mumkin, olmosh esa odatda shu joyga qo‘yiladi.",
+    "transfer_task_en": "Use three multi-word verbs in a short message. Show one separable phrasal verb with a pronoun object.",
+    "transfer_task_uz": "Qisqa xabarda uchta multi-word verb ishlating. Ajraladigan phrasal verbni olmosh object bilan ko‘rsating.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F16",
+    "title_en": "Reported speech and reporting patterns",
+    "title_uz": "O‘zlashtirma gap va reporting qoliplari",
+    "units": [
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "unit_references": [
+      {
+        "unit": 132,
+        "title": "Direct speech and reported speech",
+        "printed_page": 318
+      },
+      {
+        "unit": 133,
+        "title": "Reported speech: person, place and time",
+        "printed_page": 320
+      },
+      {
+        "unit": 134,
+        "title": "Reported speech: the tense change",
+        "printed_page": 322
+      },
+      {
+        "unit": 135,
+        "title": "Reported questions",
+        "printed_page": 324
+      },
+      {
+        "unit": 136,
+        "title": "Reported requests, offers, etc.",
+        "printed_page": 326
+      }
+    ],
+    "focus_en": "Report what another person said, asked or requested while keeping person, time, place, tense and reporting pattern consistent.",
+    "focus_uz": "Boshqa shaxs aytgan, so‘ragan yoki iltimos qilgan fikrni shaxs, vaqt, joy, zamon va reporting qolipini mos saqlagan holda yetkazish.",
+    "scope_en": "Direct/reported speech; person/place/time shifts; tense change; reported questions; reported requests/offers; reporting verb patterns.",
+    "meaning_en": "Reported speech changes viewpoint: pronouns and time/place references may shift. Tense backshift depends on the reporting context, and reporting verbs select different complements.",
+    "meaning_uz": "Reported speech nuqtayi nazarni o‘zgartiradi: olmosh, vaqt va joy ko‘rsatkichlari almashishi mumkin. Backshift reporting kontekstiga bog‘liq; reporting fe’llar turli to‘ldiruvchi qoliplarini talab qiladi.",
+    "use_en": "Do not apply backshift mechanically. Track who is speaking, when the original statement was made and whether the information remains current.",
+    "use_uz": "Backshift ni avtomatik qo‘llamang. Kim gapirganini, gap qachon aytilganini va ma’lumot hanuz dolzarb ekanini kuzating.",
+    "examples": [
+      {
+        "en": "“I will send the revised plan tomorrow,” Maya said. → Maya said that she would send the revised plan the following day.",
+        "uz": "“Yangilangan rejani ertaga yuboraman”, dedi Maya. → Maya yangilangan rejani keyingi kuni yuborishini aytdi.",
+        "note": "Person, tense and time reference are adjusted to the reporting viewpoint."
+      },
+      {
+        "en": "The manager asked whether the figures were ready.",
+        "uz": "Menejer raqamlar tayyormi, deb so‘radi.",
+        "note": "Reported yes/no question uses statement word order."
+      }
+    ],
+    "learning_risk_en": "Learners may change tense but forget person/time reference or keep question inversion. Convert the sentence in stages: speaker → reference → clause pattern.",
+    "learning_risk_uz": "O‘quvchi zamonni o‘zgartirib, shaxs/vaqtni unutishi yoki savol inversiyasini saqlab qolishi mumkin. Gapni bosqichma-bosqich o‘zgartiring: so‘zlovchi → referent → ergash gap qolipi.",
+    "outcomes_en": [
+      "Report statements and questions.",
+      "Adjust pronouns and time/place reference.",
+      "Choose reporting verb patterns accurately."
+    ],
+    "evidence_en": "The learner can summarise an interview and preserve the speaker’s meaning.",
+    "evidence_uz": "O‘quvchi intervyuni qisqacha bayon qilib, so‘zlovchi ma’nosini saqlay oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 3,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Direct/reported speech; shaxs/joy/vaqt o‘zgarishi; tense backshift; reported questions; reported requests/offers; reporting verb qoliplari.",
+    "prerequisites": [
+      "F03",
+      "F06"
+    ],
+    "next_b2_modules": [
+      "GP-11"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Xabar va savollarni reported speech shaklida yetkazish.",
+      "Olmoshlar, vaqt va joy ko‘rsatkichlarini moslashtirish.",
+      "Reporting verb qoliplarini to‘g‘ri tanlash."
+    ],
+    "form_en": "Reported statements use a reporting clause and a reported clause; pronouns and time/place words may shift. Reported questions use statement word order. Reporting verbs select patterns such as that-clauses, to-infinitives or -ing forms.",
+    "form_uz": "Reported speech reporting clause va reported clause orqali tuziladi; olmoshlar hamda vaqt/joy so‘zlari o‘zgarishi mumkin. Reported questions darak gap tartibidan foydalanadi. Reporting verbs that-clause, to-infinitive yoki -ing kabi qoliplarni tanlaydi.",
+    "contrast_en": "Reported questions use statement order; reporting patterns vary by verb (tell someone to do, suggest doing/that-clause, admit doing). Backshift depends on context.",
+    "contrast_uz": "Reported question darak gap tartibidan foydalanadi; reporting qoliplari fe’lga qarab farq qiladi (tell someone to do, suggest doing/that-clause, admit doing). Backshift kontekstga bog‘liq.",
+    "transfer_task_en": "Report a statement, a question and a request. Adjust pronouns/time references and use three different reporting patterns.",
+    "transfer_task_uz": "Darak gap, savol va iltimosni reported speech shaklida bering. Olmosh/vaqt ifodalarini o‘zgartirib, uch xil reporting qolipidan foydalaning.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F17",
+    "title_en": "Relative clauses and participle structures",
+    "title_uz": "Relative clauses va participle tuzilmalari",
+    "units": [
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "unit_references": [
+      {
+        "unit": 137,
+        "title": "Relative clauses with who, which and that",
+        "printed_page": 330
+      },
+      {
+        "unit": 138,
+        "title": "The relative pronoun as object",
+        "printed_page": 332
+      },
+      {
+        "unit": 139,
+        "title": "Prepositions in relative clauses",
+        "printed_page": 334
+      },
+      {
+        "unit": 140,
+        "title": "Relative structures with whose, what and it",
+        "printed_page": 336
+      },
+      {
+        "unit": 141,
+        "title": "The use of relative clauses",
+        "printed_page": 338
+      },
+      {
+        "unit": 142,
+        "title": "Relative pronouns and relative adverbs",
+        "printed_page": 340
+      },
+      {
+        "unit": 143,
+        "title": "Relative clauses: participle and to-infinitive",
+        "printed_page": 342
+      }
+    ],
+    "focus_en": "Add identifying or extra information to a noun, manage reference and punctuation, and compress information with participle or infinitive structures.",
+    "focus_uz": "Otga uni aniqlaydigan yoki qo‘shimcha ma’lumot beradigan gap qo‘shish, referent va tinish belgilarini boshqarish, participle yoki infinitive yordamida ma’lumotni ixchamlashtirish.",
+    "scope_en": "Relative clauses with who/which/that; object relative pronouns; prepositions; whose/what/it; restrictive/non-restrictive use; relative adverbs; participles/to-infinitives.",
+    "meaning_en": "A relative clause identifies or describes a noun. Whether the information is essential affects punctuation and pronoun choice. Reduced structures can make writing more compact when the relationship is clear.",
+    "meaning_uz": "Relative clause otni aniqlaydi yoki tavsiflaydi. Ma’lumot zarur yoki qo‘shimcha ekani tinish belgisi va olmosh tanloviga ta’sir qiladi. Munosabat aniq bo‘lsa, qisqartirilgan tuzilmalar yozuvni ixchamlashtiradi.",
+    "use_en": "Do not remove a relative pronoun if it is the subject. Keep the antecedent clear and use commas when the clause adds non-essential information.",
+    "use_uz": "Relative pronoun ega bo‘lsa, uni tushirib qoldirmang. Antecedent aniq bo‘lsin; qo‘shimcha, zarur bo‘lmagan ma’lumotli clause vergul bilan ajratiladi.",
+    "examples": [
+      {
+        "en": "The archive, which was renovated last year, now holds digital records.",
+        "uz": "O‘tgan yili ta’mirlangan arxivda hozir raqamli yozuvlar saqlanadi.",
+        "note": "Non-essential extra information."
+      },
+      {
+        "en": "Applicants who meet the criteria will be contacted.",
+        "uz": "Mezonlarga javob beradigan arizachilar bilan bog‘laniladi.",
+        "note": "Identifying relative clause."
+      }
+    ],
+    "learning_risk_en": "The risk is using a relative clause without knowing whether it identifies the noun or merely adds information. Ask: which person/thing exactly, or what extra fact?",
+    "learning_risk_uz": "Xavf — relative clause otni aniqlayaptimi yoki faqat qo‘shimcha ma’lumot beryaptimi, bilmaslik. Savol bering: aynan qaysi shaxs/narsa yoki qanday qo‘shimcha fakt?",
+    "outcomes_en": [
+      "Build identifying and non-identifying relative clauses.",
+      "Use relative pronouns and prepositions in the correct role.",
+      "Recognise reduced participle and infinitive structures."
+    ],
+    "evidence_en": "The learner can combine short sentences into a coherent, accurate descriptive paragraph.",
+    "evidence_uz": "O‘quvchi qisqa gaplarni izchil va aniq tavsifiy paragrafga birlashtira oladi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 4,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Who/which/that bilan relative clauses; object relative pronouns; predloglar; whose/what/it; aniqlovchi va qo‘shimcha ma’lumotli clauses; relative adverbs; participle/to-infinitive.",
+    "prerequisites": [
+      "F09",
+      "F10"
+    ],
+    "next_b2_modules": [
+      "GP-12"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Aniqlovchi va qo‘shimcha ma’lumot beruvchi relative clause’larni tuzish.",
+      "Relative pronoun va predloglarni grammatik vazifasiga mos ishlatish.",
+      "Qisqartirilgan participle va infinitive tuzilmalarni tanish."
+    ],
+    "form_en": "A relative clause follows an antecedent and is introduced by a relative pronoun/adverb or a reduced participle/infinitive structure. Identifying and non-identifying clauses differ in meaning and punctuation.",
+    "form_uz": "Relative clause antecedentdan keyin keladi va relative pronoun/adverb yoki qisqartirilgan participle/infinitive tuzilmasi bilan boshlanadi. Identifying va non-identifying clause ma’no hamda tinish belgisi bilan farqlanadi.",
+    "contrast_en": "A defining clause identifies which person/thing; a non-defining clause adds extra information and is set off by commas. Object relative pronouns may sometimes be omitted; subject ones are retained.",
+    "contrast_uz": "Defining clause qaysi shaxs/narsa ekanini aniqlaydi; non-defining clause qo‘shimcha ma’lumot beradi va vergul bilan ajratiladi. Object relative pronoun ayrim hollarda tushishi mumkin, subject esa saqlanadi.",
+    "transfer_task_en": "Write two sentences: one with a defining relative clause and one with a non-defining clause. Add a reduced participle structure.",
+    "transfer_task_uz": "Defining relative clause va non-defining clause qatnashgan ikkita gap yozing. Qisqartirilgan participle tuzilmasini ham qo‘shing.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  },
+  {
+    "id": "F18",
+    "title_en": "Conditionals, wishes and linking",
+    "title_uz": "Shart gaplar, wish va bog‘lovchilar",
+    "units": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153
+    ],
+    "unit_references": [
+      {
+        "unit": 144,
+        "title": "Conditionals (1)",
+        "printed_page": 346
+      },
+      {
+        "unit": 145,
+        "title": "Conditionals (2)",
+        "printed_page": 348
+      },
+      {
+        "unit": 146,
+        "title": "Conditionals (3)",
+        "printed_page": 350
+      },
+      {
+        "unit": 147,
+        "title": "Review of conditionals",
+        "printed_page": 352
+      },
+      {
+        "unit": 148,
+        "title": "If, when, unless and in case",
+        "printed_page": 354
+      },
+      {
+        "unit": 149,
+        "title": "Wish and if only",
+        "printed_page": 356
+      },
+      {
+        "unit": 150,
+        "title": "But, although and in spite of",
+        "printed_page": 360
+      },
+      {
+        "unit": 151,
+        "title": "To, in order to, so that and for",
+        "printed_page": 362
+      },
+      {
+        "unit": 152,
+        "title": "Review of linking words",
+        "printed_page": 364
+      },
+      {
+        "unit": 153,
+        "title": "Links across sentences",
+        "printed_page": 366
+      }
+    ],
+    "focus_en": "Express real, hypothetical and past counterfactual situations; link ideas across and within sentences with accurate relationships.",
+    "focus_uz": "Real, faraziy va o‘tmishda boshqacha bo‘lishi mumkin bo‘lgan vaziyatlarni ifodalash; gaplar ichida va orasida fikrlarni munosabatiga mos bog‘lash.",
+    "scope_en": "Zero/first/second/third and mixed conditionals; if/unless/when/in case; wish/if only; contrast; purpose; links across sentences.",
+    "meaning_en": "Conditional form signals how the speaker views possibility and time. Wish expresses a desired difference from reality. Linking expressions mark contrast, purpose, result or sequence.",
+    "meaning_uz": "Conditional shakli so‘zlovchining ehtimol va vaqtga munosabatini ko‘rsatadi. Wish real holatdan farqli istakni bildiradi. Linking ifodalari qarama-qarshilik, maqsad, natija yoki ketma-ketlikni belgilaydi.",
+    "use_en": "Keep the time relationship consistent in mixed conditionals. Distinguish “unless” (if not) from “in case” (precaution because something may happen). Match a linker to the logical relationship, not just sentence position.",
+    "use_uz": "Mixed conditionalda vaqt munosabatini izchil saqlang. “Unless” (agar ... bo‘lmasa) bilan “in case” (ehtimoliy vaziyat uchun ehtiyot chorasi)ni farqlang. Bog‘lovchini gapdagi o‘rniga emas, mantiqiy munosabatga qarab tanlang.",
+    "examples": [
+      {
+        "en": "If the data are incomplete, the team will delay publication.",
+        "uz": "Ma’lumotlar to‘liq bo‘lmasa, jamoa e’lon qilishni kechiktiradi.",
+        "note": "Real condition and likely result."
+      },
+      {
+        "en": "If the council had acted earlier, the road would be safer now.",
+        "uz": "Kengash oldinroq chora ko‘rganida, yo‘l hozir xavfsizroq bo‘lardi.",
+        "note": "Past condition with present result."
+      },
+      {
+        "en": "The team simplified the form so that applicants could respond quickly.",
+        "uz": "Jamoa arizachilar tez javob bera olishi uchun blankani soddalashtirdi.",
+        "note": "Purpose link."
+      }
+    ],
+    "learning_risk_en": "Learners often choose a conditional by formula name, not time and reality. Draw a time/reality grid and paraphrase the implied facts before selecting the form.",
+    "learning_risk_uz": "O‘quvchi conditionalni vaqt va reallikka qarab emas, formula nomiga qarab tanlashi mumkin. Shaklni tanlashdan oldin vaqt/reallik jadvalini chizing va nazarda tutilgan faktni qayta ifodalang.",
+    "outcomes_en": [
+      "Classify conditions by likelihood and time.",
+      "Express wishes and counterfactual relationships.",
+      "Link clauses and paragraphs by logical meaning."
+    ],
+    "evidence_en": "The learner can argue a hypothetical position and organise a paragraph with clear logical links.",
+    "evidence_uz": "O‘quvchi faraziy pozitsiyani asoslaydi va paragrafni aniq mantiqiy bog‘lanishlar bilan tuzadi.",
+    "daily_route": [
+      {
+        "day": 1,
+        "en": "Notice and understand",
+        "uz": "Kuzatish va tushunish",
+        "tasks": [
+          "Read the context examples",
+          "Map form to meaning",
+          "Explain one contrast in your own words"
+        ]
+      },
+      {
+        "day": 2,
+        "en": "Practise and retrieve",
+        "uz": "Mashq va eslash",
+        "tasks": [
+          "Complete controlled practice",
+          "Explain why one distractor is wrong",
+          "Retrieve the structure without notes"
+        ]
+      },
+      {
+        "day": 3,
+        "en": "Transfer and reflect",
+        "uz": "Yangi vaziyatga ko‘chirish",
+        "tasks": [
+          "Use the structure in a new reading/listening context",
+          "Create a short writing or speaking output",
+          "Record one error pattern and a repair action"
+        ]
+      }
+    ],
+    "source_note": "Unit numbers and printed page numbers are from Oxford Practice Grammar, 2nd edition, John Eastwood. The summaries, examples and tasks are original GRApro content.",
+    "suggested_active_days": 6,
+    "duration_note": "Planning estimate, not a deadline. Diagnostic evidence determines whether the learner studies all or only selected subtopics.",
+    "scope_uz": "Zero/first/second/third/mixed conditionals; if/unless/when/in case; wish/if only; contrast; purpose; gaplararo bog‘lovchilar.",
+    "prerequisites": [
+      "F03",
+      "F04",
+      "F07",
+      "F14",
+      "F16",
+      "F17"
+    ],
+    "next_b2_modules": [
+      "GP-05",
+      "GP-13",
+      "GP-14"
+    ],
+    "sequence_note": "Study prerequisites first when the diagnostic flags them. This strand remains accessible; no topic is hard-locked.",
+    "outcomes_uz": [
+      "Shartlarni ehtimollik va vaqtiga ko‘ra tasniflash.",
+      "Wish va qarama-qarshi faraziy munosabatlarni ifodalash.",
+      "Gap va paragraflarni mantiqiy ma’noga mos bog‘lash."
+    ],
+    "form_en": "Conditionals combine an if-clause with a result clause. Verb forms signal time and likelihood; mixed forms link different time frames. Inversion can omit if in formal patterns. Wish/if only express distance from reality; linkers express contrast, purpose and relation.",
+    "form_uz": "Conditional gaplar if-clause va natija qismidan tuziladi. Fe’l shakllari vaqt va ehtimollikni bildiradi; mixed shakllar turli vaqtlarni bog‘laydi. Rasmiy inversion qoliplarida if tushib qolishi mumkin. Wish/if only reallikdan farqli istakni, linking words esa zidlik, maqsad va munosabatni bildiradi.",
+    "contrast_en": "Choose by time and likelihood, not by the label alone. Unless means if not; in case means as a precaution because something may happen. Although contrasts clauses; despite takes a noun/-ing.",
+    "contrast_uz": "Shaklni faqat nomiga qarab emas, vaqt va ehtimolga qarab tanlang. Unless — if not; in case — ehtimoliy holatga oldindan ehtiyot chorasi. Although gapni, despite esa ot/-ing birikmasini bog‘laydi.",
+    "transfer_task_en": "Describe a real condition, an unreal present/past situation and a wish. Link ideas with contrast or purpose expressions.",
+    "transfer_task_uz": "Haqiqiy shart, hozirgi/o‘tgan faraziy vaziyat va istakni ifodalang. Fikrlarni zidlik yoki maqsad bog‘lovchilari bilan ulang.",
+    "transfer_checks_en": [
+      "I can explain why the structure is chosen.",
+      "I can produce two accurate examples in a new context."
+    ],
+    "transfer_checks_uz": [
+      "Bu strukturani nega tanlash kerakligini tushuntira olaman.",
+      "Yangi vaziyatda ikkita to‘g‘ri misol tuza olaman."
+    ],
+    "study_method_en": "For each source topic you need to review: identify the form, explain its meaning, find one contextual example, then make your own. Use the source unit number and printed page to locate the full textbook explanation and exercise.",
+    "study_method_uz": "Qayta ko‘rishingiz kerak bo‘lgan har bir manba mavzusi uchun: shaklni aniqlang, ma’nosini izohlang, kontekstdan misol toping, so‘ng o‘zingiz misol yarating. To‘liq dars izohi va mashqni kitobdan topish uchun unit raqami va bosma sahifadan foydalaning."
+  }
+]

@@ -1,0 +1,1239 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-06",
+  "order": 6,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "Comparatives, superlatives and degree",
+  "title_uz": "Qiyoslash va daraja",
+  "vocabulary_topic_en": "The law and crime",
+  "vocabulary_topic_uz": "Qonun va jinoyat",
+  "grammar_scope": "Comparatives and superlatives; so, such, enough and too.",
+  "grammar_scope_uz": "Comparative va superlative shakllar; so, such, enough va too orqali daraja ifodalash.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "GP-04 noun phrase basics; adjective/adverb recognition from OPG 104–109.",
+  "opg_cross_reference": "Units 104–117, especially comparative/superlative forms and adverbs of degree.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 11,
+      "printed_grammar_page": 66,
+      "pdf_page_range": [
+        68,
+        69
+      ],
+      "scope_basis": "Comparatives and superlatives; so, such, enough and too."
+    },
+    "paired_vocabulary": {
+      "unit": 12,
+      "printed_page": 72
+    },
+    "review": "Review 6 — Units 11–12 (book p.76)",
+    "review_printed_page": 76,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Units 104–117, especially comparative/superlative forms and adverbs of degree."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Comparatives and superlatives",
+      "title_uz": "Comparative va Superlative",
+      "core_en": "Comparatives compare two items or situations. Superlatives identify the extreme member within a group.",
+      "core_uz": "Comparative ikki narsa yoki vaziyatni taqqoslaydi. Superlative guruh ichidagi eng yuqori yoki eng past darajani ko‘rsatadi.",
+      "form": "Short adjectives often use -er/-est; longer adjectives often use more/most. Irregular forms include good–better–best and bad–worse–worst.",
+      "meaning_en": "The comparison must have a clear basis: price, reliability, size, impact or another relevant quality.",
+      "meaning_uz": "Comparative ikki narsa yoki vaziyatni aniq mezon bo‘yicha qiyoslaydi. Superlative esa belgilangan guruh ichidagi eng yuqori yoki eng past darajani ko‘rsatadi.",
+      "use_en": "Use than for many direct comparisons; use the + superlative when identifying one extreme in a defined group.",
+      "use_uz": "Ko‘p to‘g‘ridan-to‘g‘ri qiyoslashlarda than ishlatiladi. Guruh ichidagi eng yuqori/past darajani ko‘rsatganda the + superlative ishlating.",
+      "contrast_en": "“The new service is faster than the old one”; “It is the most reliable option in the region.”",
+      "contrast_uz": "“The new service is faster than the old one” — ikki xizmat qiyoslanadi. “It is the most reliable option in the region” — butun guruh ichidagi eng ishonchli variant.",
+      "examples": [
+        {
+          "en": "The northern route is slightly shorter than the coastal route.",
+          "uz": "Shimoliy yo‘nalish sohil yo‘nalishidan biroz qisqaroq.",
+          "note": "Two-route comparison."
+        },
+        {
+          "en": "This is the least expensive plan available.",
+          "uz": "Bu mavjud rejalarning eng arzonidir.",
+          "note": "Extreme within a group."
+        }
+      ],
+      "watch_en": "Do not compare unlike things or omit the comparison basis when the reader cannot infer it.",
+      "watch_uz": "Taqqoslanayotgan narsalar bir xil mezonga ega bo‘lsin; mezon noaniq qolmasin.",
+      "id": "GP-06-L01",
+      "order": 1,
+      "form_uz": "Qisqa sifatlarga ko‘pincha -er/-est, uzunroq sifatlarga more/most qo‘shiladi; ayrim shakllar noto‘g‘ri o‘zgaradi."
+    },
+    {
+      "title_en": "So and such",
+      "title_uz": "So va Such",
+      "core_en": "So and such intensify a quality, but they select different grammatical structures.",
+      "core_uz": "So va such sifat yoki darajani kuchaytiradi, ammo grammatik tuzilishi farq qiladi.",
+      "form": "so + adjective/adverb; such + (a/an) + adjective + noun; so many/much/few/little + noun.",
+      "meaning_en": "So focuses on the quality or manner; such introduces an intensified noun phrase.",
+      "meaning_uz": "So sifat yoki harakat tarzining darajasini kuchaytiradi. Such esa kuchaytirilgan ot birikmasini kiritadi.",
+      "use_en": "Check whether the next element is an adjective/adverb alone or a noun phrase.",
+      "use_uz": "Keyingi unsurga qarang: faqat sifat/ravishmi yoki otli birikmami? Shunga qarab so yoki such ni tanlang.",
+      "contrast_en": "“The explanation was so clear.” / “It was such a clear explanation.”",
+      "contrast_uz": "“The explanation was so clear” — so + sifat. “It was such a clear explanation” — such + a + sifat + ot.",
+      "examples": [
+        {
+          "en": "The instructions were so detailed that nobody needed help.",
+          "uz": "Ko‘rsatmalar shunchalik batafsil ediki, hech kim yordamga muhtoj bo‘lmadi.",
+          "note": "So + adjective."
+        },
+        {
+          "en": "It was such a useful comparison that the team adopted it.",
+          "uz": "Bu shunchalik foydali taqqoslash ediki, jamoa uni qabul qildi.",
+          "note": "Such + noun phrase."
+        }
+      ],
+      "watch_en": "Do not place a/an directly after so in the ordinary adjective + noun pattern.",
+      "watch_uz": "Oddiy sifat + ot tuzilishida so dan keyin bevosita a/an qo‘ymang.",
+      "id": "GP-06-L02",
+      "order": 2,
+      "form_uz": "so + sifat/ravish; such + (a/an) + sifat + ot birikmasi. so many/much/few/little + ot shakllari ham mavjud."
+    },
+    {
+      "title_en": "Too and enough",
+      "title_uz": "Too va Enough",
+      "core_en": "Too indicates more than is wanted or suitable. Enough indicates that a required level has been reached.",
+      "core_uz": "Too kerakli yoki mos darajadan ortiqlikni bildiradi. Enough talab qilingan darajaga yetganini ko‘rsatadi.",
+      "form": "too + adjective/adverb; adjective/adverb + enough; enough + noun; too ... to; (not) ... enough to.",
+      "meaning_en": "The difference is evaluative: too much prevents or creates a problem; enough meets a condition or requirement.",
+      "meaning_uz": "Too kerakli yoki maqbul chegaradan ortiqlikni bildiradi va ko‘pincha muammo tug‘diradi. Enough talab yoki shart bajarilishi uchun yetarli darajani ko‘rsatadi.",
+      "use_en": "Place enough after an adjective/adverb but before a noun. Use context to decide whether the degree is excessive or sufficient.",
+      "use_uz": "Enough sifat/ravishdan keyin, otdan oldin keladi. Kontekstda daraja ortiqchami yoki yetarlimi — shuni tekshiring.",
+      "contrast_en": "“The report is too technical for new readers” versus “The report is clear enough for new readers.”",
+      "contrast_uz": "“The report is too technical for new readers” — haddan tashqari murakkab. “The report is clear enough for new readers” — tushunish uchun yetarlicha aniq.",
+      "examples": [
+        {
+          "en": "The sample is too small to support a firm conclusion.",
+          "uz": "Namuna qat’iy xulosa chiqarish uchun juda kichik.",
+          "note": "Excessive limitation."
+        },
+        {
+          "en": "The evidence is strong enough to justify another trial.",
+          "uz": "Dalil yana bir sinovni oqlash uchun yetarlicha kuchli.",
+          "note": "Sufficient degree."
+        }
+      ],
+      "watch_en": "Do not use the same word order for enough + noun and adjective + enough.",
+      "watch_uz": "Enough + ot va sifat + enough tartibini aralashtirmang.",
+      "id": "GP-06-L03",
+      "order": 3,
+      "form_uz": "too + sifat/ravish; sifat/ravish + enough; enough + ot. too...to va not...enough to ham ishlatiladi."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "evidence",
+        "uz": "dalil",
+        "definition_en": "information that supports a conclusion",
+        "definition_uz": "dalil",
+        "example_en": "The report presents evidence from three regions."
+      },
+      {
+        "term": "offence",
+        "uz": "huquqbuzarlik",
+        "definition_en": "an act that breaks a law or rule",
+        "definition_uz": "huquqbuzarlik",
+        "example_en": "The offence was recorded accurately."
+      },
+      {
+        "term": "prevention",
+        "uz": "oldini olish",
+        "definition_en": "action taken to stop something undesirable",
+        "definition_uz": "oldini olish",
+        "example_en": "Prevention is part of the strategy."
+      },
+      {
+        "term": "penalty",
+        "uz": "jazo / jarima",
+        "definition_en": "a punishment for breaking a rule or law",
+        "definition_uz": "jazo / jarima",
+        "example_en": "The penalty depends on the circumstances."
+      },
+      {
+        "term": "witness",
+        "uz": "guvoh",
+        "definition_en": "a person who saw an event",
+        "definition_uz": "guvoh",
+        "example_en": "A witness provided a statement."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "break into",
+        "uz": "noqonuniy kirib bormoq",
+        "definition_en": "to enter a building or place by force and without permission",
+        "definition_uz": "bino yoki joyga ruxsatsiz, kuch ishlatib kirmoq",
+        "example_en": "The building was broken into overnight."
+      },
+      {
+        "term": "look into",
+        "uz": "tekshirib ko‘rmoq",
+        "definition_en": "to investigate a situation or complaint",
+        "definition_uz": "vaziyat yoki shikoyatni tekshirmoq",
+        "example_en": "The agency will look into the complaint."
+      },
+      {
+        "term": "come forward",
+        "uz": "ma’lumot berish uchun chiqmoq",
+        "definition_en": "to offer information or help voluntarily",
+        "definition_uz": "ma’lumot yoki yordam taklif qilish uchun ixtiyoriy ravishda chiqmoq",
+        "example_en": "A witness came forward."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "strict penalty",
+        "uz": "qattiq jazo",
+        "definition_en": "a severe punishment imposed for breaking a rule or law",
+        "definition_uz": "qoidani yoki qonunni buzganlik uchun belgilangan qat’iy jazo",
+        "example_en": "A strict penalty may be imposed for repeated violations."
+      },
+      {
+        "term": "crime prevention",
+        "uz": "jinoyatning oldini olish",
+        "definition_en": "actions and policies intended to reduce the likelihood of crime",
+        "definition_uz": "jinoyat sodir bo‘lish ehtimolini kamaytirishga qaratilgan choralar",
+        "example_en": "The programme focuses on crime prevention through community support."
+      },
+      {
+        "term": "public safety",
+        "uz": "jamoat xavfsizligi",
+        "definition_en": "the protection of people from danger in shared places",
+        "definition_uz": "jamoat joylarida odamlarni xavfdan himoya qilish",
+        "example_en": "Street lighting can contribute to public safety."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "accuse someone of + -ing",
+        "uz": "kimnidir …da ayblamoq",
+        "definition_en": "to say that someone has done something wrong",
+        "definition_uz": "kimnidir noto‘g‘ri ish qilganlikda ayblamoq",
+        "example_en": "They accused the firm of hiding evidence."
+      },
+      {
+        "term": "be responsible for + noun",
+        "uz": "… uchun mas’ul bo‘lmoq",
+        "definition_en": "to have a duty to manage or take care of something",
+        "definition_uz": "biror ish yoki natija uchun mas’ul bo‘lmoq",
+        "example_en": "The agency is responsible for enforcement."
+      }
+    ],
+    "formation": [
+      {
+        "term": "legal → legality → illegal",
+        "uz": "legal / legality / illegal",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The activity was declared illegal."
+      },
+      {
+        "term": "secure → security → securely",
+        "uz": "secure / security / securely",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The entrance is monitored securely."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "Comparing two public information services",
+    "title_uz": "Ikki jamoat axborot xizmatini taqqoslash",
+    "text_en": "The city compared two public information services before renewing its contract. Service A was faster during the morning, but Service B was more reliable across the whole week. The second service was not the cheapest option; however, its response time was consistent enough for urgent requests. Some reports were too complex for first-time users, so both providers were asked to simplify their instructions. The review concluded that the best service is not always the least expensive. It must also be accurate, accessible and suitable for the people who depend on it.",
+    "tasks_en": [
+      "Identify the comparison criteria and the group being compared.",
+      "Find the structure that means “sufficiently consistent”.",
+      "Explain why the text uses “the best” and “the least expensive”."
+    ],
+    "tasks_uz": [
+      "Taqqoslash mezonlarini va qaysi guruh a’zolari solishtirilayotganini aniqlang.",
+      "“Yetarlicha izchil” ma’nosini beradigan tuzilmani toping.",
+      "Matnda “the best” va “the least expensive” nega ishlatilganini tushuntiring."
+    ],
+    "questions": [
+      {
+        "prompt_en": "Which service was more reliable across the week?",
+        "prompt_uz": "Hafta davomida qaysi xizmat ishonchliroq bo‘lgan?",
+        "options": [
+          "Service A",
+          "Service B",
+          "Both were equally reliable"
+        ],
+        "correct_index": 1,
+        "feedback_en": "The text explicitly identifies Service B.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-06-R01"
+      },
+      {
+        "prompt_en": "What does “too complex” suggest?",
+        "prompt_uz": "“Too complex” birikmasi qanday ma’noni anglatadi?",
+        "options": [
+          "It is more complex than suitable",
+          "It is sufficiently complex",
+          "It is the most complex in every context"
+        ],
+        "correct_index": 0,
+        "feedback_en": "Too presents an excessive degree.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-06-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "Comparing two proposals",
+    "title_uz": "Ikki taklifni solishtirish",
+    "script_en": "Proposal A is less expensive, but it is not reliable enough for the busiest area. Proposal B is more flexible and its instructions are much clearer. The process is so simple that new users can learn it quickly. It is such a practical design that the committee wants to test it. Neither option is perfect, so the final choice depends on the evidence.",
+    "tasks_en": [
+      "Find one comparative, one enough phrase and one so/such contrast.",
+      "What makes Proposal B more suitable?"
+    ],
+    "tasks_uz": [
+      "Bitta comparative, bitta enough birikmasi va so/such farqini toping.",
+      "B taklifini mosroq qiladigan jihat nima?"
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "This route is ___ than the alternative.",
+      "prompt_uz": "Bu yo‘nalish muqobilidan ... .",
+      "options": [
+        "more short",
+        "shorter",
+        "the shortest"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Short adjectives usually form the comparative with -er.",
+      "feedback_uz": "Qisqa sifat short adjective -er orqali comparative yasaydi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-06-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "It was ___ useful report that the council shared it.",
+      "prompt_uz": "Bu ... foydali hisobot ediki, kengash uni ulashdi.",
+      "options": [
+        "so",
+        "such a",
+        "too"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Such + a/an + adjective + singular noun.",
+      "feedback_uz": "Such a + adjective + singular countable noun qolipi ishlatiladi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-06-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The instructions are clear ___ for new users.",
+      "prompt_uz": "Ko‘rsatmalar yangi foydalanuvchilar uchun yetarlicha aniq.",
+      "options": [
+        "too",
+        "enough",
+        "so"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Enough follows the adjective.",
+      "feedback_uz": "Enough sifatdan keyin keladi: clear enough.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-06-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The hall is ___ small to host the full event.",
+      "prompt_uz": "Zal butun tadbirni o‘tkazish uchun juda kichik.",
+      "options": [
+        "too",
+        "enough",
+        "such"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Too + adjective indicates excessive degree that prevents suitability.",
+      "feedback_uz": "Too + adjective maqbul darajadan ortiqlikni, bu yerda zalning juda kichikligini bildiradi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-06-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Which is the strongest comparison within a defined group?",
+      "prompt_uz": "Aniq guruh ichidagi eng yuqori daraja qaysi?",
+      "options": [
+        "more reliable",
+        "as reliable as",
+        "the most reliable"
+      ],
+      "correct_index": 2,
+      "feedback_en": "A superlative identifies an extreme member of a group.",
+      "feedback_uz": "Guruhdagi eng kuchli qiyos superlative bilan: the most reliable.",
+      "error_class": 0,
+      "evidence_dimension": "understanding",
+      "id": "GP-06-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The second option is ___ more practical than the first.",
+      "prompt_uz": "Ikkinchi variant birinchisidan ancha amaliyroq.",
+      "options": [
+        "much",
+        "such",
+        "enough"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Much can intensify a comparative adjective.",
+      "feedback_uz": "Much comparative darajasini kuchaytiradi: much more practical.",
+      "error_class": 3,
+      "evidence_dimension": "selection",
+      "id": "GP-06-P06"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Balanced comparison",
+    "title_uz": "Muvozanatli taqqoslash",
+    "prompt_en": "Write 130–170 words comparing two services or proposals. Use relevant criteria and explain whether each option is sufficiently suitable or excessively limited.",
+    "prompt_uz": "Ikki xizmat yoki taklifni 130–170 so‘zda taqqoslang. Tegishli mezonlardan foydalaning va har bir variant yetarli darajada mosmi yoki haddan tashqari cheklanganmi — izohlang.",
+    "success_criteria": [
+      "Use a clear comparison basis.",
+      "Use superlatives only for a defined group.",
+      "Distinguish so from such.",
+      "Place enough and too correctly."
+    ],
+    "success_criteria_uz": [
+      "Taqqoslash uchun aniq mezon belgilang.",
+      "So va such dan keyingi grammatik tuzilmani tekshiring.",
+      "Too va enough orasidagi ortiqcha/yetarli daraja farqini saqlang.",
+      "Taqqoslash darajasini ifodalovchi so‘zning qaysi sifat yoki ravishga tegishli ekanini aniq joylashtiring."
+    ],
+    "word_count_min": 130,
+    "word_count_max": 170
+  },
+  "speaking_task": {
+    "title_en": "Choose between two proposals",
+    "title_uz": "Ikki taklifdan birini tanlash",
+    "prompt_en": "Compare two proposals using three criteria. Recommend one, qualify your judgement and explain what is too limited or sufficiently effective.",
+    "prompt_uz": "Ikki taklifni uch mezon asosida taqqoslang. Birini tavsiya qiling, bahoyingizni aniqlashtiring va nima juda cheklangan yoki yetarlicha samarali ekanini tushuntiring.",
+    "success_criteria": [
+      "Are comparisons meaningful and balanced?",
+      "Are degree structures accurate?",
+      "Does the conclusion follow from the criteria?"
+    ],
+    "success_criteria_uz": [
+      "Comparative va superlative shakllari to‘g‘rimi?",
+      "So/such dan keyingi ot birikmasi to‘g‘ri tuzilganmi?",
+      "Too/enough ma’nosi vaziyatga mosmi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Comparatives and superlatives",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Comparative va Superlative"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Comparatives and superlatives",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Comparative va Superlative"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Comparatives and superlatives",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Comparatives and superlatives. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Comparatives and superlatives. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Comparative va Superlative"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "So and such",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "So va Such"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "So and such",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: So and such. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: So and such. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "So va Such"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Comparatives and superlatives",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Comparative va Superlative"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Comparatives and superlatives",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Comparative va Superlative"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Too and enough",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Too va Enough"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Too and enough",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Too va Enough"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Too and enough",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Too and enough. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Too and enough. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Too va Enough"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Too and enough",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Too and enough. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Too and enough. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Too va Enough"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Too and enough",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Too and enough. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Too and enough. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Too va Enough"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Too and enough",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Too and enough. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Too and enough. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from The law and crime in original sentences.",
+          "description_uz": "Qonun va jinoyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Too va Enough"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Comparatives and superlatives",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Comparative va Superlative"
+    }
+  ],
+  "review_checkpoint": "Review 6 — Units 11–12 (book p.76)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "project": "GRApro",
+  "stage": 9,
+  "title": "One continuous learner journey: B1 entry → B2 grammar progression → B2+ independent use",
+  "source_scope": {
+    "foundation": "Oxford Practice Grammar, John Eastwood, second edition: all 153 unit titles, 25 tests and starting-test reference are indexed. The book describes its audience as intermediate; it does not label every unit as B1.",
+    "core": "Destination B2: Grammar & Vocabulary, Malcolm Mann and Steve Taylore-Knowles: 14 grammar units, paired 14 vocabulary units, 14 review checkpoints and two progress tests."
+  },
+  "sequence_method": "The 153 Oxford units are grouped into 18 prerequisite strands and reordered into a teachable foundation path. Original Oxford unit numbers and printed pages remain visible. This is GRApro sequencing, not a claim that the source book itself is level-sequenced; the Oxford introduction explicitly says its topics are not ordered by difficulty.",
+  "diagnostic": {
+    "items": 108,
+    "per_strand": 6,
+    "purpose": "Original diagnostic mapped to OPG units. It routes review priorities; it is not a validated CEFR placement test. A short test score alone does not establish mastery.",
+    "thresholds": {
+      "6/6": "No unit is flagged by this screen; complete guided practice and transfer evidence before the checkpoint is considered ready.",
+      "4–5/6": "Targeted review of the source subtopics connected to missed answers.",
+      "0–3/6": "Priority review of all source topics in the strand."
+    }
+  },
+  "workload": {
+    "reference_minutes": 45,
+    "not_a_timer": true,
+    "allocation": [
+      {
+        "activity": "Recall",
+        "minutes": 5
+      },
+      {
+        "activity": "Understand one grammar focus",
+        "minutes": 12
+      },
+      {
+        "activity": "Controlled practice",
+        "minutes": 10
+      },
+      {
+        "activity": "Vocabulary / word pattern",
+        "minutes": 6
+      },
+      {
+        "activity": "Context transfer: reading/listening/writing/speaking",
+        "minutes": 9
+      },
+      {
+        "activity": "Reflection / error note",
+        "minutes": 3
+      }
+    ],
+    "recovery_days": "No mandatory work and no missed-day penalty."
+  },
+  "suggested_foundation_active_days": 73,
+  "estimated_active_hours": 54.75,
+  "note": "Oxford Practice Grammar describes its audience as intermediate, not every unit individually as B1. GRApro uses diagnostic-led support from its 153 units to strengthen a learner who enters around B1. Destination B2 supplies the ordered B2 grammar/vocabulary core. All explanations, examples, tasks and questions are original GRApro content; source unit titles and printed pages are retained for lookup.",
+  "foundation_practice": {
+    "items": 108,
+    "per_strand": 6,
+    "threshold": "Attempt all six questions and reach at least five correct; read the feedback and retry missed distinctions."
+  },
+  "progression": {
+    "experience": "One learner-facing platform, one sequential roadmap, one learner profile and one progress measure. B1 foundation support is integrated into the same route as the B2 core; there are no separate courses or progress profiles.",
+    "route": "Starting diagnostic → just-in-time OPG support checkpoints → Destination B2 grammar and paired vocabulary modules in source order → final integrated B2+ evidence portfolio.",
+    "foundation_gate": "A foundation checkpoint requires all six guided practice questions attempted, at least five correct, all diagnostic-priority OPG topics marked reviewed, at least 80 characters of original transfer writing and both reflection criteria.",
+    "b2_gate": "A B2 module requires all micro-lessons reviewed, all practice attempted at 80% accuracy, every reading question correct, listening completed, at least eight vocabulary items (or half the list, if larger) including coverage of all five lexical groups and at least two topic items, writing within its task-specific word range with all criteria checked, and all speaking criteria plus task completion."
+  }
+}

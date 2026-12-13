@@ -1,0 +1,449 @@
+{
+  "source": "Oxford Practice Grammar, 2nd edition, John Eastwood",
+  "tests": [
+    {
+      "test": 1,
+      "title": "Present tenses",
+      "printed_page": 16,
+      "units": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "foundation_strands": [
+        "F01",
+        "F02"
+      ]
+    },
+    {
+      "test": 2,
+      "title": "Past simple and past continuous",
+      "printed_page": 24,
+      "units": [
+        8,
+        9,
+        10
+      ],
+      "foundation_strands": [
+        "F03"
+      ]
+    },
+    {
+      "test": 3,
+      "title": "Present perfect and past simple",
+      "printed_page": 36,
+      "units": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "foundation_strands": [
+        "F02"
+      ]
+    },
+    {
+      "test": 4,
+      "title": "Past and perfect tenses",
+      "printed_page": 48,
+      "units": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "foundation_strands": [
+        "F02",
+        "F03"
+      ]
+    },
+    {
+      "test": 5,
+      "title": "Present and past tenses",
+      "printed_page": 54,
+      "units": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "foundation_strands": [
+        "F02",
+        "F03"
+      ]
+    },
+    {
+      "test": 6,
+      "title": "The future with will, be going to and present tenses",
+      "printed_page": 68,
+      "units": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "foundation_strands": [
+        "F04"
+      ]
+    },
+    {
+      "test": 7,
+      "title": "The future",
+      "printed_page": 76,
+      "units": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "foundation_strands": [
+        "F04"
+      ]
+    },
+    {
+      "test": 8,
+      "title": "Questions",
+      "printed_page": 96,
+      "units": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "foundation_strands": [
+        "F06"
+      ]
+    },
+    {
+      "test": 9,
+      "title": "Questions, negatives and answers",
+      "printed_page": 106,
+      "units": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "foundation_strands": [
+        "F05",
+        "F06"
+      ]
+    },
+    {
+      "test": 10,
+      "title": "Modal verbs",
+      "printed_page": 128,
+      "units": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "foundation_strands": [
+        "F07"
+      ]
+    },
+    {
+      "test": 11,
+      "title": "The passive",
+      "printed_page": 142,
+      "units": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "foundation_strands": [
+        "F08"
+      ]
+    },
+    {
+      "test": 12,
+      "title": "Verb + to-infinitive or -ing form",
+      "printed_page": 154,
+      "units": [
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "foundation_strands": [
+        "F09"
+      ]
+    },
+    {
+      "test": 13,
+      "title": "The infinitive and the -ing form",
+      "printed_page": 178,
+      "units": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "foundation_strands": [
+        "F09"
+      ]
+    },
+    {
+      "test": 14,
+      "title": "Nouns and agreement",
+      "printed_page": 194,
+      "units": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "foundation_strands": [
+        "F10"
+      ]
+    },
+    {
+      "test": 15,
+      "title": "A/an and the",
+      "printed_page": 214,
+      "units": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "foundation_strands": [
+        "F11"
+      ]
+    },
+    {
+      "test": 16,
+      "title": "This, my, some, a lot of, all, etc.",
+      "printed_page": 230,
+      "units": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "foundation_strands": [
+        "F11"
+      ]
+    },
+    {
+      "test": 17,
+      "title": "Pronouns",
+      "printed_page": 244,
+      "units": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "foundation_strands": [
+        "F12"
+      ]
+    },
+    {
+      "test": 18,
+      "title": "Adjectives and adverbs",
+      "printed_page": 258,
+      "units": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "foundation_strands": [
+        "F13"
+      ]
+    },
+    {
+      "test": 19,
+      "title": "Comparative and superlative",
+      "printed_page": 268,
+      "units": [
+        110,
+        111,
+        112
+      ],
+      "foundation_strands": [
+        "F13"
+      ]
+    },
+    {
+      "test": 20,
+      "title": "Adverbs and word order",
+      "printed_page": 282,
+      "units": [
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "foundation_strands": [
+        "F13"
+      ]
+    },
+    {
+      "test": 21,
+      "title": "Prepositions",
+      "printed_page": 302,
+      "units": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "foundation_strands": [
+        "F14"
+      ]
+    },
+    {
+      "test": 22,
+      "title": "Verbs with prepositions and adverbs",
+      "printed_page": 316,
+      "units": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "foundation_strands": [
+        "F15"
+      ]
+    },
+    {
+      "test": 23,
+      "title": "Reported speech",
+      "printed_page": 328,
+      "units": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "foundation_strands": [
+        "F16"
+      ]
+    },
+    {
+      "test": 24,
+      "title": "Relative clauses",
+      "printed_page": 344,
+      "units": [
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "foundation_strands": [
+        "F17"
+      ]
+    },
+    {
+      "test": 25,
+      "title": "Conditionals and wish",
+      "printed_page": 358,
+      "units": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "foundation_strands": [
+        "F18"
+      ]
+    }
+  ],
+  "starting_test": {
+    "title": "Starting test",
+    "location": "Introduction, printed page viii / PDF page 9",
+    "purpose": "Broad initial screening to guide study priorities; not a CEFR certification test."
+  }
+}

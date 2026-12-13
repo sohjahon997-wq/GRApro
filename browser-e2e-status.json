@@ -1,0 +1,7 @@
+{
+  "status": "NOT_RUN",
+  "reason": "Browser navigation was blocked by the execution environment; runtime/render checks use a deterministic Node VM harness.",
+  "live_google_oauth": "NOT_RUN \u2014 requires a real OAuth client and HTTPS origin.",
+  "live_push": "NOT_RUN \u2014 requires VAPID keys, browser permission and a deployed server scheduler.",
+  "docker_deploy": "NOT_RUN \u2014 Docker Engine is not available in this build environment."
+}

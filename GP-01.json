@@ -1,0 +1,1289 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-01",
+  "order": 1,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "Present time",
+  "title_uz": "Hozirgi zamon",
+  "vocabulary_topic_en": "Travel and transport",
+  "vocabulary_topic_uz": "Sayohat va transport",
+  "grammar_scope": "Present simple; present continuous; present perfect simple; present perfect continuous; stative verbs.",
+  "grammar_scope_uz": "Present simple, present continuous, present perfect simple, present perfect continuous shakllari va stative fe’llar.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "OPG Units 1–3 (sentence/word-class foundation); learner can form basic clauses.",
+  "opg_cross_reference": "Units 4–7 and 11–17; tense diagnostics in the Starting test.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 1,
+      "printed_grammar_page": 6,
+      "pdf_page_range": [
+        8,
+        9
+      ],
+      "scope_basis": "Present simple; present continuous; present perfect simple; present perfect continuous; stative verbs."
+    },
+    "paired_vocabulary": {
+      "unit": 2,
+      "printed_page": 12
+    },
+    "review": "Review 1 — Units 1–2 (book p.16)",
+    "review_printed_page": 16,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Units 4–7 and 11–17; tense diagnostics in the Starting test."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Present simple and present continuous",
+      "title_uz": "Present Simple va Present Continuous",
+      "core_en": "Choose between a stable pattern and a temporary or developing situation. The choice is about how the speaker presents the situation, not only about a time word.",
+      "core_uz": "Barqaror odat yoki holat bilan vaqtinchalik yoki rivojlanayotgan vaziyatni farqlang. Tanlov faqat vaqt bildiruvchi so‘zga emas, gapiruvchi vaziyatni qanday ko‘rsatayotganiga bog‘liq.",
+      "form": "Present simple: subject + base verb (he/she/it + -s); do/does for negatives and questions. Present continuous: am/is/are + verb-ing.",
+      "meaning_en": "Simple presents habits, facts and relatively stable states. Continuous presents an action in progress, a temporary arrangement or a changing trend.",
+      "meaning_uz": "Present Simple odat, fakt va nisbatan barqaror holatlarni bildiradi. Present Continuous esa ayni paytda davom etayotgan ish, vaqtinchalik vaziyat yoki o‘zgarayotgan tendensiyani ko‘rsatadi.",
+      "use_en": "Use the simple for routines and enduring facts; use the continuous for current activity, temporary situations, developing changes and repeated behaviour that the speaker finds irritating (often with always).",
+      "use_uz": "Muntazam ishlar va doimiy faktlar uchun Simple; ayni jarayon, vaqtinchalik holat, rivojlanayotgan o‘zgarish va so‘zlovchiga yoqmaydigan takroriy odat (ko‘pincha always bilan) uchun Continuous ishlatiladi.",
+      "contrast_en": "Compare “She works from home” (her normal arrangement) with “She is working from home this week” (temporary). A time phrase may help, but meaning decides.",
+      "contrast_uz": "“She works from home” — bu uning odatiy ish tartibi. “She is working from home this week” — faqat shu haftaga tegishli vaqtinchalik holat. Vaqt ifodasi yordam beradi, ammo tanlovni ma’no belgilaydi.",
+      "examples": [
+        {
+          "en": "The coastal train usually leaves at 7.10.",
+          "uz": "Sohil poyezdi odatda 7:10 da jo‘naydi.",
+          "note": "Regular service / jadvaldagi muntazam holat."
+        },
+        {
+          "en": "The rail company is testing a quieter engine this month.",
+          "uz": "Temiryo‘l kompaniyasi shu oy sokinroq dvigatelni sinovdan o‘tkazyapti.",
+          "note": "Temporary project / vaqtinchalik loyiha."
+        },
+        {
+          "en": "More commuters are choosing the express route.",
+          "uz": "Ko‘proq qatnovchilar tezkor yo‘nalishni tanlayapti.",
+          "note": "Developing trend / o‘zgarayotgan tendensiya."
+        }
+      ],
+      "watch_en": "Do not decide from “now” or “usually” alone. Ask whether the speaker presents a habit/state or an activity/temporary change.",
+      "watch_uz": "Faqat “now” yoki “usually” so‘ziga qarab tanlamang. Gap odat/holatni ko‘rsatyaptimi yoki jarayon/vaqtinchalik o‘zgarishnimi — shuni aniqlang.",
+      "id": "GP-01-L01",
+      "order": 1,
+      "form_uz": "Present Simple: ega + fe’lning asosiy shakli (he/she/it bilan -s); inkor va savolda do/does. Present Continuous: am/is/are + fe’l-ing."
+    },
+    {
+      "title_en": "Present perfect simple",
+      "title_uz": "Present Perfect Simple",
+      "core_en": "The present perfect connects a past event or starting point with the present. The exact finished past time is not the focus.",
+      "core_uz": "Present perfect o‘tmishdagi voqea yoki boshlanish nuqtasini hozirgi vaqt bilan bog‘laydi. Aniq tugagan o‘tgan vaqt asosiy e’tibor emas.",
+      "form": "have/has + past participle; questions and negatives use have/has as the auxiliary.",
+      "meaning_en": "It can express life experience, a present result, repeated actions up to now, or a state that began in the past and remains true.",
+      "meaning_uz": "Bu shakl hayotiy tajribani, hozir ko‘rinib turgan natijani, hozirgacha takrorlangan ishlarni yoki o‘tmishda boshlanib hozirgacha davom etayotgan holatni ifodalashi mumkin.",
+      "use_en": "Use it when the present connection matters: an experience at an unspecified time, a result visible now, or a duration continuing to the present with a suitable verb.",
+      "use_uz": "O‘tmishdagi voqeaning hozirga aloqasi muhim bo‘lsa ishlating: vaqti aniq aytilmagan tajriba, hozirgi natija yoki hozirgacha davom etayotgan holat.",
+      "contrast_en": "“I have visited Samarkand” reports experience; “I visited Samarkand in May” places the event in a finished past period.",
+      "contrast_uz": "“I have visited Samarkand” — tajriba haqida. “I visited Samarkand in May” — tugagan o‘tgan davrda sodir bo‘lgan aniq voqea.",
+      "examples": [
+        {
+          "en": "We have booked the overnight service.",
+          "uz": "Biz tungi qatnovga joy band qildik.",
+          "note": "Present result: a booking now exists."
+        },
+        {
+          "en": "Have you ever travelled by sleeper train?",
+          "uz": "Hech uxlab ketiladigan poyezdda sayohat qilganmisiz?",
+          "note": "Experience, time unspecified."
+        },
+        {
+          "en": "Mina has lived near the station since 2021.",
+          "uz": "Mina 2021-yildan beri vokzal yaqinida yashaydi.",
+          "note": "State continues to now."
+        }
+      ],
+      "watch_en": "A finished time expression such as “last Tuesday” normally calls for a past simple event, not a present-perfect event.",
+      "watch_uz": "“Last Tuesday” kabi tugagan vaqt ifodasi odatda Past Simple talab qiladi; Present Perfect bilan aniq tugagan vaqtni aralashtirmang.",
+      "id": "GP-01-L02",
+      "order": 2,
+      "form_uz": "have/has + fe’lning uchinchi shakli (past participle). Savol va inkorda have/has yordamchi fe’l bo‘lib keladi."
+    },
+    {
+      "title_en": "Present perfect continuous and contrast",
+      "title_uz": "Present Perfect Continuous va farqi",
+      "core_en": "This form looks back from now at an activity: its duration, process or recent evidence. The simple form often foregrounds a result, completion or state.",
+      "core_uz": "Bu shakl hozirgi nuqtadan ortga qarab faoliyatning davomiyligi, jarayoni yoki yaqinda qolgan belgisini ko‘rsatadi. Simple shakl ko‘pincha natija, tugallanish yoki holatni oldinga chiqaradi.",
+      "form": "have/has + been + verb-ing.",
+      "meaning_en": "Use it for an activity continuing up to now or one that has just stopped but has a visible present effect.",
+      "meaning_uz": "Bu shakl hozirgacha davom etgan faoliyatni yoki yaqinda to‘xtagan bo‘lsa ham hozirgi belgisi ko‘rinib turgan jarayonni ta’kidlaydi.",
+      "use_en": "Ask what matters: the activity and how long it has been happening, or the amount/result achieved. Some verbs allow both forms with little difference; others change the viewpoint.",
+      "use_uz": "O‘zingizdan so‘rang: faoliyatning o‘zi va qancha davom etgani muhimmi yoki bajarilgan ishning miqdori/natijasimi? Ayrim fe’llar bilan ikki shaklning farqi kichik, boshqalarida esa nuqtayi nazar o‘zgaradi.",
+      "contrast_en": "“I have been checking the timetable” focuses on the activity; “I have checked the timetable” focuses on the completed check.",
+      "contrast_uz": "“I have been checking the timetable” — tekshirish jarayoniga urg‘u beradi. “I have checked the timetable” — tekshiruv tugaganiga urg‘u beradi.",
+      "examples": [
+        {
+          "en": "The engineers have been repairing the track since dawn.",
+          "uz": "Muhandislar tongdan beri relsni ta’mirlashyapti.",
+          "note": "Ongoing process and duration."
+        },
+        {
+          "en": "They have repaired three sections so far.",
+          "uz": "Ular hozirgacha uchta bo‘limni ta’mirlashdi.",
+          "note": "Completed amount/result."
+        },
+        {
+          "en": "The passengers are tired because they have been waiting for an update.",
+          "uz": "Yo‘lovchilar yangilik kutib charchashdi.",
+          "note": "Recent activity explains present evidence."
+        }
+      ],
+      "watch_en": "Do not treat the two perfect forms as interchangeable in every context. Check whether the sentence foregrounds process/duration or result/completion.",
+      "watch_uz": "Ikki perfect shaklni har doim bir-birining o‘rnida ishlatib bo‘lmaydi. Jarayon/davomiylikmi yoki natija/tugallanishmi — tekshiring.",
+      "id": "GP-01-L03",
+      "order": 3,
+      "form_uz": "have/has + been + fe’l-ing."
+    },
+    {
+      "title_en": "Stative and dynamic meanings",
+      "title_uz": "Stative va dynamic ma’nolar",
+      "core_en": "Many verbs describe states rather than actions and are not normally used in continuous forms. Some verbs can be stative or dynamic depending on their meaning.",
+      "core_uz": "Ko‘plab fe’llar harakatni emas, holatni bildiradi va odatda continuous shaklda ishlatilmaydi. Ayrim fe’llar ma’nosiga qarab stative ham, dynamic ham bo‘lishi mumkin.",
+      "form": "Stative meaning usually takes a simple form; dynamic meaning can take a continuous form when it describes an activity.",
+      "meaning_en": "The grammatical form follows the meaning of the verb in that particular sentence, not a permanent list memorised without context.",
+      "meaning_uz": "Bir fe’l bir vaziyatda holatni, boshqa vaziyatda harakatni ifodalashi mumkin. Shuning uchun fe’llarni kontekstdan uzilgan doimiy ro‘yxat sifatida yodlash yetarli emas.",
+      "use_en": "Compare possession with an activity, opinion with deliberate consideration, perception with an intentional action.",
+      "use_uz": "Egalik va faoliyatni, fikr va o‘ylash jarayonini, sezgi va ataylab bajariladigan harakatni taqqoslang. Fe’l aynan nimani anglatayotganini aniqlang.",
+      "contrast_en": "“I think the route is safe” gives an opinion; “I am thinking about changing routes” describes active consideration.",
+      "contrast_uz": "“I think the route is safe” — fikr/baholash. “I am thinking about changing routes” — hozir davom etayotgan o‘ylash jarayoni.",
+      "examples": [
+        {
+          "en": "This ticket belongs to the university.",
+          "uz": "Bu chipta universitetga tegishli.",
+          "note": "Possession/relationship: stative."
+        },
+        {
+          "en": "We are having lunch before departure.",
+          "uz": "Jo‘nashdan oldin tushlik qilyapmiz.",
+          "note": "Activity: dynamic use of have."
+        },
+        {
+          "en": "I see what the timetable means.",
+          "uz": "Jadval nimani anglatayotganini tushunyapman.",
+          "note": "Understanding: stative meaning."
+        }
+      ],
+      "watch_en": "Avoid learning “one verb = one tense rule”. Learn the meaning of the verb in context.",
+      "watch_uz": "“Bitta fe’l = bitta zamon qoidasi” deb yodlamang. Fe’lning aynan shu kontekstdagi ma’nosini o‘rganing.",
+      "id": "GP-01-L04",
+      "order": 4,
+      "form_uz": "Stative ma’nodagi fe’llar odatda Continuous shaklda ishlatilmaydi; dinamik ma’noda esa ishlatilishi mumkin. Qarorni fe’lning ayni gapdagi ma’nosi belgilaydi."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "itinerary",
+        "uz": "safar rejasi",
+        "definition_en": "a planned route or schedule",
+        "definition_uz": "safar rejasi",
+        "example_en": "Our itinerary includes two rail connections."
+      },
+      {
+        "term": "commute",
+        "uz": "qatnab yurmoq / qatnov",
+        "definition_en": "to travel regularly between home and work or study",
+        "definition_uz": "qatnab yurmoq / qatnov",
+        "example_en": "Her commute takes forty minutes."
+      },
+      {
+        "term": "connection",
+        "uz": "ulanish / transport almashinuvi",
+        "definition_en": "a service that lets a traveller continue a journey",
+        "definition_uz": "ulanish / transport almashinuvi",
+        "example_en": "We have a short connection in Bukhara."
+      },
+      {
+        "term": "fare",
+        "uz": "yo‘l haqi",
+        "definition_en": "the price paid for a journey",
+        "definition_uz": "yo‘l haqi",
+        "example_en": "The student fare is lower."
+      },
+      {
+        "term": "delay",
+        "uz": "kechikish",
+        "definition_en": "a situation in which something happens later than planned",
+        "definition_uz": "kechikish",
+        "example_en": "The delay affected several services."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "set off",
+        "uz": "yo‘lga chiqmoq",
+        "definition_en": "to begin a journey",
+        "definition_uz": "sayohatni boshlamoq",
+        "example_en": "We set off before sunrise."
+      },
+      {
+        "term": "get around",
+        "uz": "bir joy ichida harakatlanmoq",
+        "definition_en": "to travel or move from place to place in an area",
+        "definition_uz": "bir hudud ichida turli joylarga borib kelmoq",
+        "example_en": "A day pass makes it easier to get around."
+      },
+      {
+        "term": "check in",
+        "uz": "ro‘yxatdan o‘tmoq",
+        "definition_en": "to register your arrival at an airport, hotel or event",
+        "definition_uz": "aeroport, mehmonxona yoki tadbirga kelganingizni ro‘yxatdan o‘tkazmoq",
+        "example_en": "Passengers can check in online."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "miss a connection",
+        "uz": "ulanishga kechikib qolmoq",
+        "definition_en": "to arrive too late to board the next service in a planned journey",
+        "definition_uz": "keyingi transportga ulanish uchun kechikib qolmoq",
+        "example_en": "We missed a connection because the first train was delayed."
+      },
+      {
+        "term": "make a reservation",
+        "uz": "joy band qilmoq",
+        "definition_en": "to arrange and confirm a place in advance",
+        "definition_uz": "oldindan joy band qilib qo‘ymoq",
+        "example_en": "Please make a reservation before travelling during the holiday period."
+      },
+      {
+        "term": "peak-hour traffic",
+        "uz": "tig‘iz paytdagi transport oqimi",
+        "definition_en": "the heavy volume of vehicles during the busiest travel periods",
+        "definition_uz": "transport eng ko‘p qatnaydigan tig‘iz vaqtdagi tirbandlik",
+        "example_en": "Peak-hour traffic makes the journey longer."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "depend on + noun/-ing",
+        "uz": "…ga bog‘liq",
+        "definition_en": "to be decided or influenced by something",
+        "definition_uz": "biror narsaga bog‘liq bo‘lmoq; natija shu narsaga qarab belgilanadi",
+        "example_en": "The route depends on weather conditions."
+      },
+      {
+        "term": "arrive at + small point / in + city or country",
+        "uz": "…ga yetib kelmoq",
+        "definition_en": "to reach a specific point (at) or a city/country (in)",
+        "definition_uz": "aniq manzil nuqtasiga at, shahar yoki mamlakatga in bilan yetib bormoq",
+        "example_en": "We arrived at the terminal in Samarkand."
+      }
+    ],
+    "formation": [
+      {
+        "term": "travel → traveller → travelling",
+        "uz": "travel / traveller / travelling",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The traveller checked the itinerary."
+      },
+      {
+        "term": "rely → reliable → reliability",
+        "uz": "rely / reliable / reliability",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "Reliability matters on long routes."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "A new timetable for a growing city",
+    "title_uz": "O‘sib borayotgan shahar uchun yangi jadval",
+    "text_en": "The city’s transport office publishes a revised timetable every spring. This year, however, it is testing a different approach. More residents are working flexible hours, and passenger numbers are changing across the day. The office has collected six months of travel data and has identified two busy corridors. Engineers have been monitoring both routes since January. One route has already received extra services, while the second is still being assessed. Local commuters say the changes are useful, but some passengers have been waiting longer during the evening peak. The office understands the concern and is reviewing the results before making a permanent decision.",
+    "tasks_en": [
+      "Find one stable fact, one temporary activity and one developing change.",
+      "Identify the two present-perfect viewpoints: completed result and ongoing process.",
+      "Explain why “has received” and “has been monitoring” present different information."
+    ],
+    "tasks_uz": [
+      "Barqaror fakt, vaqtinchalik faoliyat va rivojlanayotgan o‘zgarishdan bittadan toping.",
+      "Present perfectning ikki nuqtayi nazarini aniqlang: tugallangan natija va davom etayotgan jarayon.",
+      "“Has received” va “has been monitoring” nega turli ma’lumot berishini tushuntiring."
+    ],
+    "questions": [
+      {
+        "prompt_en": "What is the office doing this year?",
+        "prompt_uz": "Ofis bu yil nima qilmoqda?",
+        "options": [
+          "Testing a different timetable approach",
+          "Closing both corridors",
+          "Removing all evening services"
+        ],
+        "correct_index": 0,
+        "feedback_en": "The text says it is testing a different approach.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-01-R01"
+      },
+      {
+        "prompt_en": "Which activity began in January and continues?",
+        "prompt_uz": "Yanvarda boshlanib, hozirgacha davom etayotgan faoliyat qaysi?",
+        "options": [
+          "Collecting six months of data",
+          "Monitoring both routes",
+          "Publishing the spring timetable"
+        ],
+        "correct_index": 1,
+        "feedback_en": "The monitoring has continued since January.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-01-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "A station update",
+    "title_uz": "Vokzal yangiligi",
+    "script_en": "Good morning. The express platform is operating normally today, but the northbound service is running ten minutes late. Our team has already updated the online board. Engineers have been checking the signalling equipment since early morning, and they expect to finish before midday. If you travel regularly on this route, please check the live updates before leaving home. We are introducing a revised timetable next month.",
+    "tasks_en": [
+      "Identify the routine fact and the temporary service situation.",
+      "Find the present-perfect continuous activity and its duration."
+    ],
+    "tasks_uz": [
+      "Muntazam qatnov haqidagi fakt va vaqtinchalik xizmat holatini aniqlang.",
+      "Present Perfect Continuous shaklidagi faoliyat va uning davomiyligini toping."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "The service usually ___ at platform 4.",
+      "prompt_uz": "Xizmat odatda 4-platformadan jo‘naydi.",
+      "options": [
+        "leaves",
+        "is leaving",
+        "has left"
+      ],
+      "correct_index": 0,
+      "feedback_en": "A regular service is presented as a schedule or habit.",
+      "feedback_uz": "Bu jadvaldagi muntazam qatnov; odat yoki jadval uchun Present Simple tanlanadi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-01-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "This month the company ___ a new route.",
+      "prompt_uz": "Kompaniya shu oy yangi yo‘nalishni sinayapti.",
+      "options": [
+        "tests",
+        "is testing",
+        "has tested"
+      ],
+      "correct_index": 1,
+      "feedback_en": "A temporary project in progress takes the continuous form.",
+      "feedback_uz": "“This month” vaqtinchalik sinov jarayonini ko‘rsatadi, shuning uchun Present Continuous mos.",
+      "error_class": 1,
+      "evidence_dimension": "construction",
+      "id": "GP-01-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "We ___ the tickets, so we can enter now.",
+      "prompt_uz": "Biz chiptalarni band qildik, endi kira olamiz.",
+      "options": [
+        "have booked",
+        "book",
+        "have been booking"
+      ],
+      "correct_index": 0,
+      "feedback_en": "The present result (tickets are booked) is foregrounded.",
+      "feedback_uz": "Chiptalar band qilingan va natija hozir muhim; Present Perfect Simple natijani oldinga chiqaradi.",
+      "error_class": 2,
+      "evidence_dimension": "meaning",
+      "id": "GP-01-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "She ___ for the operator since March.",
+      "prompt_uz": "U martdan beri operator bo‘lib ishlayapti.",
+      "options": [
+        "works",
+        "is working",
+        "has worked"
+      ],
+      "correct_index": 2,
+      "feedback_en": "A state continuing from a past starting point uses present perfect simple.",
+      "feedback_uz": "Since March boshlanish nuqtasidan hozirgacha davom etayotgan holatni bildiradi.",
+      "error_class": 1,
+      "evidence_dimension": "construction",
+      "id": "GP-01-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The engineers ___ the signal system all morning.",
+      "prompt_uz": "Muhandislar tong bo‘yi signal tizimini tekshirishyapti.",
+      "options": [
+        "have checked",
+        "have been checking",
+        "check"
+      ],
+      "correct_index": 1,
+      "feedback_en": "The activity and its duration are the focus.",
+      "feedback_uz": "“All morning” faoliyatning davomiyligini ta’kidlaydi; Present Perfect Continuous jarayonga urg‘u beradi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-01-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Which sentence uses a stative meaning?",
+      "prompt_uz": "Qaysi gapda stative ma’no ishlatilgan?",
+      "options": [
+        "I am having lunch now.",
+        "I have a monthly travel pass.",
+        "I am having a look at the map."
+      ],
+      "correct_index": 1,
+      "feedback_en": "Have meaning possession is stative; the other examples describe activities.",
+      "feedback_uz": "Have egalik ma’nosida stative; lunch qilish yoki look at qilish kabi ma’nolarda dinamik bo‘lishi mumkin.",
+      "error_class": 0,
+      "evidence_dimension": "understanding",
+      "id": "GP-01-P06"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Travel update",
+    "title_uz": "Sayohat yangiligi",
+    "prompt_en": "Write 120–160 words for a travel information page. Describe a usual service, a temporary change and an experience or result connected to the present.",
+    "prompt_uz": "Sayohat axborot sahifasi uchun 120–160 so‘z yozing. Odatdagi xizmat, vaqtinchalik o‘zgarish va hozirga aloqador tajriba yoki natijani tasvirlang.",
+    "success_criteria": [
+      "Use a stable present form for a routine or fact.",
+      "Use a continuous form for a temporary/developing situation.",
+      "Use a perfect form only where the present connection is relevant.",
+      "Check stative meanings and time reference."
+    ],
+    "success_criteria_uz": [
+      "Muntazam fakt uchun barqaror present shaklini ishlating.",
+      "Vaqtinchalik/rivojlanayotgan vaziyat uchun continuous shaklini ishlating.",
+      "Present Perfect shaklini faqat hozir bilan aloqa muhim bo‘lganda tanlang.",
+      "Stative fe’llarning ma’nosi va vaqt munosabatini tekshiring."
+    ],
+    "word_count_min": 120,
+    "word_count_max": 160
+  },
+  "speaking_task": {
+    "title_en": "Journey and change",
+    "title_uz": "Safar va o‘zgarish",
+    "prompt_en": "Give a 90-second update: describe your normal journey, one change happening now and an experience relevant to your current plans. Then answer two follow-up questions.",
+    "prompt_uz": "90 soniyalik yangilik bering: odatiy safaringiz, hozir yuz berayotgan bitta o‘zgarish va hozirgi rejangizga aloqador tajribani tasvirlang. So‘ng ikkita qo‘shimcha savolga javob bering.",
+    "success_criteria": [
+      "Do the tense choices express the intended time relationship?",
+      "Are stative verbs used according to their meaning?",
+      "Can the listener follow the update without repeated self-correction?"
+    ],
+    "success_criteria_uz": [
+      "Zamon tanlovi mo‘ljallangan vaqt munosabatini ifodalayaptimi?",
+      "Stative fe’llar ayni ma’nosiga mos ishlatilganmi?",
+      "Tinglovchi yangilikni qayta-qayta o‘zini tuzatishsiz tushuna oladimi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Present simple and present continuous",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Simple va Present Continuous"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Present simple and present continuous",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Simple va Present Continuous"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Present simple and present continuous",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Present simple and present continuous. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Present simple and present continuous. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Simple va Present Continuous"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "Present perfect simple",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Perfect Simple"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "Present perfect simple",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Present perfect simple. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: Present perfect simple. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Perfect Simple"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Present simple and present continuous",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Simple va Present Continuous"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Present simple and present continuous",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Present Simple va Present Continuous"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Present perfect continuous and contrast",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Perfect Continuous va uning farqi"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Stative and dynamic meanings",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Stative va dynamic ma’nolar"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Present perfect continuous and contrast",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Present perfect continuous and contrast. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Present perfect continuous and contrast. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Present Perfect Continuous va uning farqi"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Stative and dynamic meanings",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Stative and dynamic meanings. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Stative and dynamic meanings. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Stative va dynamic ma’nolar"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Stative and dynamic meanings",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Stative and dynamic meanings. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Stative and dynamic meanings. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Stative va dynamic ma’nolar"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Stative and dynamic meanings",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Stative and dynamic meanings. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Stative and dynamic meanings. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Travel and transport in original sentences.",
+          "description_uz": "Sayohat va transport mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Stative va dynamic ma’nolar"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Present simple and present continuous",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Present Simple va Present Continuous"
+    }
+  ],
+  "review_checkpoint": "Review 1 — Units 1–2 (book p.16)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}

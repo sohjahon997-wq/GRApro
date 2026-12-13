@@ -1,0 +1,1286 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-14",
+  "order": 14,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "Inversions and possessives",
+  "title_uz": "Inversion va egalik shakllari",
+  "vocabulary_topic_en": "Work and business",
+  "vocabulary_topic_uz": "Ish va biznes",
+  "grammar_scope": "Inversions; possessives.",
+  "grammar_scope_uz": "Inversion va possessive shakllar.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "GP-10 question word order/auxiliaries; GP-05 conditional structures; noun/determiner reference from GP-04.",
+  "opg_cross_reference": "Possessive reference from Units 91–93; agreement inversions from Unit 43 and conditional inversion from Units 144–147. No full OPG unit directly matches the complete negative-adverbial inversion syllabus.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 27,
+      "printed_grammar_page": 166,
+      "pdf_page_range": [
+        168,
+        169
+      ],
+      "scope_basis": "Inversions; possessives."
+    },
+    "paired_vocabulary": {
+      "unit": 28,
+      "printed_page": 172
+    },
+    "review": "Review 14 — Units 27–28 (book p.176)",
+    "review_printed_page": 176,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Possessive reference from Units 91–93; agreement inversions from Unit 43 and conditional inversion from Units 144–147. No full OPG unit directly matches the complete negative-adverbial inversion syllabus."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Negative adverbial inversion",
+      "title_uz": "Inkor ravishlari bilan inversion",
+      "core_en": "When a negative or restrictive adverbial is placed at the beginning for emphasis, the auxiliary moves before the subject. The sentence remains a statement, not a question.",
+      "core_uz": "Urg‘u uchun inkor yoki cheklovchi ravish boshiga chiqarilganda yordamchi fe’l egadan oldinga o‘tadi. Gap savol emas, darak gap bo‘lib qoladi.",
+      "form": "Negative/restrictive adverbial + auxiliary + subject + main verb; if no auxiliary exists, use do/does/did support.",
+      "meaning_en": "The inversion creates formal emphasis and is common in formal writing, announcements and carefully prepared speech.",
+      "meaning_uz": "Bunday tartib formal yozuv va tayyorlangan nutqda urg‘u beradi. Oddiy darak gap tartibi o‘zgarib, auxiliary subjectdan oldinga chiqadi.",
+      "use_en": "Identify the fronted trigger, then select the auxiliary required by tense/aspect/voice.",
+      "use_uz": "Avval gap boshiga chiqqan triggerni aniqlang, keyin zamon, aspect va voice talab qiladigan yordamchi fe’lni tanlang. Auxiliary yo‘q bo‘lsa, do/does/did kerak bo‘lishi mumkin.",
+      "contrast_en": "“Rarely do visitors see the archive open to the public.”",
+      "contrast_uz": "“Rarely do visitors see the archive open to the public.” Rarely boshida kelgani uchun do + subject tartibi ishlatilgan.",
+      "examples": [
+        {
+          "en": "Never have we received such detailed feedback.",
+          "uz": "Biz hech qachon bunchalik batafsil fikr-mulohaza olmaganmiz.",
+          "note": "Never + have + subject."
+        },
+        {
+          "en": "Only after the review did the committee publish its decision.",
+          "uz": "Faqat ko‘rib chiqishdan keyin qo‘mita qarorini e’lon qildi.",
+          "note": "Only + auxiliary inversion in main clause."
+        }
+      ],
+      "watch_en": "In “not until” and “only when” patterns, inversion normally occurs in the main clause, not inside the time clause.",
+      "watch_uz": "“Not until” va “only when” tuzilmalarida inversion odatda vaqt ergash gapida emas, asosiy gapda bo‘ladi.",
+      "id": "GP-14-L01",
+      "order": 1,
+      "form_uz": "Inversion’da oldinga chiqarilgan negative yoki cheklovchi ifodadan keyin yordamchi fe’l subjectdan oldin keladi."
+    },
+    {
+      "title_en": "Other inversion patterns",
+      "title_uz": "Boshqa inversion tuzilmalari",
+      "core_en": "Inversion also appears in agreement patterns, formal conditional clauses and result emphasis after so or such. These are distinct structures: learn the pattern and the meaning that triggers it.",
+      "core_uz": "Inversion rozilik bildirish, formal shart gaplari va so yoki such bilan kuchli natijani ifodalashda ham uchraydi. Bular alohida qoliplardir: qaysi ma’no qaysi tuzilmani talab qilishini o‘rganing.",
+      "form": "Agreement: So + auxiliary + subject; Neither/Nor + auxiliary + subject. After as, inversion may follow the auxiliary of the preceding clause. Result emphasis: So + adjective/adverb + be/auxiliary + subject + that-clause; Such + be + (a/an) + noun phrase + that-clause. Formal conditional inversion: Should/Were/Had + subject ...",
+      "meaning_en": "“So do I” agrees with a positive statement; “Neither do I” agrees with a negative one. In result-emphasis patterns, placing so or such at the front highlights the degree or intensity and is followed by inversion. Formal conditional inversion offers a more formal alternative to an if-clause.",
+      "meaning_uz": "“So do I” ijobiy fikrga qo‘shiladi; “Neither do I” inkor fikrga qo‘shiladi. So/such bilan boshlangan natija qoliplari daraja yoki xususiyatni oldinga chiqarib, natijani ta’kidlaydi. Formal conditional inversion esa if qatnashmagan rasmiy shart gapini hosil qiladi.",
+      "use_en": "Use agreement inversion to respond to the same polarity. Use so/such result patterns when the degree or nature of something explains the that-clause result. Use formal conditional inversion with the appropriate auxiliary and only where the formal register is suitable.",
+      "use_uz": "Rozilik bildirishda ijobiy/inkor mosligini tekshiring. So/such natija qolipida oldinga chiqarilgan sifat yoki ot birikmasi keyingi that-gap natijasini kuchaytirishi kerak. Formal conditionalda Should/Were/Had shaklini shart mazmuniga mos tanlang.",
+      "contrast_en": "“I enjoyed the lecture.” “So did I” is agreement. “So engaging was the lecture that nobody checked the time” emphasises degree and result. “Such was the demand that tickets sold out” emphasises the noun phrase.",
+      "contrast_uz": "“I enjoyed the lecture.” “So did I” — rozilik bildirish. “So engaging was the lecture that nobody checked the time” — ma’ruzaning qanchalik qiziqarli bo‘lganini va natijani urg‘ulaydi. “Such was the demand that tickets sold out” — talab darajasini ot birikmasi orqali urg‘ulaydi.",
+      "examples": [
+        {
+          "en": "I enjoyed the lecture. So did I.",
+          "uz": "Ma’ruza menga yoqdi. Menga ham.",
+          "note": "Agreement with a positive statement."
+        },
+        {
+          "en": "The first proposal was rejected, as was the second.",
+          "uz": "Birinchi taklif rad etildi, ikkinchisi ham.",
+          "note": "Inversion after as."
+        },
+        {
+          "en": "So urgent was the request that the team met immediately.",
+          "uz": "So‘rov shu qadar shoshilinch ediki, jamoa darhol yig‘ildi.",
+          "note": "So + adjective + inversion + that-result."
+        },
+        {
+          "en": "Such was the demand that the tickets sold out within an hour.",
+          "uz": "Talab shu qadar yuqori ediki, chiptalar bir soat ichida tugab qoldi.",
+          "note": "Such + be + noun phrase + that-result."
+        },
+        {
+          "en": "Were the timetable more flexible, attendance might improve.",
+          "uz": "Jadval moslashuvchanroq bo‘lganida, qatnashuv yaxshilanishi mumkin edi.",
+          "note": "Formal conditional inversion."
+        }
+      ],
+      "watch_en": "Do not confuse “So do I” (agreement) with “So unusual was the result that…” (result emphasis). The so/such result patterns are formal and require the correct word order.",
+      "watch_uz": "“So do I” (rozilik) bilan “So unusual was the result that…” (natijaga urg‘u) bir xil emas. So/such natija qoliplari rasmiyroq bo‘lib, so‘z tartibi aniq saqlanishi kerak.",
+      "id": "GP-14-L02",
+      "order": 2,
+      "form_uz": "Rozilik: So + yordamchi fe’l + ega; Neither/Nor + yordamchi fe’l + ega. As dan keyin oldingi gapga mos inversion kelishi mumkin. Natijaga urg‘u: So + sifat/ravish + be/yordamchi fe’l + ega + that-ergash gap; Such + be + (a/an) + ot birikmasi + that-ergash gap. Formal conditional: Should/Were/Had + ega ..."
+    },
+    {
+      "title_en": "Possessive forms and reference",
+      "title_uz": "Egalik shakllari va referens",
+      "core_en": "English expresses possession with possessive apostrophe forms, determiners and pronouns. The choice depends on the noun type and whether a noun follows.",
+      "core_uz": "Ingliz tilida egalik apostrofli shakllar, possessive determiner va pronoun bilan ifodalanadi. Tanlov ot turi va undan keyin ot kelishiga bog‘liq.",
+      "form": "Singular noun + ’s; regular plural ending in -s + apostrophe; possessive determiner + noun; possessive pronoun without a following noun.",
+      "meaning_en": "Possessive ’s is especially common with people, groups and animals; of-phrases often work naturally for things and abstract relationships.",
+      "meaning_uz": "Possessive ’s odamlar, guruhlar va hayvonlar bilan ko‘p qo‘llanadi. Determiner otdan oldin keladi, possessive pronoun esa otni almashtiradi.",
+      "use_en": "Ask whether the next word is a noun. A determiner comes before it; a possessive pronoun replaces the noun.",
+      "use_uz": "Keyingi so‘z otmi — tekshiring. Ot kelsa my/your/their kabi determiner; ot o‘rnini bosayotgan bo‘lsa mine/yours/theirs kabi pronoun ishlatiladi. Ko‘plik apostrofi va its/it’s farqini ham nazorat qiling.",
+      "contrast_en": "“The manager’s office” but “the office is hers”; “the company’s policy” but “the cover of the report”.",
+      "contrast_uz": "“The manager’s office” — egalik shakli. “The office is hers” — pronoun. “The cover of the report” — of-phrase.",
+      "examples": [
+        {
+          "en": "The researchers’ notes are stored in the shared folder.",
+          "uz": "Tadqiqotchilarning qaydlari umumiy papkada saqlanadi.",
+          "note": "Regular plural + apostrophe."
+        },
+        {
+          "en": "That decision was theirs, not ours.",
+          "uz": "Bu qaror ularniki edi, bizniki emas.",
+          "note": "Possessive pronoun replaces noun."
+        }
+      ],
+      "watch_en": "Its shows possession; it’s means it is or it has. Possessive pronouns do not take an apostrophe.",
+      "watch_uz": "Its egalikni bildiradi; it’s esa it is yoki it has qisqartmasi. Possessive pronoun’larda apostrof bo‘lmaydi.",
+      "id": "GP-14-L03",
+      "order": 3,
+      "form_uz": "Egalik apostrofi, possessive determiner va possessive pronoun turli vazifada keladi. Of-phrase ham ayrim predmetlar va mavhum aloqalarda tabiiyroq bo‘ladi."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "revenue",
+        "uz": "daromad",
+        "definition_en": "money earned by an organisation",
+        "definition_uz": "daromad",
+        "example_en": "Revenue increased in the second quarter."
+      },
+      {
+        "term": "stakeholder",
+        "uz": "manfaatdor tomon",
+        "definition_en": "a person or group affected by a decision",
+        "definition_uz": "manfaatdor tomon",
+        "example_en": "Stakeholders reviewed the proposal."
+      },
+      {
+        "term": "turnover",
+        "uz": "tovar aylanmasi",
+        "definition_en": "the total value of sales in a period",
+        "definition_uz": "tovar aylanmasi",
+        "example_en": "Annual turnover rose steadily."
+      },
+      {
+        "term": "vacancy",
+        "uz": "bo‘sh ish o‘rni",
+        "definition_en": "a job that is available",
+        "definition_uz": "bo‘sh ish o‘rni",
+        "example_en": "The company advertised a vacancy."
+      },
+      {
+        "term": "negotiation",
+        "uz": "muzokara",
+        "definition_en": "a discussion to reach an agreement",
+        "definition_uz": "muzokara",
+        "example_en": "The negotiation lasted two days."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "take on",
+        "uz": "ishga olmoq / zimmasiga olmoq",
+        "definition_en": "to accept a responsibility, task or new employee",
+        "definition_uz": "mas’uliyat yoki vazifani zimmasiga olmoq; yangi xodimni ishga olmoq",
+        "example_en": "The firm will take on two graduates."
+      },
+      {
+        "term": "carry out",
+        "uz": "amalga oshirmoq",
+        "definition_en": "to perform or complete a task, plan or investigation",
+        "definition_uz": "vazifa, reja yoki tadqiqotni amalga oshirmoq",
+        "example_en": "The team carried out a market review."
+      },
+      {
+        "term": "step down",
+        "uz": "lavozimdan ketmoq",
+        "definition_en": "to leave an official position or role",
+        "definition_uz": "rasmiy lavozim yoki vazifani tark etmoq",
+        "example_en": "The director stepped down in May."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "annual report",
+        "uz": "yillik hisobot",
+        "definition_en": "a document summarising an organisation’s activities and results for a year",
+        "definition_uz": "tashkilotning bir yillik faoliyati va natijalarini jamlagan hisobot",
+        "example_en": "The board presented its annual report in April."
+      },
+      {
+        "term": "business strategy",
+        "uz": "biznes strategiyasi",
+        "definition_en": "a plan for achieving an organisation’s long-term aims",
+        "definition_uz": "tashkilotning uzoq muddatli maqsadlariga erishish rejasi",
+        "example_en": "The new business strategy focuses on sustainable growth."
+      },
+      {
+        "term": "career opportunity",
+        "uz": "kasbiy imkoniyat",
+        "definition_en": "a chance to develop or progress in a profession",
+        "definition_uz": "kasbiy rivojlanish yoki lavozimda o‘sish imkoniyati",
+        "example_en": "The internship created a career opportunity for graduates."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "apply for + noun",
+        "uz": "…ga ariza topshirmoq",
+        "definition_en": "to make a formal request for a job, place or opportunity",
+        "definition_uz": "ish, o‘rin yoki imkoniyat uchun rasmiy ariza bermoq",
+        "example_en": "She applied for the vacancy."
+      },
+      {
+        "term": "be in charge of + noun/-ing",
+        "uz": "…ga mas’ul bo‘lmoq",
+        "definition_en": "to have control or responsibility for a task or group",
+        "definition_uz": "vazifa yoki guruhni boshqarish va unga javob berish mas’uliyatiga ega bo‘lmoq",
+        "example_en": "He is in charge of recruitment."
+      }
+    ],
+    "formation": [
+      {
+        "term": "employ → employment → employer/employee",
+        "uz": "employ / employment / employer / employee",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The employer expanded its training programme."
+      },
+      {
+        "term": "negotiate → negotiation → negotiable",
+        "uz": "negotiate / negotiation / negotiable",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The contract terms are negotiable."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "A formal business announcement",
+    "title_uz": "Rasmiy biznes e’loni",
+    "text_en": "Rarely has the company announced a change without first consulting its staff. Not until the final review did the board approve the revised structure. Under no circumstances are confidential figures to be shared outside the project team. The new director, whose previous role was in regional operations, will take responsibility for recruitment. The shareholders’ questions were answered in a separate briefing. The company’s annual report will be published next month, and a summary of its key decisions will be available to employees. Should further changes be required, the staff will be informed directly.",
+    "tasks_en": [
+      "Identify each fronted negative or restrictive expression and the auxiliary inversion.",
+      "Find possessive apostrophe, possessive determiner and relative clause examples.",
+      "Rewrite the final sentence with an if-clause and compare formality."
+    ],
+    "tasks_uz": [
+      "Gap boshiga chiqarilgan negative yoki restrictive ifodalarni va inversiondagi auxiliary’ni aniqlang.",
+      "Possessive apostrophe, possessive determiner va relative clause misollarini toping.",
+      "Oxirgi gapni if-clause bilan qayta yozing va rasmiylik farqini solishtiring."
+    ],
+    "questions": [
+      {
+        "prompt_en": "Where does inversion occur in “Not until the final review did the board approve…”?",
+        "prompt_uz": "“Not until the final review did the board approve…” gapida inversion qayerda yuz beradi?",
+        "options": [
+          "Inside the time clause",
+          "In the main clause",
+          "There is no inversion"
+        ],
+        "correct_index": 1,
+        "feedback_en": "The main clause begins after the fronted Not until phrase.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-14-R01"
+      },
+      {
+        "prompt_en": "What does “shareholders’ questions” show?",
+        "prompt_uz": "“Shareholders’ questions” birikmasi nimani bildiradi?",
+        "options": [
+          "Singular possessive",
+          "Regular plural possessive",
+          "Possessive pronoun"
+        ],
+        "correct_index": 1,
+        "feedback_en": "The regular plural ending in s takes an apostrophe after s.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-14-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "Boardroom announcement",
+    "title_uz": "Rahbariyat e’loni",
+    "script_en": "Never have we changed the reporting process without consulting staff. Not until the audit was complete did the board approve the new structure. The directors’ comments will be included in the report. Should any further changes be necessary, employees will receive an update. The company’s policy remains available on the internal portal.",
+    "tasks_en": [
+      "Find two examples of inversion.",
+      "Identify two possessive forms."
+    ],
+    "tasks_uz": [
+      "Ikkita inversion misolini toping.",
+      "Ikkita possessive shaklini aniqlang."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "Rarely ___ such a detailed annual report.",
+      "prompt_uz": "Bunday batafsil yillik hisobotni kamdan-kam ... .",
+      "options": [
+        "we have seen",
+        "have we seen",
+        "we saw"
+      ],
+      "correct_index": 1,
+      "feedback_en": "A fronted negative adverbial triggers auxiliary-subject inversion.",
+      "feedback_uz": "Negative adverbial Rarely gap boshida kelgani uchun auxiliary have subject we dan oldinga chiqadi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-14-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Not until the audit ended ___ the board publish its decision.",
+      "prompt_uz": "Audit tugamaguncha kengash qarorini e’lon ... .",
+      "options": [
+        "did",
+        "the board did",
+        "had"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Inversion occurs in the main clause after the fronted Not until phrase.",
+      "feedback_uz": "Not until bilan boshlangan qismdan keyin inversion asosiy gapda bo‘ladi: did the board publish.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-14-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "___ the proposal be rejected, the team will revise it.",
+      "prompt_uz": "Taklif rad etilgan taqdirda, jamoa uni qayta ko‘rib chiqadi.",
+      "options": [
+        "Should",
+        "Had",
+        "Were"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Should + subject forms a formal first-conditional inversion.",
+      "feedback_uz": "Should + subject + bare infinitive formal first conditional inversion hosil qiladi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-14-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The directors___ comments were included.",
+      "prompt_uz": "Direktorlarning fikrlari kiritildi.",
+      "options": [
+        "directors",
+        "director’s",
+        "directors’"
+      ],
+      "correct_index": 2,
+      "feedback_en": "Regular plural directors ending in s takes an apostrophe after s.",
+      "feedback_uz": "Regular plural directors allaqachon -s bilan tugaydi; egalik apostrofi s dan keyin qo‘yiladi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-14-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "This office is ours; that one is ___.",
+      "prompt_uz": "Bu ofis bizniki; unisi ... .",
+      "options": [
+        "their",
+        "theirs",
+        "their’s"
+      ],
+      "correct_index": 1,
+      "feedback_en": "A possessive pronoun replaces the noun and has no apostrophe.",
+      "feedback_uz": "Theirs otni almashtiruvchi possessive pronoun; apostrof ishlatilmaydi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-14-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Which sentence uses “only” inversion correctly?",
+      "prompt_uz": "Qaysi gapda “only” bilan inversion to‘g‘ri ishlatilgan?",
+      "options": [
+        "Only after the review the board approved it.",
+        "Only after the review did the board approve it.",
+        "Only did after the review the board approve it."
+      ],
+      "correct_index": 1,
+      "feedback_en": "The main clause auxiliary moves before the subject.",
+      "feedback_uz": "Only after fronted bo‘lganda inversion asosiy gapda: did the board approve it.",
+      "error_class": 2,
+      "evidence_dimension": "understanding",
+      "id": "GP-14-P06"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "So convincing ___ that the panel approved the proposal.",
+      "prompt_uz": "Dalillar shu qadar ishonarli ediki, hay’at taklifni ma’qulladi.",
+      "options": [
+        "the evidence was",
+        "was the evidence",
+        "the evidence is"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Fronted so + adjective is followed by the auxiliary before the subject.",
+      "feedback_uz": "So + sifat gap boshiga chiqqanda yordamchi fe’l egadan oldin keladi: So convincing was the evidence ...",
+      "error_class": 2,
+      "evidence_dimension": "understanding",
+      "id": "GP-14-P07"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "No sooner ___ the agreement than both sides issued a statement.",
+      "prompt_uz": "Kelishuv imzolanishi bilanoq, ikki tomon ham bayonot berdi.",
+      "options": [
+        "the parties had signed",
+        "had the parties signed",
+        "did the parties signed"
+      ],
+      "correct_index": 1,
+      "feedback_en": "No sooner is followed by past-perfect inversion: had + subject + past participle + than.",
+      "feedback_uz": "No sooner dan keyin Past Perfect inversion ishlatiladi: had + ega + past participle + than.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-14-P08"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Formal business update",
+    "title_uz": "Rasmiy biznes yangiligi",
+    "prompt_en": "Write 140–180 words for an internal business update. Use two formal inversion structures and accurate possessive reference; avoid overusing inversion.",
+    "prompt_uz": "Ichki biznes yangiligi uchun 140–180 so‘z yozing. Ikkita formal inversion va aniq egalik referensini ishlating; inversionni ortiqcha qo‘llamang.",
+    "success_criteria": [
+      "Use inversion only with a suitable trigger and register.",
+      "Invert the auxiliary in the main clause.",
+      "Check singular and plural apostrophe patterns.",
+      "Distinguish possessive determiners from pronouns."
+    ],
+    "success_criteria_uz": [
+      "Negative adverbialdan keyin auxiliary-subject inversionni to‘g‘ri tuzing.",
+      "Other inversion shakllarini ma’no va registerga mos ishlating.",
+      "Possessive determiner, pronoun va apostrophe shakllarini farqlang.",
+      "Odam, tashkilot va narsa egaligini apostrophe yoki of-construction orqali tabiiy ifodalang."
+    ],
+    "word_count_min": 140,
+    "word_count_max": 180
+  },
+  "speaking_task": {
+    "title_en": "Deliver a formal update",
+    "title_uz": "Rasmiy yangilikni taqdim etish",
+    "prompt_en": "Present a short workplace update. Use a formal inversion only where it adds emphasis, and explain ownership or responsibility precisely.",
+    "prompt_uz": "Ish joyiga oid qisqa yangilik taqdim eting. Formal inversionni faqat urg‘u kerak bo‘lganda ishlating va egalik yoki mas’uliyatni aniq tushuntiring.",
+    "success_criteria": [
+      "Is the register appropriate?",
+      "Are inversion triggers and auxiliaries correct?",
+      "Are possessive forms accurate?"
+    ],
+    "success_criteria_uz": [
+      "Inversion trigger va auxiliary mosmi?",
+      "Formal register me’yorida saqlanganmi?",
+      "Egalik shakllari to‘g‘rimi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Negative adverbial inversion",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Negative adverbial inversion"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Negative adverbial inversion",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Negative adverbial inversion"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Negative adverbial inversion",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Negative adverbial inversion. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Negative adverbial inversion. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Negative adverbial inversion"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "Other inversion patterns",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Boshqa inversion qoliplari"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "Other inversion patterns",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Other inversion patterns. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: Other inversion patterns. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Boshqa inversion qoliplari"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Negative adverbial inversion",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Negative adverbial inversion"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Negative adverbial inversion",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Negative adverbial inversion"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Possessive forms and reference",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Egalik shakllari va referens"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Possessive forms and reference",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Egalik shakllari va referens"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Possessive forms and reference",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Possessive forms and reference. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Possessive forms and reference. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Egalik shakllari va referens"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Possessive forms and reference",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Possessive forms and reference. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Possessive forms and reference. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Egalik shakllari va referens"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Possessive forms and reference",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Possessive forms and reference. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Possessive forms and reference. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Egalik shakllari va referens"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Possessive forms and reference",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Possessive forms and reference. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Possessive forms and reference. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Work and business in original sentences.",
+          "description_uz": "Ish va biznes mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Egalik shakllari va referens"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Negative adverbial inversion",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Negative adverbial inversion"
+    }
+  ],
+  "review_checkpoint": "Review 14 — Units 27–28 (book p.176)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}

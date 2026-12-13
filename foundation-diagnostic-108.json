@@ -1,0 +1,2224 @@
+{
+  "title": "GRApro B1 Foundation Diagnostic v2",
+  "item_count": 108,
+  "items_per_strand": 6,
+  "purpose": "Original diagnostic routing screen: six questions per strand. It is not a validated CEFR placement test. Scores identify review priorities and must be confirmed through study, transfer and delayed retrieval.",
+  "thresholds": {
+    "6": "Provisional secure on this short screen; complete the transfer check and a later retrieval check before marking the strand ready.",
+    "4-5": "Targeted review: revisit the subtopics linked to missed answers, complete strand practice and transfer.",
+    "0-3": "Priority review: study the full strand sequence, use the source-unit index, complete practice and transfer."
+  },
+  "items": [
+    {
+      "id": "DX-F01-01",
+      "strand_id": "F01",
+      "topic": "Word classes",
+      "stem_uz": "Quyidagi gapda “reliable” so‘zi qanday vazifada kelgan? “The new timetable looks reliable.”",
+      "options": [
+        "Noun / ot",
+        "Subject complement (adjective) / sifat-kesim",
+        "Adverb / ravish",
+        "Preposition / predlog"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "“Reliable” ega “timetable” haqida belgi bildiradi; bu yerda adjective complement vazifasida.",
+      "feedback_en": "“Reliable” describes the subject timetable and functions as an adjective complement.",
+      "opg_units": [
+        1,
+        2
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "In “The new timetable looks reliable”, what is the grammatical role of “reliable”?"
+    },
+    {
+      "id": "DX-F01-02",
+      "strand_id": "F01",
+      "topic": "Sentence structure",
+      "stem_uz": "“The editor sent the reporter a revised schedule.” Gapdagi subject qaysi?",
+      "options": [
+        "the editor",
+        "the reporter",
+        "a revised schedule",
+        "sent"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "“The editor” fe’lni bajarayotgan ega. “The reporter” qabul qiluvchi, “a revised schedule” bevosita object.",
+      "feedback_en": "“The editor” performs the verb. “The reporter” is the recipient and “a revised schedule” is the direct object.",
+      "opg_units": [
+        2,
+        3
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "In “The editor sent the reporter a revised schedule”, which phrase is the subject?"
+    },
+    {
+      "id": "DX-F01-03",
+      "strand_id": "F01",
+      "topic": "Objects",
+      "stem_uz": "Qaysi gapda direct object bilan birga indirect object ham bor?",
+      "options": [
+        "The train arrived late.",
+        "Maya gave the visitor a map.",
+        "The room became quiet.",
+        "The map is useful."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "“The visitor” qabul qiluvchi, “a map” esa berilgan narsa; ikkisi ham fe’l bilan bog‘langan object rollaridir.",
+      "feedback_en": "“The visitor” is the recipient and “a map” is the thing given.",
+      "opg_units": [
+        3
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which sentence contains both a direct and an indirect object?"
+    },
+    {
+      "id": "DX-F01-04",
+      "strand_id": "F01",
+      "topic": "Clause core",
+      "stem_uz": "Gapning asosiy grammatik yadrosini topishda eng yaxshi birinchi qadam qaysi?",
+      "options": [
+        "Adverbni topish",
+        "Verbni topish",
+        "Har bir so‘zni tarjima qilish",
+        "Article ni olib tashlash"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Fe’l gapning asosiy tuzilishini topishga yordam beradi; keyin ega va to‘ldiruvchilar aniqlanadi.",
+      "feedback_en": "Finding the verb first helps identify the subject and complements.",
+      "opg_units": [
+        2,
+        3
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "What is the best first step when identifying the core structure of a sentence?"
+    },
+    {
+      "id": "DX-F01-05",
+      "strand_id": "F01",
+      "topic": "Words, clauses and objects",
+      "stem_uz": "In “The proposal became popular”, “popular” qanday vazifada?",
+      "stem_en": "In “The proposal became popular”, what is the role of “popular”?",
+      "options": [
+        "Direct object / bevosita object",
+        "Subject complement / ega haqida ma’lumot",
+        "Indirect object / bilvosita object",
+        "Adverbial / hol"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Subject complement ega “proposal”ni tavsiflaydi.",
+      "feedback_en": "It describes the subject; it is a subject complement.",
+      "opg_units": [
+        2
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F01-06",
+      "strand_id": "F01",
+      "topic": "Words, clauses and objects",
+      "stem_uz": "“The guide sent the map to the driver.” “To the driver” qanday vazifani bildiradi?",
+      "stem_en": "In “The guide sent the map to the driver”, what does “to the driver” identify?",
+      "options": [
+        "Recipient / qabul qiluvchi",
+        "Subject / ega",
+        "Main verb / asosiy fe’l",
+        "Subject complement / ega tavsifi"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Bu birikma xaritani qabul qiluvchini bildiradi.",
+      "feedback_en": "The prepositional phrase identifies the recipient.",
+      "opg_units": [
+        3
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F02-01",
+      "strand_id": "F02",
+      "topic": "Present simple vs continuous",
+      "stem_uz": "Qaysi variant odatiy jadvalni bildiradi?",
+      "options": [
+        "The museum is opening at ten every day.",
+        "The museum opens at ten every day.",
+        "The museum has opened at ten every day.",
+        "The museum has been opening at ten every day."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Muntazam jadval va odatiy holat uchun Present Simple mos.",
+      "feedback_en": "Present simple is used for regular schedules and routines.",
+      "opg_units": [
+        5,
+        6
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which option describes a regular timetable?"
+    },
+    {
+      "id": "DX-F02-02",
+      "strand_id": "F02",
+      "topic": "Stative verbs",
+      "stem_uz": "Qaysi gapda stative fe’l tabiiy ishlatilgan?",
+      "options": [
+        "I am knowing the answer.",
+        "I know the answer.",
+        "I have knowing the answer.",
+        "I knowing the answer."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "“Know” odatda holat bildiradi va continuous shaklda ishlatilmaydi.",
+      "feedback_en": "“Know” is normally stative and is not usually used in the continuous form.",
+      "opg_units": [
+        7
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which sentence uses a stative verb naturally?"
+    },
+    {
+      "id": "DX-F02-03",
+      "strand_id": "F02",
+      "topic": "Present perfect result",
+      "stem_uz": "Hisobot tayyor; tekshirish tugaganining hozirgi natijasi nazarda tutilgan. Qaysi gap mos?",
+      "options": [
+        "I checked the figures yesterday at 4.",
+        "I have checked the figures, so the report is ready.",
+        "I am checking the figures every Friday.",
+        "I had check the figures."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Present Perfect o‘tgan harakatni hozirgi natija bilan bog‘laydi.",
+      "feedback_en": "Present perfect connects a past action with a present result.",
+      "opg_units": [
+        11,
+        14,
+        15
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "The report is ready; the present result of a completed check is meant. Which sentence fits?"
+    },
+    {
+      "id": "DX-F02-04",
+      "strand_id": "F02",
+      "topic": "Present perfect duration",
+      "stem_uz": "Mart oyidan hozirgacha davom etayotgan jarayon qaysi gapda aniq berilgan?",
+      "options": [
+        "She researches the topic in March.",
+        "She researched the topic since March.",
+        "She has been researching the topic since March.",
+        "She is research the topic since March."
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Present Perfect Continuous “since March” dan hozirgacha davom etgan faoliyatni ta’kidlaydi.",
+      "feedback_en": "Present perfect continuous highlights an activity continuing from March to now.",
+      "opg_units": [
+        16,
+        17
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which sentence clearly describes an activity continuing from March until now?"
+    },
+    {
+      "id": "DX-F02-05",
+      "strand_id": "F02",
+      "topic": "Present forms and present perfect",
+      "stem_uz": "“Have you finished the report ___?” Savol uchun tabiiy birlikni tanlang.",
+      "stem_en": "Choose the natural word: “Have you finished the report ___?”",
+      "options": [
+        "yet",
+        "last week",
+        "ago",
+        "since"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Yet ko‘pincha savol va inkor gaplarda “hozirgacha” ma’nosida ishlatiladi.",
+      "feedback_en": "Yet is commonly used in questions and negatives for an expected result up to now.",
+      "opg_units": [
+        12
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F02-06",
+      "strand_id": "F02",
+      "topic": "Present forms and present perfect",
+      "stem_uz": "“I ___ her since primary school.” Stative “know” fe’li uchun mos shakl qaysi?",
+      "stem_en": "Choose the correct form: “I ___ her since primary school.”",
+      "options": [
+        "have known",
+        "have been knowing",
+        "am knowing",
+        "knew since"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Know stative ma’noda odatda continuous shaklda kelmaydi; since boshlanish nuqtasini bildiradi.",
+      "feedback_en": "Know is normally stative here; the state continues from a past starting point.",
+      "opg_units": [
+        7,
+        12,
+        17
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F03-01",
+      "strand_id": "F03",
+      "topic": "Past continuous",
+      "stem_uz": "“The lights went out while the audience ___.” To‘g‘ri shaklni tanlang.",
+      "options": [
+        "took their seats",
+        "was taking their seats",
+        "has taken their seats",
+        "had take their seats"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Past Continuous uzilib qolgan jarayonning fonini beradi.",
+      "feedback_en": "Past continuous describes the background action in progress.",
+      "opg_units": [
+        9,
+        10
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct form: “The lights went out while the audience ___.”"
+    },
+    {
+      "id": "DX-F03-02",
+      "strand_id": "F03",
+      "topic": "Past perfect",
+      "stem_uz": "Jamoa kelgan vaqtga qadar ko‘rgazma yopilgan edi. Qaysi shakl to‘g‘ri?",
+      "options": [
+        "the exhibition closed",
+        "the exhibition has closed",
+        "the exhibition had closed",
+        "the exhibition was close"
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Ko‘rgazma jamoa kelishidan oldin yopilgan; oldin sodir bo‘lgan o‘tgan voqea uchun Past Perfect.",
+      "feedback_en": "The exhibition closed before the team arrived, so past perfect marks the earlier event.",
+      "opg_units": [
+        18,
+        19
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "The exhibition had closed before the team arrived. Which form is correct?"
+    },
+    {
+      "id": "DX-F03-03",
+      "strand_id": "F03",
+      "topic": "Past perfect continuous",
+      "stem_uz": "“He was tired because he ___ for hours.”",
+      "options": [
+        "had been travelling",
+        "has travelled",
+        "travels",
+        "is travelling"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Past Perfect Continuous boshqa o‘tgan vaqt nuqtasigacha davom etgan faoliyat sababini ko‘rsatadi.",
+      "feedback_en": "Past perfect continuous explains an activity continuing up to a past reference point.",
+      "opg_units": [
+        20
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct form: “He was tired because he ___ for hours.”"
+    },
+    {
+      "id": "DX-F03-04",
+      "strand_id": "F03",
+      "topic": "Narrative sequence",
+      "stem_uz": "Hikoyada qaysi shakl odatda asosiy tugallangan voqealarni ketma-ket oldinga siljitadi?",
+      "options": [
+        "Past simple",
+        "Past continuous",
+        "Past perfect continuous",
+        "Present perfect"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Past Simple hikoyadagi asosiy tugallangan voqealarni ketma-ket beradi.",
+      "feedback_en": "Past simple commonly advances a narrative through completed events.",
+      "opg_units": [
+        8,
+        19,
+        21
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which tense commonly moves a narrative forward through completed main events?"
+    },
+    {
+      "id": "DX-F03-05",
+      "strand_id": "F03",
+      "topic": "Past time and narrative sequence",
+      "stem_uz": "“We visited the museum last Saturday.” Nega Past Simple ishlatilgan?",
+      "stem_en": "Why is the past simple used in “We visited the museum last Saturday”?",
+      "options": [
+        "Vaqt tugagan va aniq ko‘rsatilgan",
+        "Hozirgi natija asosiy",
+        "Jarayon ayni paytda davom etmoqda",
+        "Kelajak rejasi bildirilgan"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Last Saturday tugagan o‘tgan vaqtni bildiradi.",
+      "feedback_en": "Last Saturday is a finished past-time reference.",
+      "opg_units": [
+        8
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F03-06",
+      "strand_id": "F03",
+      "topic": "Past time and narrative sequence",
+      "stem_uz": "“By the time the guests arrived, we ___ dinner.” Oldin tugagan ish uchun mos variantni tanlang.",
+      "stem_en": "Choose the earlier completed action: “By the time the guests arrived, we ___ dinner.”",
+      "options": [
+        "had prepared",
+        "prepare",
+        "have prepared",
+        "were prepare"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Mehmonlar kelishidan oldin tayyorgarlik tugagan; Past Perfect oldinlikni ko‘rsatadi.",
+      "feedback_en": "The preparation was complete before the guests arrived.",
+      "opg_units": [
+        18
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F04-01",
+      "strand_id": "F04",
+      "topic": "Future intention/evidence",
+      "stem_uz": "Qorong‘i bulutlar ko‘rinib turibdi. Bashoratni dalilga asoslab aytish uchun qaysi gap mos?",
+      "options": [
+        "It rains.",
+        "It is going to rain.",
+        "It has rained tomorrow.",
+        "It will raining."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "“Be going to” hozir ko‘rinib turgan dalilga asoslangan bashoratni ifodalay oladi.",
+      "feedback_en": "“Be going to” can express a prediction based on present evidence.",
+      "opg_units": [
+        24,
+        25
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Dark clouds are visible. Which option makes a prediction based on present evidence?"
+    },
+    {
+      "id": "DX-F04-02",
+      "strand_id": "F04",
+      "topic": "Time clauses",
+      "stem_uz": "Kelajak ma’nosida to‘g‘ri gapni tanlang.",
+      "options": [
+        "I will call when the train will arrive.",
+        "I call when the train arrived.",
+        "I will call when the train arrives.",
+        "I called when the train arrives."
+      ],
+      "correct_index": 2,
+      "feedback_uz": "When bilan kelgan vaqt ergash gapida kelajak nazarda tutilsa ham Present Simple ishlatiladi.",
+      "feedback_en": "A present form is used in a future time clause after “when”.",
+      "opg_units": [
+        26,
+        27
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct future time clause."
+    },
+    {
+      "id": "DX-F04-03",
+      "strand_id": "F04",
+      "topic": "Future continuous",
+      "stem_uz": "Ertaga soat 10 da davom etayotgan jarayonni qaysi shakl bildiradi?",
+      "options": [
+        "I will work at ten.",
+        "I will be working at ten.",
+        "I have worked at ten.",
+        "I am worked at ten."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Future Continuous kelajakdagi aniq vaqt nuqtasida davom etayotgan ishni bildiradi.",
+      "feedback_en": "Future continuous describes an activity in progress at a stated future time.",
+      "opg_units": [
+        28
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which form describes an activity in progress at 10 tomorrow?"
+    },
+    {
+      "id": "DX-F04-04",
+      "strand_id": "F04",
+      "topic": "Future perfect",
+      "stem_uz": "“By June, they ___ the project.” Tugallanish muddati nazarda tutilgan.",
+      "options": [
+        "will complete",
+        "will have completed",
+        "are completing yesterday",
+        "have completed by June last year"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Future Perfect kelajakdagi belgilangan nuqtaga qadar tugallangan ishni bildiradi.",
+      "feedback_en": "Future perfect presents an action completed by a future reference point.",
+      "opg_units": [
+        29
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which form describes completion by a stated point in the future?"
+    },
+    {
+      "id": "DX-F04-05",
+      "strand_id": "F04",
+      "topic": "Future time and time clauses",
+      "stem_uz": "Telefon jiringladi. Siz hozir javob berishga qaror qildingiz: “I ___ it.”",
+      "stem_en": "You decide at the moment the phone rings: “I ___ it.”",
+      "options": [
+        "will answer",
+        "am going to answered",
+        "answer yesterday",
+        "will have answer"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Suhbat paytidagi tezkor qaror uchun will tabiiy.",
+      "feedback_en": "Will is natural for a decision made at the moment of speaking.",
+      "opg_units": [
+        23
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F04-06",
+      "strand_id": "F04",
+      "topic": "Future time and time clauses",
+      "stem_uz": "Oldindan kelishilgan uchrashuvni ifodalang: “We ___ the new tutor at 3 p.m. tomorrow.”",
+      "stem_en": "Choose the form for a fixed arrangement: “We ___ the new tutor at 3 p.m. tomorrow.”",
+      "options": [
+        "are meeting",
+        "meet yesterday",
+        "will have meet",
+        "have met tomorrow"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Aniq kelishilgan shaxsiy reja uchun Present Continuous ishlatilishi mumkin.",
+      "feedback_en": "Present continuous can express a fixed personal arrangement.",
+      "opg_units": [
+        26
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F05-01",
+      "strand_id": "F05",
+      "topic": "Emphatic do",
+      "stem_uz": "“I ___ understand the concern, but I disagree.” Ta’kid uchun qaysi shakl kerak?",
+      "options": [
+        "do",
+        "am",
+        "have",
+        "did been"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Emphatic do tasdiq gapda tushunishni alohida ta’kidlaydi.",
+      "feedback_en": "Emphatic do adds contrastive emphasis to an affirmative statement.",
+      "opg_units": [
+        33
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the emphatic form: “I ___ understand the concern, but I disagree.”"
+    },
+    {
+      "id": "DX-F05-02",
+      "strand_id": "F05",
+      "topic": "Contractions",
+      "stem_uz": "“They’ve sent the revised file.” “They’ve” nimaning qisqartmasi?",
+      "options": [
+        "They are",
+        "They have",
+        "They were",
+        "They will"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "“They’ve” bu kontekstda “they have” qisqartmasi va Present Perfect yordamchi fe’lini bildiradi.",
+      "feedback_en": "Here “they’ve” contracts “they have”, the auxiliary in the present perfect.",
+      "opg_units": [
+        32
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "What does “they’ve” stand for in “They’ve sent the revised file”?"
+    },
+    {
+      "id": "DX-F05-03",
+      "strand_id": "F05",
+      "topic": "Have auxiliary",
+      "stem_uz": "Qaysi gapda “have” yordamchi fe’l vazifasida?",
+      "options": [
+        "I have two sisters.",
+        "We have lunch at noon.",
+        "They have finished the report.",
+        "Please have a seat."
+      ],
+      "correct_index": 2,
+      "feedback_uz": "“Have finished” Present Perfect tuzilmasidagi yordamchi have + past participle.",
+      "feedback_en": "“Have finished” uses have as the present perfect auxiliary.",
+      "opg_units": [
+        31
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which sentence uses “have” as an auxiliary verb?"
+    },
+    {
+      "id": "DX-F05-04",
+      "strand_id": "F05",
+      "topic": "Emphasis meaning",
+      "stem_uz": "“She did submit the form.” Gapdagi “did” nimani bildiradi?",
+      "options": [
+        "Kelasi zamon",
+        "Inkor",
+        "Ta’kid yoki tuzatish",
+        "Majburiyat"
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Past shakldagi emphatic do gapdagi harakatni ta’kidlaydi yoki oldingi fikrni tuzatadi.",
+      "feedback_en": "Past emphatic do stresses the action or corrects an earlier assumption.",
+      "opg_units": [
+        33
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "What does “did” express in “She did submit the form”?"
+    },
+    {
+      "id": "DX-F05-05",
+      "strand_id": "F05",
+      "topic": "Have, short forms and emphasis",
+      "stem_uz": "“She’s working late tonight.” “She’s” nimani anglatadi?",
+      "stem_en": "In “She’s working late tonight”, what does “She’s” mean?",
+      "options": [
+        "She is",
+        "She has",
+        "She was",
+        "She will"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Working -ing shakli bilan kelgan; shuning uchun she’s = she is.",
+      "feedback_en": "Before a present participle, she’s means she is.",
+      "opg_units": [
+        32
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F05-06",
+      "strand_id": "F05",
+      "topic": "Have, short forms and emphasis",
+      "stem_uz": "“She’s finished the report.” “She’s” nimani anglatadi?",
+      "stem_en": "In “She’s finished the report”, what does “She’s” mean?",
+      "options": [
+        "She is",
+        "She has",
+        "She does",
+        "She was"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Finished past participle; bu yerda she’s = she has.",
+      "feedback_en": "Before a past participle in this present-perfect clause, she’s means she has.",
+      "opg_units": [
+        32,
+        11
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F06-01",
+      "strand_id": "F06",
+      "topic": "Subject question",
+      "stem_uz": "“___ approved the final version?” Subject question uchun mos variant?",
+      "options": [
+        "Who did",
+        "Who",
+        "Whom did",
+        "Which did he"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "“Who” gapning egasi bo‘lgani uchun yordamchi do kerak emas.",
+      "feedback_en": "“Who” is the subject, so do-support is not needed.",
+      "opg_units": [
+        37,
+        39
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct subject question: “___ approved the final version?”"
+    },
+    {
+      "id": "DX-F06-02",
+      "strand_id": "F06",
+      "topic": "Question tag",
+      "stem_uz": "“You have checked the figures, ___?”",
+      "options": [
+        "do you",
+        "haven’t you",
+        "have you",
+        "didn’t you"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Tasdiq gapdagi have yordamchi fe’liga mos ravishda inkor tag — haven’t you — ishlatiladi.",
+      "feedback_en": "A positive clause with have takes the negative tag “haven’t you”.",
+      "opg_units": [
+        42
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct question tag: “You have checked the figures, ___?”"
+    },
+    {
+      "id": "DX-F06-03",
+      "strand_id": "F06",
+      "topic": "Negative agreement",
+      "stem_uz": "“I don’t enjoy rushed deadlines.” “___”",
+      "options": [
+        "So do I.",
+        "Neither do I.",
+        "Neither am I.",
+        "So I don’t."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Inkor fikrga qo‘shilish uchun Neither + yordamchi + subject ishlatiladi.",
+      "feedback_en": "“Neither do I” agrees with a negative statement.",
+      "opg_units": [
+        43
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the natural agreement response to a negative statement."
+    },
+    {
+      "id": "DX-F06-04",
+      "strand_id": "F06",
+      "topic": "Indirect question",
+      "stem_uz": "Bilvosita savolning to‘g‘ri shaklini tanlang.",
+      "options": [
+        "Could you tell me where is the office?",
+        "Could you tell me where the office is?",
+        "Could you tell me where does the office be?",
+        "Could you tell me where the office does?"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Indirect question ichida odatiy gap tartibi ishlatiladi: subject + verb.",
+      "feedback_en": "An indirect question uses statement word order inside the embedded clause.",
+      "opg_units": [
+        36,
+        38
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct indirect question."
+    },
+    {
+      "id": "DX-F06-05",
+      "strand_id": "F06",
+      "topic": "Questions, negatives and responses",
+      "stem_uz": "“Who did the manager invite?” Bu qaysi turdagi savol?",
+      "stem_en": "What type of question is “Who did the manager invite”?",
+      "options": [
+        "Subject question",
+        "Object question",
+        "Indirect question",
+        "Question tag"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Manager taklif qilgan shaxs so‘ralmoqda; who object vazifasida, shuning uchun did bor.",
+      "feedback_en": "Who is the object of invite, so do-support is used.",
+      "opg_units": [
+        37
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F06-06",
+      "strand_id": "F06",
+      "topic": "Questions, negatives and responses",
+      "stem_uz": "Hayrat yoki tasdiq kutayotgan inkor savolni tanlang.",
+      "stem_en": "Choose a negative question that can express surprise or expectation.",
+      "options": [
+        "Didn’t you receive the update?",
+        "You received the update, didn’t you?",
+        "Where you received the update?",
+        "You not received the update?"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Yordamchi fe’l va not bilan negative question tuziladi.",
+      "feedback_en": "A negative question is formed with the auxiliary and not.",
+      "opg_units": [
+        41
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F07-01",
+      "strand_id": "F07",
+      "topic": "Prohibition vs no necessity",
+      "stem_uz": "Laboratoriyada suratga olish taqiqlangan. Qaysi modal mos?",
+      "options": [
+        "You needn’t take photos.",
+        "You mustn’t take photos.",
+        "You don’t have to take photos.",
+        "You might take photos."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Mustn’t taqiqni bildiradi; needn’t/don’t have to esa zarurat yo‘qligini bildiradi.",
+      "feedback_en": "Mustn’t expresses prohibition; needn’t/don’t have to express lack of necessity.",
+      "opg_units": [
+        47,
+        48
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Taking photographs in the laboratory is prohibited. Which modal fits?"
+    },
+    {
+      "id": "DX-F07-02",
+      "strand_id": "F07",
+      "topic": "Permission",
+      "stem_uz": "Rasmiy ruxsat so‘rash uchun qaysi gap mos?",
+      "options": [
+        "May I leave a little earlier?",
+        "Must I leaving earlier?",
+        "I ought leave earlier?",
+        "I have may leave earlier?"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "May I...? ruxsat so‘rashning odobli shakllaridan biri.",
+      "feedback_en": "“May I…?” is a polite way to ask for permission.",
+      "opg_units": [
+        45,
+        50
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose a polite way to ask for permission."
+    },
+    {
+      "id": "DX-F07-03",
+      "strand_id": "F07",
+      "topic": "Deduction",
+      "stem_uz": "Chiroqlar yoniq va ichkaridan ovoz eshitilyapti. Kuchli xulosa: “Someone ___ inside.”",
+      "options": [
+        "must be",
+        "must to be",
+        "has be",
+        "should being"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Must be dalillarga asoslangan kuchli xulosani bildiradi.",
+      "feedback_en": "“Must be” expresses a strong deduction based on evidence.",
+      "opg_units": [
+        46
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "The lights are on and a voice can be heard inside. Choose the strong deduction."
+    },
+    {
+      "id": "DX-F07-04",
+      "strand_id": "F07",
+      "topic": "Advice",
+      "stem_uz": "Kuchli maslahat uchun mos variantni tanlang.",
+      "options": [
+        "You had better check the figures again.",
+        "You had better to check the figures again.",
+        "You had better checking the figures again.",
+        "You had better checked the figures again."
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Had better dan keyin bare infinitive keladi.",
+      "feedback_en": "“Had better” is followed by the bare infinitive.",
+      "opg_units": [
+        49
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct strong-advice pattern."
+    },
+    {
+      "id": "DX-F07-05",
+      "strand_id": "F07",
+      "topic": "Modal verbs and stance",
+      "stem_uz": "“The safety rules are strict. Staff ___ wear a helmet.” Tashqi qoida/majburiyatni tanlang.",
+      "stem_en": "Choose the form for an external rule: “The safety rules are strict. Staff ___ wear a helmet.”",
+      "options": [
+        "have to",
+        "might",
+        "would rather",
+        "needn’t"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Qoidalar tashqi majburiyatni bildiradi; have to mos.",
+      "feedback_en": "Have to commonly expresses an obligation imposed by a rule or circumstance.",
+      "opg_units": [
+        47
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F07-06",
+      "strand_id": "F07",
+      "topic": "Modal verbs and stance",
+      "stem_uz": "“The lights are off and nobody answered. They ___ left already.” O‘tgan voqea haqida ehtimoliy xulosa.",
+      "stem_en": "Choose a past deduction: “The lights are off and nobody answered. They ___ left already.”",
+      "options": [
+        "might have",
+        "must to have",
+        "should leaving",
+        "can have to"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Might have + past participle o‘tgan voqea haqidagi ehtimolni bildiradi.",
+      "feedback_en": "Might have + past participle expresses a possibility about the past.",
+      "opg_units": [
+        46,
+        53
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F08-01",
+      "strand_id": "F08",
+      "topic": "Passive form",
+      "stem_uz": "“The results ___ tomorrow.”",
+      "options": [
+        "will publish",
+        "will be published",
+        "are publish",
+        "will have publish"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Passive kelajak shakli: will + be + past participle.",
+      "feedback_en": "The future passive uses will + be + past participle.",
+      "opg_units": [
+        54,
+        55
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct passive form: “The results ___ tomorrow.”"
+    },
+    {
+      "id": "DX-F08-02",
+      "strand_id": "F08",
+      "topic": "Information focus",
+      "stem_uz": "Ilmiy hisobotda tadqiqot natijalari muhim, tadqiqotchilar kimligi muhim emas. Qaysi usul ko‘proq mos?",
+      "options": [
+        "Active voice",
+        "Passive voice",
+        "Question tag",
+        "Imperative"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Agent muhim bo‘lmaganda passive natija yoki jarayonni oldinga chiqaradi.",
+      "feedback_en": "Passive foregrounds the result or process when the agent is less important.",
+      "opg_units": [
+        55,
+        56
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "In a scientific report, the results matter more than who produced them. Which voice is often more suitable?"
+    },
+    {
+      "id": "DX-F08-03",
+      "strand_id": "F08",
+      "topic": "Causative",
+      "stem_uz": "“We ___ the heating system repaired last week.”",
+      "options": [
+        "did",
+        "had",
+        "were",
+        "made"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Have + object + past participle xizmatni boshqaga bajartirishni bildiradi.",
+      "feedback_en": "Have + object + past participle expresses an arranged service.",
+      "opg_units": [
+        58
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the causative structure: “We ___ the heating system repaired last week.”"
+    },
+    {
+      "id": "DX-F08-04",
+      "strand_id": "F08",
+      "topic": "Passive participle",
+      "stem_uz": "Passive tuzilmasida “be” dan keyin odatda nima keladi?",
+      "options": [
+        "Base verb",
+        "Past participle",
+        "Adjective only",
+        "Infinitive without to"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Passive asosiy tuzilmasi be + past participle.",
+      "feedback_en": "The core passive pattern is be + past participle.",
+      "opg_units": [
+        54,
+        59
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "What normally follows “be” in a passive construction?"
+    },
+    {
+      "id": "DX-F08-05",
+      "strand_id": "F08",
+      "topic": "Passive voice and causative structures",
+      "stem_uz": "“The bridge ___ at the moment.” Davom etayotgan passive jarayonni tanlang.",
+      "stem_en": "Choose the passive form for an action in progress: “The bridge ___ at the moment.”",
+      "options": [
+        "is being repaired",
+        "is repairing",
+        "has repair",
+        "was being repair"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Present Continuous Passive: is being + past participle.",
+      "feedback_en": "Present continuous passive is be + being + past participle.",
+      "opg_units": [
+        59
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F08-06",
+      "strand_id": "F08",
+      "topic": "Passive voice and causative structures",
+      "stem_uz": "“We ___ the windows cleaned twice a year.” Xizmatni tashkil qilish ma’nosi.",
+      "stem_en": "Choose the causative form: “We ___ the windows cleaned twice a year.”",
+      "options": [
+        "have",
+        "are",
+        "do",
+        "make"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Have + object + past participle ishni boshqa birovga bajartirishni bildiradi.",
+      "feedback_en": "Have + object + past participle expresses an arranged service.",
+      "opg_units": [
+        58
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F09-01",
+      "strand_id": "F09",
+      "topic": "Verb pattern -ing",
+      "stem_uz": "Qaysi fe’l odatda -ing form bilan keladi?",
+      "options": [
+        "avoid",
+        "decide",
+        "promise",
+        "hope"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Avoid dan keyin -ing form keladi: avoid doing something.",
+      "feedback_en": "“Avoid” is followed by an -ing form.",
+      "opg_units": [
+        61,
+        62
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which verb is normally followed by an -ing form?"
+    },
+    {
+      "id": "DX-F09-02",
+      "strand_id": "F09",
+      "topic": "Verb pattern infinitive",
+      "stem_uz": "Qaysi gap to‘g‘ri tuzilgan?",
+      "options": [
+        "They decided postponing the meeting.",
+        "They decided to postpone the meeting.",
+        "They decided postpone the meeting.",
+        "They decided to postponing the meeting."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Decide dan keyin to-infinitive ishlatiladi.",
+      "feedback_en": "“Decide” is followed by a to-infinitive.",
+      "opg_units": [
+        60,
+        62
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correctly formed sentence."
+    },
+    {
+      "id": "DX-F09-03",
+      "strand_id": "F09",
+      "topic": "Meaning contrast",
+      "stem_uz": "“I remembered ___ the door” — eshikni qulflaganim yodimda.",
+      "options": [
+        "to lock",
+        "locking",
+        "lock",
+        "locked"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Remember + -ing oldin bajarilgan ishni eslashni bildiradi.",
+      "feedback_en": "Remember + -ing refers to recalling an action already done.",
+      "opg_units": [
+        64
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "“I remember ___ the door” means that I remember the completed action of locking it."
+    },
+    {
+      "id": "DX-F09-04",
+      "strand_id": "F09",
+      "topic": "Preposition + -ing",
+      "stem_uz": "“She is interested in ___ more.”",
+      "options": [
+        "learn",
+        "to learn",
+        "learning",
+        "learned"
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Predlogdan keyin fe’l -ing shaklida keladi.",
+      "feedback_en": "A verb after a preposition normally takes the -ing form.",
+      "opg_units": [
+        70,
+        73
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct form after the preposition “in”."
+    },
+    {
+      "id": "DX-F09-05",
+      "strand_id": "F09",
+      "topic": "Infinitives, -ing forms and verb patterns",
+      "stem_uz": "“Please remember ___ the application before Friday.” Bajarilishi kerak bo‘lgan ishni eslatish.",
+      "stem_en": "Choose the form for a task you must remember to do: “Please remember ___ the application.”",
+      "options": [
+        "to submit",
+        "submitting",
+        "submit",
+        "submitted"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Remember to do — kelajakdagi vazifani unutmaslik.",
+      "feedback_en": "Remember to do refers to a task that must be done.",
+      "opg_units": [
+        64
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F09-06",
+      "strand_id": "F09",
+      "topic": "Infinitives, -ing forms and verb patterns",
+      "stem_uz": "Maqsadni inkor shaklda bildiring: “She lowered her voice ___ wake the baby.”",
+      "stem_en": "Choose the negative purpose form: “She lowered her voice ___ wake the baby.”",
+      "options": [
+        "so as not to",
+        "so as not",
+        "to not",
+        "for not to"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "So as not to + infinitive salbiy maqsadni bildiradi.",
+      "feedback_en": "So as not to + infinitive expresses negative purpose.",
+      "opg_units": [
+        68
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F10-01",
+      "strand_id": "F10",
+      "topic": "Countability",
+      "stem_uz": "Qaysi birikma grammatik jihatdan to‘g‘ri?",
+      "options": [
+        "many information",
+        "a piece of information",
+        "an information",
+        "informations"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Information sanalmaydigan ot; “a piece of” uni sanaladigan birlik bilan ifodalaydi.",
+      "feedback_en": "Information is uncountable; “a piece of” provides a countable unit.",
+      "opg_units": [
+        76,
+        77,
+        78
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which phrase is grammatically correct?"
+    },
+    {
+      "id": "DX-F10-02",
+      "strand_id": "F10",
+      "topic": "Agreement",
+      "stem_uz": "“The equipment ___ stored securely.”",
+      "options": [
+        "are",
+        "is",
+        "have",
+        "were being"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Equipment bu ma’noda sanalmaydigan birlik ot sifatida keladi, shuning uchun is.",
+      "feedback_en": "“Equipment” is uncountable and takes singular agreement here.",
+      "opg_units": [
+        79,
+        80
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct agreement: “The equipment ___ stored securely.”"
+    },
+    {
+      "id": "DX-F10-03",
+      "strand_id": "F10",
+      "topic": "Pair nouns",
+      "stem_uz": "“A pair of scissors ___ on the table.”",
+      "options": [
+        "are",
+        "is",
+        "have",
+        "were"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Grammatik bosh so‘z “pair”; shu sabab birlik fe’l “is” ishlatiladi.",
+      "feedback_en": "The grammatical head is “pair”, so singular “is” is used.",
+      "opg_units": [
+        81
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct agreement: “A pair of scissors ___ on the table.”"
+    },
+    {
+      "id": "DX-F10-04",
+      "strand_id": "F10",
+      "topic": "Noun compounds",
+      "stem_uz": "“A ___ card” — bank hisobidan foydalanish kartasi.",
+      "options": [
+        "bank",
+        "banking of",
+        "banks",
+        "banked"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Noun + noun birikmasida oldingi ot ko‘pincha ikkinchi ot turini belgilaydi: bank card.",
+      "feedback_en": "A noun can modify another noun: “bank card”.",
+      "opg_units": [
+        82
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the noun compound meaning a card used for a bank account."
+    },
+    {
+      "id": "DX-F10-05",
+      "strand_id": "F10",
+      "topic": "Nouns, countability and agreement",
+      "stem_uz": "“The police ___ investigating the incident.” Mos agreement shakli.",
+      "stem_en": "Choose the correct agreement: “The police ___ investigating the incident.”",
+      "options": [
+        "are",
+        "is",
+        "has",
+        "was"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Police ko‘plik ma’nosidagi group noun sifatida plural fe’l oladi.",
+      "feedback_en": "Police takes plural agreement in standard use.",
+      "opg_units": [
+        79,
+        80
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F10-06",
+      "strand_id": "F10",
+      "topic": "Nouns, countability and agreement",
+      "stem_uz": "“A pair of scissors ___ on the desk.” Ega boshini toping.",
+      "stem_en": "Choose the correct verb: “A pair of scissors ___ on the desk.”",
+      "options": [
+        "is",
+        "are",
+        "have",
+        "were being"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Ega bosh so‘zi pair; fe’l birlikda keladi.",
+      "feedback_en": "The grammatical head is pair, so singular agreement is used.",
+      "opg_units": [
+        81
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F11-01",
+      "strand_id": "F11",
+      "topic": "Articles / reference",
+      "stem_uz": "Oldin tilga olinmagan, tinglovchi hali bilmaydigan bitta hisobot haqida gap boshlanyapti.",
+      "options": [
+        "the report",
+        "a report",
+        "reports",
+        "report the"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Yangi, aniqlanmagan birlik sanaladigan otni birinchi tanishtirishda a/an ishlatiladi.",
+      "feedback_en": "Use a/an to introduce a singular countable noun that is not yet identified.",
+      "opg_units": [
+        83,
+        84,
+        86
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "A singular countable report is being introduced for the first time. Which article is appropriate?"
+    },
+    {
+      "id": "DX-F11-02",
+      "strand_id": "F11",
+      "topic": "Quantifiers",
+      "stem_uz": "Qaysi variant sanalmaydigan “advice” bilan mos?",
+      "options": [
+        "many advice",
+        "a few advice",
+        "much advice",
+        "several advice"
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Advice odatda sanalmaydigan ot; much advice mos.",
+      "feedback_en": "“Advice” is uncountable, so “much advice” is appropriate.",
+      "opg_units": [
+        95
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the quantifier that fits the uncountable noun “advice”."
+    },
+    {
+      "id": "DX-F11-03",
+      "strand_id": "F11",
+      "topic": "Each/every",
+      "stem_uz": "Har bir xodim alohida-alohida nazarda tutilmoqda. Qaysi gap mos?",
+      "options": [
+        "Every employees received a badge.",
+        "Each employee received a badge.",
+        "Each employees received a badge.",
+        "Every of employee received a badge."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Each dan keyin odatda birlik sanaladigan ot keladi.",
+      "feedback_en": "“Each” is followed by a singular countable noun.",
+      "opg_units": [
+        97
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Each employee is considered individually. Which sentence is correct?"
+    },
+    {
+      "id": "DX-F11-04",
+      "strand_id": "F11",
+      "topic": "Possessives",
+      "stem_uz": "“The company increased ___ annual budget.”",
+      "options": [
+        "it’s",
+        "its",
+        "their’s",
+        "theirs"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Its egalik determinativi; it’s esa it is yoki it has qisqartmasi.",
+      "feedback_en": "“Its” is possessive; “it’s” means “it is” or “it has”.",
+      "opg_units": [
+        92,
+        93
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the possessive form: “The company increased ___ annual budget.”"
+    },
+    {
+      "id": "DX-F11-05",
+      "strand_id": "F11",
+      "topic": "Articles, determiners and quantifiers",
+      "stem_uz": "“There is ___ information available, but not enough for a decision.” Kichik miqdor borligini bildiring.",
+      "stem_en": "Choose the phrase meaning a small amount exists:",
+      "options": [
+        "a little",
+        "little",
+        "few",
+        "a few"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "A little — oz bo‘lsa-da bor; little — deyarli yo‘q.",
+      "feedback_en": "A little means some, though not much; little means almost none.",
+      "opg_units": [
+        95
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F11-06",
+      "strand_id": "F11",
+      "topic": "Articles, determiners and quantifiers",
+      "stem_uz": "Umumiy institut ma’nosini tanlang: “After school, she went to ___ university.”",
+      "stem_en": "Choose the general institutional use: “After school, she went to ___ university.”",
+      "options": [
+        "— (no article)",
+        "the",
+        "a",
+        "an"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Ba’zi institut nomlarida faoliyat/maqsad umumiy ma’noda artiklsiz keladi.",
+      "feedback_en": "The institutional use can take no article when the activity/purpose is meant.",
+      "opg_units": [
+        87
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F12-01",
+      "strand_id": "F12",
+      "topic": "Pronoun case",
+      "stem_uz": "“The director spoke to Ali and ___.”",
+      "options": [
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "To predlogidan keyin object pronoun “me” ishlatiladi.",
+      "feedback_en": "The object pronoun “me” follows the preposition “to”.",
+      "opg_units": [
+        98
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct object pronoun: “The director spoke to Ali and ___.”"
+    },
+    {
+      "id": "DX-F12-02",
+      "strand_id": "F12",
+      "topic": "One/ones",
+      "stem_uz": "“I prefer the blue folder to the red ___.”",
+      "options": [
+        "one",
+        "ones",
+        "itself",
+        "themself"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "One oldingi birlikdagi sanaladigan otni takrorlamaslik uchun ishlatiladi.",
+      "feedback_en": "“One” replaces a singular countable noun.",
+      "opg_units": [
+        102
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the word that replaces a singular countable noun: “I prefer the blue folder to the red ___.”"
+    },
+    {
+      "id": "DX-F12-03",
+      "strand_id": "F12",
+      "topic": "Reciprocal pronoun",
+      "stem_uz": "Ikki hamkasb bir-biriga yordam berdi.",
+      "options": [
+        "themselves",
+        "each other",
+        "oneself",
+        "it"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Each other o‘zaro munosabatni bildiradi.",
+      "feedback_en": "“Each other” expresses a reciprocal relationship.",
+      "opg_units": [
+        101
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Two colleagues helped one another. Which pronoun expresses this?"
+    },
+    {
+      "id": "DX-F12-04",
+      "strand_id": "F12",
+      "topic": "Reflexive",
+      "stem_uz": "“She taught ___ to use the software.”",
+      "options": [
+        "hers",
+        "her",
+        "herself",
+        "she"
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Harakat egaga qaytsa, reflexive pronoun “herself” ishlatiladi.",
+      "feedback_en": "Use the reflexive pronoun when the action refers back to the subject.",
+      "opg_units": [
+        100
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the reflexive pronoun: “She taught ___ to use the software.”"
+    },
+    {
+      "id": "DX-F12-05",
+      "strand_id": "F12",
+      "topic": "Pronouns and reference",
+      "stem_uz": "“The decision is ___, not ours.” To‘g‘ri possessive pronoun.",
+      "stem_en": "Choose the possessive pronoun: “The decision is ___, not ours.”",
+      "options": [
+        "theirs",
+        "their",
+        "them",
+        "they"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Ot takrorlanmayapti; mustaqil possessive pronoun theirs ishlatiladi.",
+      "feedback_en": "A possessive pronoun stands alone without a following noun.",
+      "opg_units": [
+        92
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F12-06",
+      "strand_id": "F12",
+      "topic": "Pronouns and reference",
+      "stem_uz": "“___ are several reasons for the delay.” Mavjudlikni bildiruvchi shakl.",
+      "stem_en": "Choose the existential structure: “___ are several reasons for the delay.”",
+      "options": [
+        "There",
+        "It",
+        "This",
+        "They"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "There are mavjudlikni bildiradi va plural noun bilan are ishlatiladi.",
+      "feedback_en": "There are introduces the existence of plural items.",
+      "opg_units": [
+        99
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F13-01",
+      "strand_id": "F13",
+      "topic": "Adjective/adverb",
+      "stem_uz": "“The team worked ___ to meet the deadline.”",
+      "options": [
+        "efficient",
+        "efficiently",
+        "efficiency",
+        "more efficient"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Worked fe’lini “efficiently” ravishi o‘zgartiradi.",
+      "feedback_en": "The adverb “efficiently” modifies the verb “worked”.",
+      "opg_units": [
+        108,
+        109
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct adverb: “The team worked ___ to meet the deadline.”"
+    },
+    {
+      "id": "DX-F13-02",
+      "strand_id": "F13",
+      "topic": "-ed/-ing adjectives",
+      "stem_uz": "Film tomoshabinni zeriktirdi. Qaysi ifoda mos?",
+      "options": [
+        "The film was bored.",
+        "The film was boring.",
+        "The film was bore.",
+        "The film was boredom."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Boring narsa/holatning xususiyatini, bored esa his qilayotgan odam holatini bildiradi.",
+      "feedback_en": "“Boring” describes what causes the feeling; “bored” describes the person feeling it.",
+      "opg_units": [
+        107
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "The film caused boredom in the audience. Which adjective describes the film?"
+    },
+    {
+      "id": "DX-F13-03",
+      "strand_id": "F13",
+      "topic": "Comparison",
+      "stem_uz": "“This route is ___ than the coastal road.”",
+      "options": [
+        "more short",
+        "shorter",
+        "the shortest",
+        "short"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Ikki narsa taqqoslanayotganda short ning comparative shakli shorter.",
+      "feedback_en": "Use the comparative “shorter” to compare two routes.",
+      "opg_units": [
+        110,
+        111
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the comparative form: “This route is ___ than the coastal road.”"
+    },
+    {
+      "id": "DX-F13-04",
+      "strand_id": "F13",
+      "topic": "Too/enough",
+      "stem_uz": "“The box is ___ heavy for one person to lift.”",
+      "options": [
+        "enough",
+        "too",
+        "so enough",
+        "such"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Too + adjective + to-infinitive ortiqcha darajani bildiradi.",
+      "feedback_en": "“Too + adjective + to-infinitive” expresses excess.",
+      "opg_units": [
+        117
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct expression: “The box is ___ heavy for one person to lift.”"
+    },
+    {
+      "id": "DX-F13-05",
+      "strand_id": "F13",
+      "topic": "Adjectives, adverbs and comparison",
+      "stem_uz": "Sifatlarning tabiiy tartibini tanlang.",
+      "stem_en": "Choose the natural adjective order.",
+      "options": [
+        "a small wooden box",
+        "a wooden small box",
+        "a box wooden small",
+        "a small box wooden"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Opinion/size/material kabi sifatlar odatiy tartibda keladi; small wooden box tabiiy.",
+      "feedback_en": "Size normally precedes material in this noun phrase.",
+      "opg_units": [
+        105
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F13-06",
+      "strand_id": "F13",
+      "topic": "Adjectives, adverbs and comparison",
+      "stem_uz": "“I ___ haven’t received the confirmation.” Hozirgacha kutilgan natija yo‘qligini bildiring.",
+      "stem_en": "Choose the adverb for an expected result that has not happened yet.",
+      "options": [
+        "still",
+        "already",
+        "yetly",
+        "ever"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Still haven’t — holat hanuz davom etayotganini bildiradi.",
+      "feedback_en": "Still can emphasise that a situation continues up to now.",
+      "opg_units": [
+        114
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F14-01",
+      "strand_id": "F14",
+      "topic": "Prepositions of time",
+      "stem_uz": "“The meeting starts ___ 9:30.”",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Aniq soat bilan at ishlatiladi.",
+      "feedback_en": "Use “at” with a specific clock time.",
+      "opg_units": [
+        120
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct preposition: “The meeting starts ___ 9:30.”"
+    },
+    {
+      "id": "DX-F14-02",
+      "strand_id": "F14",
+      "topic": "For/since",
+      "stem_uz": "“They have lived here ___ 2021.”",
+      "options": [
+        "for",
+        "since",
+        "ago",
+        "during"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Since boshlanish nuqtasini bildiradi; 2021 — boshlanish nuqtasi.",
+      "feedback_en": "“Since” marks the starting point in time.",
+      "opg_units": [
+        121
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct preposition: “They have lived here ___ 2021.”"
+    },
+    {
+      "id": "DX-F14-03",
+      "strand_id": "F14",
+      "topic": "During/while",
+      "stem_uz": "Qaysi gapda “while” to‘g‘ri qo‘llangan?",
+      "options": [
+        "While the meeting, phones were off.",
+        "During the meeting started, phones were off.",
+        "While the meeting was taking place, phones were off.",
+        "While the meeting, was taking place phones off."
+      ],
+      "correct_index": 2,
+      "feedback_uz": "While dan keyin odatda ega + fe’l bo‘lgan clause keladi.",
+      "feedback_en": "“While” is followed by a clause with a subject and verb.",
+      "opg_units": [
+        122
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which sentence uses “while” correctly?"
+    },
+    {
+      "id": "DX-F14-04",
+      "strand_id": "F14",
+      "topic": "Adjective + preposition",
+      "stem_uz": "“She is responsible ___ quality control.”",
+      "options": [
+        "at",
+        "for",
+        "in",
+        "to"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Responsible for — sifat + predlog qolipi.",
+      "feedback_en": "“Responsible for” is the established adjective–preposition pattern.",
+      "opg_units": [
+        125
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the adjective–preposition pattern: “She is responsible ___ quality control.”"
+    },
+    {
+      "id": "DX-F14-05",
+      "strand_id": "F14",
+      "topic": "Prepositions of time, place and pattern",
+      "stem_uz": "“Please submit the form ___ Friday.” Eng kech muddatni bildiring.",
+      "stem_en": "Choose the deadline preposition: “Please submit the form ___ Friday.”",
+      "options": [
+        "by",
+        "until",
+        "during",
+        "while"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "By Friday — juma kunigacha, ya’ni eng kech muddat.",
+      "feedback_en": "By marks the latest time something should happen.",
+      "opg_units": [
+        122
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F14-06",
+      "strand_id": "F14",
+      "topic": "Prepositions of time, place and pattern",
+      "stem_uz": "“The office remained open ___ the inspection.” Ot birikmasidan oldin mos predlog.",
+      "stem_en": "Choose the correct preposition: “The office remained open ___ the inspection.”",
+      "options": [
+        "during",
+        "while",
+        "until that",
+        "as soon"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "During dan keyin noun phrase keladi.",
+      "feedback_en": "During is followed by a noun phrase.",
+      "opg_units": [
+        122
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F15-01",
+      "strand_id": "F15",
+      "topic": "Prepositional verb",
+      "stem_uz": "“The committee looked ___ the complaint.”",
+      "options": [
+        "into",
+        "up",
+        "off",
+        "away"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Look into birikmasi “tekshirmoq” ma’nosida ishlatiladi.",
+      "feedback_en": "“Look into” means to investigate.",
+      "opg_units": [
+        126
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the particle: “The committee looked ___ the complaint.”"
+    },
+    {
+      "id": "DX-F15-02",
+      "strand_id": "F15",
+      "topic": "Phrasal verb separability",
+      "stem_uz": "Qaysi gapda phrasal verb to‘g‘ri joylashgan?",
+      "options": [
+        "Turn off it.",
+        "Turn it off.",
+        "Turn off to it.",
+        "Turn it of."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Ajraladigan phrasal verbda qisqa object olmoshi fe’l va particle orasiga joylashadi.",
+      "feedback_en": "With a separable phrasal verb, a short object pronoun goes between verb and particle.",
+      "opg_units": [
+        128,
+        129,
+        130
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which sentence has the correct word order with a separable phrasal verb?"
+    },
+    {
+      "id": "DX-F15-03",
+      "strand_id": "F15",
+      "topic": "Verb + preposition",
+      "stem_uz": "“She applied ___ the scholarship.”",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "at"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Apply for — ariza topshirish ma’nosidagi fe’l + predlog qolipi.",
+      "feedback_en": "“Apply for” is the verb–preposition pattern meaning to request formally.",
+      "opg_units": [
+        126,
+        127
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct verb–preposition pattern: “She applied ___ the scholarship.”"
+    },
+    {
+      "id": "DX-F15-04",
+      "strand_id": "F15",
+      "topic": "Meaning in context",
+      "stem_uz": "“Please carry out the instructions.” Bu yerda carry out nimani anglatadi?",
+      "options": [
+        "Ko‘tarib chiqmoq",
+        "Amalga oshirmoq / bajarish",
+        "Olib ketmoq",
+        "Bekor qilmoq"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Carry out birikmasi ko‘rsatma, vazifa yoki reja bajarilishini bildiradi.",
+      "feedback_en": "“Carry out” means to perform or complete instructions, a task or a plan.",
+      "opg_units": [
+        128,
+        129,
+        130
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "What does “carry out” mean in “Please carry out the instructions”?"
+    },
+    {
+      "id": "DX-F15-05",
+      "strand_id": "F15",
+      "topic": "Prepositional verbs and phrasal verbs",
+      "stem_uz": "“Please put ___ with the delay for a few more minutes.” Uch qismli phrasal verbni to‘ldiring.",
+      "stem_en": "Complete the three-part phrasal verb: “Please put ___ with the delay.”",
+      "options": [
+        "up",
+        "out",
+        "off",
+        "over"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Put up with — chidamoq.",
+      "feedback_en": "Put up with means tolerate.",
+      "opg_units": [
+        131
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F15-06",
+      "strand_id": "F15",
+      "topic": "Prepositional verbs and phrasal verbs",
+      "stem_uz": "Olmosh object bilan to‘g‘ri separable phrasal verb shakli qaysi?",
+      "stem_en": "Choose the correct separable phrasal verb with a pronoun object.",
+      "options": [
+        "Turn it off.",
+        "Turn off it.",
+        "Turn it of.",
+        "Turn off to it."
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Ajraladigan phrasal verbda olmosh object odatda fe’l va particle orasida keladi.",
+      "feedback_en": "A pronoun object normally goes between the verb and particle in a separable phrasal verb.",
+      "opg_units": [
+        128,
+        129,
+        130
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F16-01",
+      "strand_id": "F16",
+      "topic": "Reported questions",
+      "stem_uz": "“Where is the station?” → She asked me ___ .",
+      "options": [
+        "where was the station",
+        "where the station was",
+        "where is the station",
+        "where did the station"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Reported question ichida statement word order ishlatiladi; yordamchi inversiyasi bo‘lmaydi.",
+      "feedback_en": "Reported questions use statement word order, not question inversion.",
+      "opg_units": [
+        135
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct reported question."
+    },
+    {
+      "id": "DX-F16-02",
+      "strand_id": "F16",
+      "topic": "Backshift",
+      "stem_uz": "“I am tired,” he said. → He said that he ___ tired.",
+      "options": [
+        "is",
+        "was",
+        "will be",
+        "has been"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "O‘tgan zamondagi reporting verbdan keyin odatda present shakl backshift qilib pastga o‘tadi.",
+      "feedback_en": "With a past reporting verb, present forms commonly backshift to past.",
+      "opg_units": [
+        132,
+        134
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct backshift: “I am tired,” he said. → He said that he ___ tired."
+    },
+    {
+      "id": "DX-F16-03",
+      "strand_id": "F16",
+      "topic": "Time reference",
+      "stem_uz": "“I will return tomorrow,” she said yesterday. Ertasi kuni xabar qilinsa, “tomorrow” odatda nimaga o‘zgaradi?",
+      "options": [
+        "today",
+        "the following day",
+        "yesterday",
+        "next week"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Reporting nuqtayi nazari almashganda tomorrow odatda the following day bo‘ladi.",
+      "feedback_en": "When the reporting viewpoint shifts, “tomorrow” commonly becomes “the following day”.",
+      "opg_units": [
+        133
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "When reporting “tomorrow” from a later viewpoint, which expression is normally used?"
+    },
+    {
+      "id": "DX-F16-04",
+      "strand_id": "F16",
+      "topic": "Reporting pattern",
+      "stem_uz": "Qaysi birikma grammatik jihatdan to‘g‘ri?",
+      "options": [
+        "suggested me to wait",
+        "suggested waiting",
+        "suggested to waiting",
+        "suggested that me wait"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Suggest fe’li bu qolipda -ing form bilan keladi.",
+      "feedback_en": "“Suggest” can be followed by an -ing form in this pattern.",
+      "opg_units": [
+        136
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct reporting verb pattern."
+    },
+    {
+      "id": "DX-F16-05",
+      "strand_id": "F16",
+      "topic": "Reported speech and reporting patterns",
+      "stem_uz": "“I will help you,” she promised. To‘g‘ri reported patternni tanlang.",
+      "stem_en": "Choose the correct reported pattern: “I will help you,” she promised.",
+      "options": [
+        "She promised to help me.",
+        "She promised helping me.",
+        "She promised me help to.",
+        "She promised that to help."
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Promise odatda to-infinitive bilan keladi.",
+      "feedback_en": "Promise is commonly followed by a to-infinitive.",
+      "opg_units": [
+        136
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F16-06",
+      "strand_id": "F16",
+      "topic": "Reported speech and reporting patterns",
+      "stem_uz": "Umumiy ilmiy fakt uchun backshift shart emas. Qaysi variant mos?",
+      "stem_en": "Choose the natural report of a general fact.",
+      "options": [
+        "The teacher said that water boils at 100°C.",
+        "The teacher said that water boiled yesterday at 100°C always.",
+        "The teacher said water is boiling at 100°C every time.",
+        "The teacher said water has boil at 100°C."
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Hali ham to‘g‘ri bo‘lgan umumiy fakt uchun backshift majburiy emas.",
+      "feedback_en": "Backshift is not obligatory when reporting a general truth that remains true.",
+      "opg_units": [
+        134
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F17-01",
+      "strand_id": "F17",
+      "topic": "Relative clause function",
+      "stem_uz": "“Applicants who meet the criteria will be contacted.” Relative clause qanday vazifada?",
+      "options": [
+        "Applicantsni aniqlaydi",
+        "Faqat qo‘shimcha, olib tashlasa ham ayni referent qoladi",
+        "Savol beradi",
+        "Maqsad bildiradi"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Who meet the criteria qaysi arizachilar nazarda tutilganini aniqlaydi.",
+      "feedback_en": "The clause identifies which applicants are meant.",
+      "opg_units": [
+        137,
+        141
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "What is the function of the relative clause in “Applicants who meet the criteria will be contacted”?"
+    },
+    {
+      "id": "DX-F17-02",
+      "strand_id": "F17",
+      "topic": "Whose",
+      "stem_uz": "Egalikni bildiruvchi relative wordni tanlang: “The student ___ project won is here.”",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "correct_index": 2,
+      "feedback_uz": "Whose ot oldidan egalik munosabatini bildiradi.",
+      "feedback_en": "“Whose” expresses possession before a noun.",
+      "opg_units": [
+        140,
+        142
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the relative word expressing possession: “The student ___ project won is here.”"
+    },
+    {
+      "id": "DX-F17-03",
+      "strand_id": "F17",
+      "topic": "Non-defining clause",
+      "stem_uz": "Qo‘shimcha ma’lumot beruvchi non-defining relative clause odatda qanday belgilanadi?",
+      "options": [
+        "Vergulsiz yoziladi",
+        "Vergul bilan ajratiladi",
+        "Har doim qavs ichida bo‘ladi",
+        "Nuqta bilan boshlanadi"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Non-defining clause asosiy referentni aniqlamaydi; qo‘shimcha ma’lumot vergul bilan ajratiladi.",
+      "feedback_en": "A non-defining clause adds extra information and is set off with commas.",
+      "opg_units": [
+        141
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "How is a non-defining relative clause normally punctuated?"
+    },
+    {
+      "id": "DX-F17-04",
+      "strand_id": "F17",
+      "topic": "Relative pronoun as subject",
+      "stem_uz": "Relative pronoun clause ichida subject bo‘lsa, odatda uni tushirib qoldirish mumkinmi?",
+      "options": [
+        "Ha, doim",
+        "Yo‘q",
+        "Faqat past simpleda",
+        "Faqat savolda"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Relative pronoun subject bo‘lsa, clause grammatik yadrosini saqlash uchun odatda kerak bo‘ladi.",
+      "feedback_en": "A subject relative pronoun is normally required to keep the clause complete.",
+      "opg_units": [
+        138,
+        137
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Can a relative pronoun normally be omitted when it is the subject of its clause?"
+    },
+    {
+      "id": "DX-F17-05",
+      "strand_id": "F17",
+      "topic": "Relative clauses and participle structures",
+      "stem_uz": "“The company ___ I applied to has replied.” Predlogni oxirida qoldiradigan variant.",
+      "stem_en": "Choose the relative form: “The company ___ I applied to has replied.”",
+      "options": [
+        "which",
+        "whose",
+        "where to",
+        "what"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Apply to something; which object relative pronoun bo‘lib, predlog to oxirida qolishi mumkin.",
+      "feedback_en": "Which is the object relative pronoun; the preposition can remain at the end.",
+      "opg_units": [
+        139
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F17-06",
+      "strand_id": "F17",
+      "topic": "Relative clauses and participle structures",
+      "stem_uz": "Object relative pronounni tushirib qoldirish mumkin bo‘lgan gapni tanlang.",
+      "stem_en": "Choose the sentence where an object relative pronoun may be omitted.",
+      "options": [
+        "The book (that) I borrowed is useful.",
+        "The person who called is waiting.",
+        "The student whose bag was lost called.",
+        "The room which is upstairs is empty."
+      ],
+      "correct_index": 0,
+      "feedback_uz": "That borrowed fe’lining objecti; subject emas, shuning uchun tushishi mumkin.",
+      "feedback_en": "That is the object of borrowed and may be omitted.",
+      "opg_units": [
+        138
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F18-01",
+      "strand_id": "F18",
+      "topic": "Real condition",
+      "stem_uz": "“If the data are incomplete, the team ___ publication.”",
+      "options": [
+        "delayed",
+        "will delay",
+        "would have delayed",
+        "had delayed"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Real/possible kelajak sharti uchun if-clause present, natijada will + infinitive ishlatiladi.",
+      "feedback_en": "A real future condition commonly uses present form in the if-clause and will in the result.",
+      "opg_units": [
+        144,
+        145
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the correct result clause: “If the data are incomplete, the team ___ publication.”"
+    },
+    {
+      "id": "DX-F18-02",
+      "strand_id": "F18",
+      "topic": "Mixed conditional",
+      "stem_uz": "O‘tgan qaror hozirgi natijaga sabab bo‘layotgan faraziy gap qaysi?",
+      "options": [
+        "If I study, I pass.",
+        "If I had planned better, I would be ready now.",
+        "If I will plan, I am ready.",
+        "If I planned yesterday, I will be ready now."
+      ],
+      "correct_index": 1,
+      "feedback_uz": "Mixed conditional o‘tgan shartni hozirgi natija bilan bog‘laydi.",
+      "feedback_en": "A mixed conditional connects a past condition with a present result.",
+      "opg_units": [
+        146,
+        147
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Which sentence describes a past condition with a present result?"
+    },
+    {
+      "id": "DX-F18-03",
+      "strand_id": "F18",
+      "topic": "Unless vs in case",
+      "stem_uz": "“Take a copy ___ the original file is damaged.”",
+      "options": [
+        "unless",
+        "in case",
+        "although",
+        "despite"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "In case ehtimoliy muammo yuz bersa degan ehtiyot chorasi uchun ishlatiladi.",
+      "feedback_en": "“In case” introduces a precaution for a possible event.",
+      "opg_units": [
+        148
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the linker for a precaution: “Take a copy ___ the original file is damaged.”"
+    },
+    {
+      "id": "DX-F18-04",
+      "strand_id": "F18",
+      "topic": "Linking purpose",
+      "stem_uz": "“The form was simplified ___ applicants could respond quickly.”",
+      "options": [
+        "although",
+        "so that",
+        "unless",
+        "despite"
+      ],
+      "correct_index": 1,
+      "feedback_uz": "So that maqsadni bildiradi va undan keyin ega + fe’l keladi.",
+      "feedback_en": "“So that” expresses purpose and is followed by a clause.",
+      "opg_units": [
+        150,
+        151,
+        153
+      ],
+      "kind": "original_diagnostic_item",
+      "stem_en": "Choose the purpose linker: “The form was simplified ___ applicants could respond quickly.”"
+    },
+    {
+      "id": "DX-F18-05",
+      "strand_id": "F18",
+      "topic": "Conditionals, wishes and linking",
+      "stem_uz": "O‘tgan shart bajarilmagan va o‘tgan natija ham ro‘y bermagan. To‘g‘ri gapni tanlang.",
+      "stem_en": "Choose the third conditional sentence.",
+      "options": [
+        "If they had left earlier, they would have caught the train.",
+        "If they leave early, they catch the train.",
+        "If they left early, they will catch the train.",
+        "If they would leave, they caught the train."
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Past Perfect shart va would have + past participle o‘tgan faraziy natijani bildiradi.",
+      "feedback_en": "Past perfect in the if-clause and would have + past participle express an unreal past result.",
+      "opg_units": [
+        146
+      ],
+      "kind": "original_diagnostic_item_v2"
+    },
+    {
+      "id": "DX-F18-06",
+      "strand_id": "F18",
+      "topic": "Conditionals, wishes and linking",
+      "stem_uz": "“___ the report been clearer, the committee might have agreed.” Inversion shaklini tanlang.",
+      "stem_en": "Choose the inverted conditional: “___ the report been clearer, the committee might have agreed.”",
+      "options": [
+        "Had",
+        "Have",
+        "Did",
+        "Were"
+      ],
+      "correct_index": 0,
+      "feedback_uz": "Had + subject + past participle third conditional inversionni beradi.",
+      "feedback_en": "Had + subject + past participle is the inverted third conditional.",
+      "opg_units": [
+        146
+      ],
+      "kind": "original_diagnostic_item_v2"
+    }
+  ]
+}

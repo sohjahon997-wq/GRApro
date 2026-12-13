@@ -1,0 +1,1392 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-09",
+  "order": 9,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "-ing forms, infinitives and preference structures",
+  "title_uz": "-ing, infinitive va afzal ko‘rish",
+  "vocabulary_topic_en": "Education and learning",
+  "vocabulary_topic_uz": "Ta’lim va o‘rganish",
+  "grammar_scope": "-ing form or infinitive; prefer; would rather; had better; infinitives of purpose.",
+  "grammar_scope_uz": "-ing form yoki infinitive; prefer, would rather, had better; maqsadni ifodalovchi infinitives.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "OPG word classes (1–3), verb phrase awareness and prepositional patterns; GP-07 modal 'had better' support if needed.",
+  "opg_cross_reference": "Units 60–75; relevant preposition patterns from Units 123–125.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 17,
+      "printed_grammar_page": 106,
+      "pdf_page_range": [
+        108,
+        109
+      ],
+      "scope_basis": "-ing form or infinitive; prefer; would rather; had better; infinitives of purpose."
+    },
+    "paired_vocabulary": {
+      "unit": 18,
+      "printed_page": 112
+    },
+    "review": "Review 9 — Units 17–18 (book p.116)",
+    "review_printed_page": 116,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Units 60–75; relevant preposition patterns from Units 123–125."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Verb patterns: -ing or infinitive",
+      "title_uz": "Fe’l qoliplari: -ing yoki infinitive",
+      "core_en": "The form of a second verb is often selected by the verb, adjective or preposition before it. Some patterns include an object between the two verbs; perception verbs can take a bare infinitive or an -ing form with a difference in viewpoint.",
+      "core_uz": "Ikkinchi fe’lning shaklini ko‘pincha undan oldingi fe’l, sifat yoki predlog belgilaydi. Ayrim qoliplarda ikki fe’l orasida object keladi; sezgi fe’llaridan keyin bare infinitive yoki -ing ishlatilishi mumkin va bu qarash nuqtasini o‘zgartiradi.",
+      "form": "Common patterns: verb + -ing; verb + to-infinitive; verb + object + to-infinitive; adjective + to-infinitive; preposition + -ing. After make/let + object use a bare infinitive. After see/hear/watch/notice/feel + object, use a bare infinitive to present the whole event, or -ing to present an action in progress. In the passive, make/see/hear are followed by a to-infinitive.",
+      "meaning_en": "The selected complement is part of the word pattern, not a free choice. A preposition is followed by an -ing form when a verb comes after it. With perception verbs, the bare infinitive can present an event from beginning to end; -ing focuses on an action in progress or part of an event.",
+      "meaning_uz": "Keyingi fe’l shakli bosh so‘zning qolipiga bog‘liq. Predlogdan keyin fe’l -ing shaklida keladi. Sezgi fe’llaridan keyin bare infinitive butun hodisani, -ing esa jarayon yoki hodisaning davom etayotgan qismini ko‘rsatishi mumkin.",
+      "use_en": "Learn the whole combination (for example, interested in doing, persuade someone to do, let someone do). When you meet a perception verb, decide whether the sentence presents the complete event or an action in progress. Check passive forms separately.",
+      "use_uz": "Fe’lni yolg‘iz emas, butun qolipi bilan yodlang: interested in doing, persuade someone to do, let someone do. Sezgi fe’llarida hodisaning to‘liq yoki davom etayotgan ko‘rinishi muhim. Passive holatda to-infinitive ishlatilishini alohida eslang.",
+      "contrast_en": "“She heard the speaker announce the result” presents the announcement as a complete event. “She heard the speaker announcing the result” focuses on the announcement in progress. “They are interested in joining” has -ing after a preposition.",
+      "contrast_uz": "“She heard the speaker announce the result” — e’lon to‘liq hodisa sifatida ko‘rsatilgan. “She heard the speaker announcing the result” — e’lon jarayoni davom etayotgan edi. “They are interested in joining” — predlogdan keyin -ing.",
+      "examples": [
+        {
+          "en": "I am interested in learning how the system works.",
+          "uz": "Tizim qanday ishlashini o‘rganishga qiziqaman.",
+          "note": "Adjective + preposition + -ing."
+        },
+        {
+          "en": "The coach encouraged the players to communicate clearly.",
+          "uz": "Murabbiy o‘yinchilarni aniq muloqot qilishga undadi.",
+          "note": "Verb + object + to-infinitive."
+        },
+        {
+          "en": "We heard the alarm ring, then stop.",
+          "uz": "Signal ovozini eshitdik, keyin u to‘xtadi.",
+          "note": "Bare infinitive: the event as a whole."
+        },
+        {
+          "en": "We heard someone talking outside the room.",
+          "uz": "Xona tashqarisida kimdir gapirayotganini eshitdik.",
+          "note": "-ing: the action in progress."
+        },
+        {
+          "en": "The visitors were made to wait in the hall.",
+          "uz": "Tashrif buyuruvchilar zalda kutishga majbur qilindi.",
+          "note": "Passive make + to-infinitive."
+        }
+      ],
+      "watch_en": "Do not add “to” after make/let in the active pattern. Do not omit it in the passive pattern: “They made him wait” → “He was made to wait.” After a preposition, use an -ing form.",
+      "watch_uz": "Active qolipda make/let dan keyin “to” qo‘shmang. Passive shaklda esa to-infinitive kerak: “They made him wait” → “He was made to wait.” Predlogdan keyin fe’l -ing shaklida keladi.",
+      "id": "GP-09-L01",
+      "order": 1,
+      "form_uz": "Asosiy qoliplar: fe’l + -ing; fe’l + to-infinitive; fe’l + object + to-infinitive; sifat + to-infinitive; predlog + -ing. Make/let + object dan keyin bare infinitive keladi. See/hear/watch/notice/feel + object dan keyin to‘liq hodisa uchun bare infinitive, davom etayotgan jarayon uchun -ing kelishi mumkin. Passive shaklda make/see/hear dan keyin to-infinitive ishlatiladi."
+    },
+    {
+      "title_en": "Meaning changes with -ing and infinitive",
+      "title_uz": "-ing va infinitive bilan ma’no o‘zgarishi",
+      "core_en": "With some verbs, changing the complement changes the meaning or viewpoint of the sentence.",
+      "core_uz": "Ayrim fe’llarda to‘ldiruvchi shaklini o‘zgartirish gap ma’nosi yoki nuqtayi nazarini ham o‘zgartiradi.",
+      "form": "Common contrasts include remember doing / remember to do, stop doing / stop to do, try doing / try to do, regret doing / regret to do. Other source-listed verbs with meaning contrasts include consider, forget, go on, imagine, learn, like, mean, regret, teach and try; the exact distinction is verb-specific. Other source-listed verbs with meaning contrasts include consider, forget, go on, imagine, learn, like, mean, regret, teach and try; the exact distinction is verb-specific. Other source-listed verbs with meaning contrasts include consider, forget, go on, imagine, learn, like, mean, regret, teach and try; the exact distinction is verb-specific. Other source-listed verbs with meaning contrasts include consider, forget, go on, imagine, learn, like, mean, regret, teach and try; the exact distinction is verb-specific.",
+      "meaning_en": "An -ing form often looks back at an experience or activity; a to-infinitive often points to an intended action, purpose or next step. The exact contrast depends on the verb. For example, go on doing continues the same activity, while go on to do moves to a later action; try doing tests a method, while try to do describes an attempt. For example, go on doing continues the same activity, while go on to do moves to a later action; try doing tests a method, while try to do describes an attempt. For example, go on doing continues the same activity, while go on to do moves to a later action; try doing tests a method, while try to do describes an attempt. For example, go on doing continues the same activity, while go on to do moves to a later action; try doing tests a method, while try to do describes an attempt.",
+      "meaning_uz": "Butun gapni o‘qing va harakat eslanayotgan bajarilgan ishmi, rejalashtirilgan ishmi, to‘xtatilganmi yoki urinib ko‘rilganmi — aniqlang. Masalan, go on doing ayni faoliyatni davom ettiradi, go on to do esa keyingi boshqa ishga o‘tishni bildiradi; try doing usulni sinab ko‘rish, try to do esa biror ishni bajarishga urinishdir. Masalan, go on doing ayni faoliyatni davom ettiradi, go on to do esa keyingi boshqa ishga o‘tishni bildiradi; try doing usulni sinab ko‘rish, try to do esa biror ishni bajarishga urinishdir. Masalan, go on doing ayni faoliyatni davom ettiradi, go on to do esa keyingi boshqa ishga o‘tishni bildiradi; try doing usulni sinab ko‘rish, try to do esa biror ishni bajarishga urinishdir. Masalan, go on doing ayni faoliyatni davom ettiradi, go on to do esa keyingi boshqa ishga o‘tishni bildiradi; try doing usulni sinab ko‘rish, try to do esa biror ishni bajarishga urinishdir.",
+      "use_en": "Read the whole sentence and identify whether the action is remembered as completed, intended, stopped or attempted.",
+      "use_uz": "“Remember doing” kabi qolip bilan “remember to do” bir xil emas. Ma’noni fe’lning o‘zi va kontekst birgalikda belgilaydi. Go on, try, mean, regret va boshqa fe’llarda farq aynan fe’lga bog‘liq bo‘ladi; juftlikni alohida misol bilan o‘rganing. Go on, try, mean, regret va boshqa fe’llarda farq aynan fe’lga bog‘liq bo‘ladi; juftlikni alohida misol bilan o‘rganing. Go on, try, mean, regret va boshqa fe’llarda farq aynan fe’lga bog‘liq bo‘ladi; juftlikni alohida misol bilan o‘rganing. Go on, try, mean, regret va boshqa fe’llarda farq aynan fe’lga bog‘liq bo‘ladi; juftlikni alohida misol bilan o‘rganing.",
+      "contrast_en": "“She stopped checking the messages” means she ended the activity; “She stopped to check the messages” means she paused another activity for that purpose.",
+      "contrast_uz": "“She stopped checking the messages” — xabarlarni tekshirishni to‘xtatdi. “She stopped to check the messages” — boshqa ishni to‘xtatib, xabarlarni tekshirish uchun tanaffus qildi.",
+      "examples": [
+        {
+          "en": "Remember to attach the receipt before submitting the form.",
+          "uz": "Formani yuborishdan oldin chekni biriktirishni unutmang.",
+          "note": "Remember a task that still needs doing."
+        },
+        {
+          "en": "I remember meeting the tutor at the first workshop.",
+          "uz": "Birinchi seminarda tutor bilan uchrashganim esimda.",
+          "note": "Memory of a past experience."
+        },
+        {
+          "en": "After explaining the data, the researcher went on to discuss the limitations.",
+          "uz": "Ma’lumotlarni tushuntirgach, tadqiqotchi keyin cheklovlarni muhokama qilishga o‘tdi.",
+          "note": "Go on to do: move to a next action."
+        },
+        {
+          "en": "If the link is slow, try restarting the router.",
+          "uz": "Havola sekin ishlasa, routerni qayta ishga tushirib ko‘ring.",
+          "note": "Try doing: test a method."
+        },
+        {
+          "en": "After explaining the data, the researcher went on to discuss the limitations.",
+          "uz": "Ma’lumotlarni tushuntirgach, tadqiqotchi keyin cheklovlarni muhokama qilishga o‘tdi.",
+          "note": "Go on to do: move to a next action."
+        },
+        {
+          "en": "If the link is slow, try restarting the router.",
+          "uz": "Havola sekin ishlasa, routerni qayta ishga tushirib ko‘ring.",
+          "note": "Try doing: test a method."
+        },
+        {
+          "en": "After explaining the data, the researcher went on to discuss the limitations.",
+          "uz": "Ma’lumotlarni tushuntirgach, tadqiqotchi keyin cheklovlarni muhokama qilishga o‘tdi.",
+          "note": "Go on to do: move to a next action."
+        },
+        {
+          "en": "If the link is slow, try restarting the router.",
+          "uz": "Havola sekin ishlasa, routerni qayta ishga tushirib ko‘ring.",
+          "note": "Try doing: test a method."
+        },
+        {
+          "en": "After explaining the data, the researcher went on to discuss the limitations.",
+          "uz": "Ma’lumotlarni tushuntirgach, tadqiqotchi keyin cheklovlarni muhokama qilishga o‘tdi.",
+          "note": "Go on to do: move to a next action."
+        },
+        {
+          "en": "If the link is slow, try restarting the router.",
+          "uz": "Havola sekin ishlasa, routerni qayta ishga tushirib ko‘ring.",
+          "note": "Try doing: test a method."
+        }
+      ],
+      "watch_en": "Do not learn a pair as a translation-only list. Learn the event relationship that each form creates.",
+      "watch_uz": "Juftliklarni faqat tarjima ro‘yxati sifatida yodlamang. Har bir shakl voqealar orasida qanday munosabat yaratishini o‘rganing.",
+      "id": "GP-09-L02",
+      "order": 2,
+      "form_uz": "Ayrim fe’llarda -ing o‘tgan tajriba/harakatni, to-infinitive esa maqsad yoki keyingi rejalashtirilgan harakatni bildirishi mumkin. Aniq farq fe’lga bog‘liq."
+    },
+    {
+      "title_en": "Preference and advice structures",
+      "title_uz": "Afzal ko‘rish va maslahat tuzilmalari",
+      "core_en": "Preference structures express what someone likes more, while had better gives strong practical advice or warning.",
+      "core_uz": "Preference tuzilmalari kim nimani afzal ko‘rishini, had better esa kuchli amaliy maslahat yoki ogohlantirishni bildiradi.",
+      "form": "prefer + noun/-ing + to + noun/-ing; would prefer + to-infinitive + rather than (+ infinitive); would rather + bare infinitive + than (+ bare infinitive); would rather + another subject + past simple/continuous; had better + bare infinitive.",
+      "meaning_en": "Prefer commonly describes a general preference; would prefer and would rather can express a particular or general preference. Would rather + another subject + past form expresses a preference about what someone else does. Had better is advice with a strong sense of what is sensible in the situation.",
+      "meaning_uz": "Prefer ko‘pincha umumiy afzallikni bildiradi; would prefer va would rather muayyan yoki umumiy tanlovni ifodalashi mumkin. Would rather + boshqa ega + past shakl boshqa odam qanday ish qilishi ma’qul ekanini bildiradi. Had better vaziyatda nima qilish oqilona ekanini kuchliroq maslahat sifatida ko‘rsatadi.",
+      "use_en": "Use prefer + -ing/to + to compare activities in general. Use would prefer + to-infinitive or would rather + bare infinitive for a choice. When the preferred action belongs to another person, use would rather + subject + past simple/continuous. Use had better for a strong practical recommendation.",
+      "use_uz": "Umumiy faoliyatlarni taqqoslashda prefer + -ing/to + qolipidan foydalaning. Muayyan tanlovda would prefer + to-infinitive yoki would rather + bare infinitive ishlating. Harakatni boshqa odam bajarishi kerak bo‘lsa, would rather + ega + Past Simple/Continuous qo‘llanadi. Had better kuchli amaliy maslahat uchun ishlatiladi.",
+      "contrast_en": "“I prefer studying in the morning to studying late” compares general activities. “I’d prefer to study now rather than wait” expresses a particular choice. “I’d rather you checked the figures” expresses a preference about another person.",
+      "contrast_uz": "“I prefer studying in the morning to studying late” — ertalab o‘qish umumiy afzal. “I’d prefer to study now rather than wait” — hozir o‘qish muayyan tanlov. “I’d rather you checked the figures” — raqamlarni boshqa odam tekshirishi ma’qul.",
+      "examples": [
+        {
+          "en": "I prefer reading long articles to watching short summaries.",
+          "uz": "Qisqa xulosalarni tomosha qilishdan ko‘ra uzun maqolalarni o‘qishni afzal ko‘raman.",
+          "note": "prefer + -ing + to + -ing."
+        },
+        {
+          "en": "We would prefer to meet on Thursday rather than postpone the discussion.",
+          "uz": "Muhokamani kechiktirgandan ko‘ra payshanba kuni uchrashishni ma’qul ko‘ramiz.",
+          "note": "would prefer + to-infinitive + rather than."
+        },
+        {
+          "en": "I would rather you sent the revised draft today.",
+          "uz": "Qayta ishlangan qoralamani bugun yuborishingizni ma’qul ko‘rardim.",
+          "note": "would rather + another subject + past form."
+        },
+        {
+          "en": "You had better save a copy before editing the file.",
+          "uz": "Faylni tahrirlashdan oldin nusxasini saqlab qo‘yganingiz ma’qul.",
+          "note": "had better + bare infinitive."
+        }
+      ],
+      "watch_en": "Had better is followed by the base verb without to; it is stronger and more immediate than a neutral preference.",
+      "watch_uz": "Had better dan keyin to siz oddiy fe’l keladi; u oddiy preference dan kuchliroq va shoshilinchroq.",
+      "id": "GP-09-L03",
+      "order": 3,
+      "form_uz": "prefer + ot/-ing + to + ot/-ing; would prefer + to-infinitive + rather than (+ infinitive); would rather + bare infinitive + than (+ bare infinitive); would rather + boshqa ega + Past Simple/Continuous; had better + bare infinitive."
+    },
+    {
+      "title_en": "Infinitives of purpose",
+      "title_uz": "Maqsad infinitive",
+      "core_en": "A to-infinitive can explain why someone does something. It expresses the purpose of the main action.",
+      "core_uz": "To-infinitive asosiy harakat nima maqsadda bajarilayotganini tushuntirishi mumkin.",
+      "form": "to + base verb; in order to + base verb; so as to + base verb; so (that) + subject + can/could/will/would + clause. Negative purpose: in order not to + base verb / so as not to + base verb.",
+      "meaning_en": "The infinitive of purpose states the aim behind the main action. In order to and so as to make the purpose explicit; so (that) introduces a clause with its own subject and verb. Negative purpose explains what someone aims to avoid.",
+      "meaning_uz": "Maqsad infinitivi asosiy harakatning niyatini ko‘rsatadi. In order to va so as to maqsadni aniq ifodalaydi. So (that) o‘z egasi va fe’li bo‘lgan to‘liq ergash gapni kiritadi. Inkor shakli oldini olish ko‘zlangan harakatni bildiradi.",
+      "use_en": "Use a to-infinitive when the understood subject is the same as the main-clause subject. Use so (that) when a full clause is needed, often with can/could/will/would. For negative purpose, prefer in order not to or so as not to; do not use a bare “not to” as the standalone purpose marker in this syllabus pattern.",
+      "use_uz": "Agar maqsad harakatini asosiy gap egasi bajarsa, to-infinitive, in order to yoki so as to ishlating. Alohida ega qatnashgan to‘liq ergash gap kerak bo‘lsa, so (that) ni tanlang. Inkor maqsad uchun in order not to yoki so as not to ishlating.",
+      "contrast_en": "“She left early so as not to miss the train” uses a negative infinitive of purpose. “She left early so that her friend could catch the train” uses a full clause with a different subject.",
+      "contrast_uz": "“She left early so as not to miss the train” — poyezdni o‘tkazib yubormaslik maqsadi, inkor infinitiv. “She left early so that her friend could catch the train” — boshqa egasi bo‘lgan to‘liq ergash gap.",
+      "examples": [
+        {
+          "en": "The college installed a quiet room to support focused study.",
+          "uz": "Kollej diqqat bilan o‘qishni qo‘llab-quvvatlash uchun sokin xona tashkil qildi.",
+          "note": "to-infinitive: purpose."
+        },
+        {
+          "en": "We collected feedback in order to improve the lesson sequence.",
+          "uz": "Darslar ketma-ketligini yaxshilash uchun fikr-mulohaza yig‘dik.",
+          "note": "in order to: explicit purpose."
+        },
+        {
+          "en": "She left early so as not to miss the last connection.",
+          "uz": "So‘nggi ulanishni o‘tkazib yubormaslik uchun u erta ketdi.",
+          "note": "so as not to: negative purpose."
+        },
+        {
+          "en": "The tutor slowed down so that everyone could follow the explanation.",
+          "uz": "Tutor hamma tushuntirishni kuzata olishi uchun tezlikni pasaytirdi.",
+          "note": "so that + clause with its own subject."
+        }
+      ],
+      "watch_en": "Do not confuse purpose with result. “To improve the system” states an aim; “and the system improved” reports an outcome. Keep the subject relationship logical.",
+      "watch_uz": "Maqsadni natija bilan aralashtirmang. “To improve the system” — maqsad; “and the system improved” — keyin yuz bergan natija. Ega munosabati ham mantiqan to‘g‘ri bo‘lsin.",
+      "id": "GP-09-L04",
+      "order": 4,
+      "form_uz": "to + fe’lning asosiy shakli; in order to + fe’l; so as to + fe’l; so (that) + ega + can/could/will/would + gap. Inkor maqsad: in order not to + fe’l yoki so as not to + fe’l."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "independent learning",
+        "uz": "mustaqil o‘rganish",
+        "definition_en": "learning managed by the learner",
+        "definition_uz": "mustaqil o‘rganish",
+        "example_en": "Independent learning requires planning."
+      },
+      {
+        "term": "feedback",
+        "uz": "fikr-mulohaza",
+        "definition_en": "information that helps improve performance",
+        "definition_uz": "fikr-mulohaza",
+        "example_en": "Useful feedback identifies a next step."
+      },
+      {
+        "term": "assessment",
+        "uz": "baholash",
+        "definition_en": "a process of judging knowledge or performance",
+        "definition_uz": "baholash",
+        "example_en": "The assessment includes writing."
+      },
+      {
+        "term": "deadline",
+        "uz": "yakuniy muddat",
+        "definition_en": "the latest time by which work must be completed",
+        "definition_uz": "yakuniy muddat",
+        "example_en": "The deadline is Friday."
+      },
+      {
+        "term": "scholarship",
+        "uz": "stipendiya",
+        "definition_en": "financial support for study",
+        "definition_uz": "stipendiya",
+        "example_en": "She applied for a scholarship."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "catch up on",
+        "uz": "qoldirilgan ishni yetkazib olmoq",
+        "definition_en": "to do work or activities that were missed or delayed",
+        "definition_uz": "o‘tkazib yuborilgan yoki ortda qolgan ishlarni bajarib yetib olmoq",
+        "example_en": "He caught up on the reading."
+      },
+      {
+        "term": "hand in",
+        "uz": "topshirmoq",
+        "definition_en": "to submit work to a teacher or an organisation",
+        "definition_uz": "ish yoki topshiriqni o‘qituvchi/tashkilotga topshirmoq",
+        "example_en": "Please hand in the draft online."
+      },
+      {
+        "term": "fall behind",
+        "uz": "ortda qolmoq",
+        "definition_en": "to fail to progress at the same speed as others or a plan",
+        "definition_uz": "boshqalardan yoki rejadan ortda qolmoq",
+        "example_en": "A clear plan can prevent learners from falling behind."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "academic progress",
+        "uz": "akademik rivojlanish",
+        "definition_en": "improvement in a learner’s knowledge or performance",
+        "definition_uz": "o‘quvchining bilim yoki natijalaridagi rivojlanish",
+        "example_en": "Regular feedback helps students monitor academic progress."
+      },
+      {
+        "term": "learning outcome",
+        "uz": "o‘quv natijasi",
+        "definition_en": "a skill or knowledge that a learner should demonstrate after study",
+        "definition_uz": "o‘qish yakunida o‘quvchi namoyon qilishi kerak bo‘lgan bilim yoki ko‘nikma",
+        "example_en": "Each unit has a clear learning outcome."
+      },
+      {
+        "term": "study routine",
+        "uz": "o‘qish tartibi",
+        "definition_en": "a regular pattern of activities used for learning",
+        "definition_uz": "o‘qish uchun muntazam tashkil qilingan faoliyat tartibi",
+        "example_en": "A realistic study routine is easier to maintain."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "be interested in + -ing",
+        "uz": "…ga qiziqmoq",
+        "definition_en": "to have curiosity or enthusiasm about doing something",
+        "definition_uz": "biror ishni bajarishga qiziqmoq",
+        "example_en": "She is interested in researching languages."
+      },
+      {
+        "term": "make progress in + noun/-ing",
+        "uz": "…da rivojlanmoq",
+        "definition_en": "to improve or move forward in an area or activity",
+        "definition_uz": "muayyan soha yoki faoliyatda rivojlanmoq",
+        "example_en": "He made progress in writing clearly."
+      }
+    ],
+    "formation": [
+      {
+        "term": "educate → education → educational",
+        "uz": "educate / education / educational",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "Educational resources are available."
+      },
+      {
+        "term": "analyse → analysis → analytical",
+        "uz": "analyse / analysis / analytical",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The task requires analytical reading."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "Designing a better study routine",
+    "title_uz": "Yaxshiroq o‘qish tartibini yaratish",
+    "text_en": "A group of learners reviewed their study routines at the start of the term. They agreed to keep short notes after each lesson and suggested sharing useful examples with classmates. One learner stopped checking every notification during study time; another remembered to submit assignments before the deadline. The tutor advised the group to set realistic goals rather than trying to complete everything in one evening. Most learners prefer studying in short focused blocks, although a few would rather work for a longer period. The group created a shared calendar to make planning easier.",
+    "tasks_en": [
+      "Notice which verbs select -ing and which select a to-infinitive.",
+      "Explain the meaning change in “stopped checking” versus “stopped to check”.",
+      "Find the purpose infinitive and the preference structure."
+    ],
+    "tasks_uz": [
+      "Qaysi fe’llardan keyin -ing, qaysilaridan keyin to-infinitive kelishini kuzating.",
+      "“Stopped checking” va “stopped to check” ma’no farqini tushuntiring.",
+      "Maqsad infinitivi va preference tuzilmasini toping."
+    ],
+    "questions": [
+      {
+        "prompt_en": "What did the group agree to do?",
+        "prompt_uz": "Guruh nima qilishga kelishib oldi?",
+        "options": [
+          "Keep short notes after each lesson",
+          "Stop attending lessons",
+          "Avoid sharing examples"
+        ],
+        "correct_index": 0,
+        "feedback_en": "The text says they agreed to keep notes.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-09-R01"
+      },
+      {
+        "prompt_en": "What does “stopped checking” mean?",
+        "prompt_uz": "“Stopped checking” bu yerda qanday ma’noni anglatadi?",
+        "options": [
+          "Paused another activity in order to check",
+          "Ended the checking activity",
+          "Forgot to check later"
+        ],
+        "correct_index": 1,
+        "feedback_en": "Stop + -ing means stop the activity itself.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-09-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "Study group conversation",
+    "title_uz": "O‘quv guruhi suhbati",
+    "script_en": "We decided to meet twice a week. I enjoy reviewing examples, but I prefer to write my own sentences first. Mina suggested creating a shared vocabulary file. She stopped checking social media during study sessions, and I remembered to upload the draft. We use a short review at the end to see what needs practising next.",
+    "tasks_en": [
+      "Find verb + -ing and verb + infinitive patterns.",
+      "Explain the difference between stopped checking and remembered to upload."
+    ],
+    "tasks_uz": [
+      "Verb + -ing va verb + infinitive qoliplarini toping.",
+      "Stopped checking va remembered to upload o‘rtasidagi farqni tushuntiring."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "The group suggested ___ the schedule.",
+      "prompt_uz": "Guruh jadvalni ... taklif qildi.",
+      "options": [
+        "to change",
+        "changing",
+        "change"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Suggest is followed by an -ing form in this pattern.",
+      "feedback_uz": "Suggest fe’lidan keyin bu ma’noda -ing keladi: suggested changing.",
+      "error_class": 3,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "They agreed ___ the draft again.",
+      "prompt_uz": "Ular qoralamani yana ... rozi bo‘lishdi.",
+      "options": [
+        "reviewing",
+        "to review",
+        "review"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Agree is followed by a to-infinitive.",
+      "feedback_uz": "Agree odatda to-infinitive bilan keladi: agreed to review.",
+      "error_class": 3,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "She stopped ___ messages during the lesson.",
+      "prompt_uz": "U dars paytida xabarlarni tekshirishni ... .",
+      "options": [
+        "to check",
+        "checking",
+        "check"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Stop + -ing means end the activity.",
+      "feedback_uz": "Stop + -ing faoliyatning o‘zini tugatishni bildiradi.",
+      "error_class": 0,
+      "evidence_dimension": "understanding",
+      "id": "GP-09-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Please remember ___ the file before you leave.",
+      "prompt_uz": "Ketishdan oldin faylni ... esdan chiqarmang.",
+      "options": [
+        "saving",
+        "to save",
+        "save"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Remember + to-infinitive refers to a task that still needs doing.",
+      "feedback_uz": "Remember + to-infinitive bajarilishi kerak bo‘lgan keyingi vazifani eslashni bildiradi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "I would rather you ___ the report today.",
+      "prompt_uz": "Hisobotni bugun ... ma’qul ko‘rardim.",
+      "options": [
+        "send",
+        "sent",
+        "to send"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Would rather + another subject commonly takes a past form for present/future preference.",
+      "feedback_uz": "Would rather + boshqa subject dan keyin hozirgi/kelajak afzalligi uchun Past Simple kelishi mumkin.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The team met early ___ the final version.",
+      "prompt_uz": "Jamoa yakuniy versiyani ... erta uchrashdi.",
+      "options": [
+        "to prepare",
+        "preparing to",
+        "for prepare"
+      ],
+      "correct_index": 0,
+      "feedback_en": "To-infinitive expresses the purpose of meeting.",
+      "feedback_uz": "To prepare uchrashuvning maqsadini bildiradi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P06"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "She is interested ___ how the programme works.",
+      "prompt_uz": "U dastur qanday ishlashini o‘rganishga qiziqadi.",
+      "options": [
+        "to learn",
+        "in learning",
+        "learn"
+      ],
+      "correct_index": 1,
+      "feedback_en": "After the preposition in, use the -ing form.",
+      "feedback_uz": "Predlog in dan keyin fe’l -ing shaklida keladi: interested in learning.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P07"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "I prefer ___ in the morning to studying late at night.",
+      "prompt_uz": "Kechasi kech o‘qishdan ko‘ra ertalab ... afzal ko‘raman.",
+      "options": [
+        "study",
+        "studying",
+        "to study"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Prefer + -ing + to + -ing compares activities in general.",
+      "feedback_uz": "Prefer + -ing + to + -ing umumiy faoliyatlarni taqqoslaydi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P08"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "They left quietly ___ disturb the speaker.",
+      "prompt_uz": "Ular so‘zlovchini bezovta ... jimgina chiqib ketishdi.",
+      "options": [
+        "so as not to",
+        "for not",
+        "because not to"
+      ],
+      "correct_index": 0,
+      "feedback_en": "So as not to is the negative-purpose pattern. The other options do not form a grammatical purpose construction here.",
+      "feedback_uz": "So as not to inkor maqsad qolipidir. Qolgan variantlar bu gapda grammatik maqsad konstruktsiyasini hosil qilmaydi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-09-P09"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Study strategy reflection",
+    "title_uz": "O‘qish strategiyasi haqida reflection",
+    "prompt_en": "Write 130–170 words reflecting on a study routine. Explain preferences, habits you changed and the purpose of two actions.",
+    "prompt_uz": "O‘qish tartibingiz haqida 130–170 so‘zli reflection yozing. Afzalliklaringiz, o‘zgartirgan odatlaringiz va ikki harakatning maqsadini tushuntiring.",
+    "success_criteria": [
+      "Record verbs with their complement patterns.",
+      "Use -ing/infinitive contrasts according to meaning.",
+      "Use would rather/had better with the correct subject pattern.",
+      "Express purpose clearly."
+    ],
+    "success_criteria_uz": [
+      "Har bir fe’lni talab qiladigan to‘liq complement qolipi bilan o‘rganing.",
+      "-ing va infinitive tanlovida ma’no o‘zgarishini tekshiring.",
+      "Preference va advice tuzilmalarida subject hamda vaqtni hisobga oling.",
+      "Maqsadni ifodalashda to, in order to, so as to yoki so that qolipini grammatik jihatdan to‘g‘ri tanlang."
+    ],
+    "word_count_min": 130,
+    "word_count_max": 170
+  },
+  "speaking_task": {
+    "title_en": "Explain study preferences",
+    "title_uz": "O‘qishdagi afzalliklarni tushuntirish",
+    "prompt_en": "Explain which study activities you enjoy, avoid, plan or would prefer another person to do. Justify one strategy by stating its purpose.",
+    "prompt_uz": "Qaysi o‘quv faoliyatlarini yoqtirishingiz, chetlab o‘tishingiz, rejalashingiz yoki boshqa odam bajarishini afzal ko‘rishingizni ayting. Bir strategiyani maqsadini tushuntirib asoslang.",
+    "success_criteria": [
+      "Are verb-complement patterns accurate?",
+      "Does the -ing/infinitive choice match meaning?",
+      "Are preference and advice structures distinct?"
+    ],
+    "success_criteria_uz": [
+      "Fe’lning complement shakli to‘g‘rimi?",
+      "-ing va infinitive orasidagi ma’no farqi saqlanganmi?",
+      "Maqsad infinitivi asosiy harakatga mantiqan bog‘langanmi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Verb patterns: -ing or infinitive",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Verb + -ing yoki infinitive qoliplari"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Verb patterns: -ing or infinitive",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Verb + -ing yoki infinitive qoliplari"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Verb patterns: -ing or infinitive",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Verb patterns: -ing or infinitive. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Verb patterns: -ing or infinitive. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Verb + -ing yoki infinitive qoliplari"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "Meaning changes with -ing and infinitive",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "-ing va infinitive bilan ma’no o‘zgarishi"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "Meaning changes with -ing and infinitive",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Meaning changes with -ing and infinitive. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: Meaning changes with -ing and infinitive. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "-ing va infinitive bilan ma’no o‘zgarishi"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Verb patterns: -ing or infinitive",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Verb + -ing yoki infinitive qoliplari"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Verb patterns: -ing or infinitive",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Verb + -ing yoki infinitive qoliplari"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Preference and advice structures",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Preference va advice tuzilmalari"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Infinitives of purpose",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Maqsad infinitivlari"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Preference and advice structures",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Preference and advice structures. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Preference and advice structures. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Preference va advice tuzilmalari"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Infinitives of purpose",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Infinitives of purpose. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Infinitives of purpose. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Maqsad infinitivlari"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Infinitives of purpose",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Infinitives of purpose. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Infinitives of purpose. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Maqsad infinitivlari"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Infinitives of purpose",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Infinitives of purpose. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Infinitives of purpose. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Education and learning in original sentences.",
+          "description_uz": "Ta’lim va o‘rganish mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Maqsad infinitivlari"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Verb patterns: -ing or infinitive",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Verb + -ing yoki infinitive qoliplari"
+    }
+  ],
+  "review_checkpoint": "Review 9 — Units 17–18 (book p.116)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}

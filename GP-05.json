@@ -1,0 +1,1311 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-05",
+  "order": 5,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "Conditionals",
+  "title_uz": "Shart gaplar",
+  "vocabulary_topic_en": "People and society",
+  "vocabulary_topic_uz": "Odamlar va jamiyat",
+  "grammar_scope": "Zero, first, second, third and mixed conditionals; inverted conditionals; unless, in case, as/so long as, provided (that).",
+  "grammar_scope_uz": "Zero, first, second, third va mixed conditionals; inverted conditionals; unless, in case, as/so long as, provided that.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "GP-01–03 tense/time relations; OPG basic clause structure (1–3) and modal awareness (44–53 where diagnostic indicates need).",
+  "opg_cross_reference": "Units 144–149; OPG linking material 150–153 as writing support.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 9,
+      "printed_grammar_page": 54,
+      "pdf_page_range": [
+        56,
+        57
+      ],
+      "scope_basis": "Zero, first, second, third and mixed conditionals; inverted conditionals; unless, in case, as/so long as, provided (that)."
+    },
+    "paired_vocabulary": {
+      "unit": 10,
+      "printed_page": 60
+    },
+    "review": "Review 5 — Units 9–10 (book p.64)",
+    "review_printed_page": 64,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Units 144–149; OPG linking material 150–153 as writing support."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Zero and first conditionals",
+      "title_uz": "Zero va First Conditional",
+      "core_en": "Conditionals link a condition with a result. The form shows whether the relationship is general or a real future possibility.",
+      "core_uz": "Conditional gaplar shart va natijani bog‘laydi. Shakl munosabat umumiy qonuniyatmi yoki kelajakdagi real ehtimolmi — shuni ko‘rsatadi.",
+      "form": "Zero: if/when + present, present. First: if + present, will/can/may/imperative in the result clause.",
+      "meaning_en": "Zero conditional presents a general fact or regular result. First conditional presents a possible future condition and its likely result.",
+      "meaning_uz": "Zero conditional umumiy haqiqat yoki muntazam natijani bildiradi. First conditional esa kelajakda yuz berishi mumkin bo‘lgan shart va uning ehtimoliy natijasini ko‘rsatadi.",
+      "use_en": "Choose according to the relationship: always/regularly true versus a particular future possibility.",
+      "use_uz": "Bog‘lanishni aniqlang: bu har safar rost bo‘ladigan qoida-mi yoki muayyan kelajak vaziyatimi? Shunga qarab shakl tanlang.",
+      "contrast_en": "“If water reaches 100°C at standard pressure, it boils” is general; “If the team finishes today, we’ll test it tomorrow” is a future possibility.",
+      "contrast_uz": "“If water reaches 100°C at standard pressure, it boils” — umumiy fakt. “If the team finishes today, we’ll test it tomorrow” — kelajak ehtimoli.",
+      "examples": [
+        {
+          "en": "If a sensor detects movement, the system sends an alert.",
+          "uz": "Sensor harakatni aniqlasa, tizim ogohlantirish yuboradi.",
+          "note": "General process."
+        },
+        {
+          "en": "If the council approves the plan, work will begin in June.",
+          "uz": "Kengash rejani tasdiqlasa, ish iyunda boshlanadi.",
+          "note": "Possible future condition."
+        }
+      ],
+      "watch_en": "The if-clause normally uses a present form for a real future condition; do not automatically place will in both clauses.",
+      "watch_uz": "Real kelajak shartida if-ergash gap odatda present shaklda bo‘ladi; ikkala qismga ham avtomatik will qo‘ymang.",
+      "id": "GP-05-L01",
+      "order": 1,
+      "form_uz": "Zero conditional: if + Present Simple, Present Simple. First conditional: if + Present Simple, will + asosiy shakl (yoki ma’noga mos modal)."
+    },
+    {
+      "title_en": "Second conditional",
+      "title_uz": "Second Conditional",
+      "core_en": "The second conditional presents an unreal, remote or less likely present/future situation and its imagined result.",
+      "core_uz": "Second Conditional hozirgi yoki kelajakdagi noreal, uzoq yoki ehtimoli past vaziyat va uning tasavvuriy natijasini ifodalaydi.",
+      "form": "if + past simple (or were), would/could/might + base verb.",
+      "meaning_en": "The past form creates distance from reality; it does not necessarily place the condition in past time.",
+      "meaning_uz": "O‘tgan zamon shakli bu yerda har doim o‘tmishni bildirmaydi; u hozirgi haqiqatdan uzoqroq, faraziy yoki kamroq ehtimolli vaziyatni ko‘rsatadi.",
+      "use_en": "Use it for hypothetical advice, imagined choices and less likely possibilities. “Were” is common in formal hypothetical clauses.",
+      "use_uz": "Faraziy maslahat, tasavvur qilingan tanlov va ehtimoli past vaziyatlarda ishlating. Formal faraziy ergash gaplarda were shakli keng tarqalgan.",
+      "contrast_en": "“If the city had more cycle lanes, more residents might commute by bike.” This is an imagined present situation.",
+      "contrast_uz": "“If the city had more cycle lanes, more residents might commute by bike.” Bu hozirgi vaziyat haqidagi faraz, o‘tmish voqeasi emas.",
+      "examples": [
+        {
+          "en": "If I were the project manager, I would publish the data openly.",
+          "uz": "Agar men loyiha menejeri bo‘lganimda, ma’lumotlarni ochiq e’lon qilardim.",
+          "note": "Hypothetical viewpoint."
+        },
+        {
+          "en": "If the device were cheaper, more schools could afford it.",
+          "uz": "Qurilma arzonroq bo‘lganida, ko‘proq maktab uni sotib ola olardi.",
+          "note": "Remote present/future."
+        }
+      ],
+      "watch_en": "A past form in a conditional does not always mean a past-time event. Read the hypothetical meaning.",
+      "watch_uz": "Conditional ichidagi past shakl har doim o‘tgan vaqtni bildirmaydi. Noreal ma’noni aniqlang.",
+      "id": "GP-05-L02",
+      "order": 2,
+      "form_uz": "If + Past Simple, would/might/could + asosiy shakl. Formal uslubda were barcha shaxslar bilan ishlatilishi mumkin."
+    },
+    {
+      "title_en": "Third and mixed conditionals",
+      "title_uz": "Third va Mixed Conditional",
+      "core_en": "Third conditional imagines a different past and its past result. Mixed conditionals connect a past unreal condition to a present result, or a present unreal condition to a past result.",
+      "core_uz": "Third Conditional o‘tmishdagi boshqa ehtimol va uning o‘tmishdagi natijasini tasavvur qiladi. Mixed Conditional o‘tmish shartini hozirgi natija bilan yoki hozirgi shartni o‘tgan natija bilan bog‘laydi.",
+      "form": "Third: if + past perfect, would/could/might have + past participle. Mixed patterns combine past perfect with would + base verb, or past simple with would have + past participle.",
+      "meaning_en": "The time relationship is the key: both condition and result in the past, or condition and result at different times.",
+      "meaning_uz": "Asosiy masala vaqt munosabati: shart va natija ikkalasi ham o‘tmishdami yoki biri o‘tmishda, ikkinchisi hozirda/kelajakdami?",
+      "use_en": "Identify the time of the condition and the time of the result separately before choosing a pattern.",
+      "use_uz": "Shaklni tanlashdan oldin shart qachon sodir bo‘lishi kerak edi va natija qaysi vaqtga tegishli ekanini alohida aniqlang.",
+      "contrast_en": "“If the data had been checked, the error would have been found” (past/past); “If I had studied engineering, I would work in this field now” (past/present).",
+      "contrast_uz": "“If the data had been checked, the error would have been found” — o‘tmish sharti va o‘tmish natijasi. “If I had studied engineering, I would work in this field now” — o‘tmish sharti, hozirgi natija.",
+      "examples": [
+        {
+          "en": "If the alarm had worked, the equipment would not have overheated.",
+          "uz": "Signalizatsiya ishlaganida, uskuna qizib ketmagan bo‘lardi.",
+          "note": "Unreal past and past result."
+        },
+        {
+          "en": "If the city had invested earlier, public transport would be more reliable now.",
+          "uz": "Shahar oldinroq sarmoya kiritganida, jamoat transporti hozir ishonchliroq bo‘lardi.",
+          "note": "Past condition, present result."
+        }
+      ],
+      "watch_en": "In mixed conditionals, do not assume the condition and result refer to the same time.",
+      "watch_uz": "Mixed Conditional’da shart va natija bir xil vaqtga tegishli deb o‘ylamang.",
+      "id": "GP-05-L03",
+      "order": 3,
+      "form_uz": "Third conditional: if + Past Perfect, would have + past participle. Mixed conditional bu vaqtlarni turli davrga bog‘laydi."
+    },
+    {
+      "title_en": "Condition linkers and inverted forms",
+      "title_uz": "Shart bog‘lovchilari va inversion",
+      "core_en": "Condition linkers express different logical relationships: an exception, a precaution, a condition or a restriction. Formal conditional inversion removes if and places an auxiliary before the subject.",
+      "core_uz": "Shart bog‘lovchilari turli mantiqiy munosabatlarni bildiradi: istisno, ehtiyot chorasi, shart yoki cheklov. Formal conditional inversionda if tushadi va yordamchi fe’l egadan oldinga o‘tadi.",
+      "form": "unless + clause (≈ if ... not); in case + clause (precaution); as/so long as + clause (condition: if/only if); provided (that) + clause (condition: if/only if). Formal inversion: Should + subject + base verb; Were + subject (+ to-infinitive); Had + subject + past participle.",
+      "meaning_en": "Unless introduces an exception or negative condition. In case gives a reason to take a precaution because something may happen. As/so long as and provided (that) set a condition that must be met. Inverted forms express a conditional relationship in a more formal style.",
+      "meaning_uz": "Unless istisno yoki salbiy shartni bildiradi. In case ehtimoliy hodisa uchun oldindan ehtiyot chorasi ko‘rishni anglatadi. As/so long as va provided (that) bajarilishi shart bo‘lgan talabni belgilaydi. Inversion esa shartni rasmiyroq uslubda beradi.",
+      "use_en": "Ask what the speaker is doing: excluding a situation (unless), preparing for a possibility (in case), or setting a requirement (as/so long as; provided that). Use Should/Were/Had inversion in formal writing or prepared speech, not as a general replacement for every if-clause.",
+      "use_uz": "Avval maqsadni aniqlang: istisno, ehtiyot chorasi yoki bajarilishi shart bo‘lgan talab. Shundan keyin mos bog‘lovchini tanlang. Should/Were/Had inversionni asosan rasmiy yozuv va tayyorlangan nutqda ishlating.",
+      "contrast_en": "“Take a printed copy in case the network fails” means prepare for a possible failure. “You may use the lab as long as you follow the safety rules” sets a condition. “The lesson will continue unless the warning is extended” excludes one situation.",
+      "contrast_uz": "“Take a printed copy in case the network fails” — ehtimoliy nosozlik uchun oldindan tayyorgarlik. “You may use the lab as long as you follow the safety rules” — foydalanish sharti. “The lesson will continue unless the warning is extended” — bir holat sodir bo‘lmasa, dars davom etadi.",
+      "examples": [
+        {
+          "en": "Take a printed copy in case the network fails.",
+          "uz": "Tarmoq ishlamay qolishi ehtimoliga qarshi bosma nusxa oling.",
+          "note": "In case: precaution / oldindan ehtiyot chorasi."
+        },
+        {
+          "en": "You may use the lab as long as you follow the safety rules.",
+          "uz": "Xavfsizlik qoidalariga rioya qilsangiz, laboratoriyadan foydalanishingiz mumkin.",
+          "note": "As long as: a condition / shart."
+        },
+        {
+          "en": "The trial will continue provided that the safety report is approved.",
+          "uz": "Xavfsizlik hisoboti tasdiqlangan taqdirdagina sinov davom etadi.",
+          "note": "Provided that: a necessary condition / zarur shart."
+        },
+        {
+          "en": "Should the warning be extended, the outdoor session will move indoors.",
+          "uz": "Ogohlantirish uzaytiriladigan bo‘lsa, ochiq havodagi mashg‘ulot bino ichiga ko‘chiriladi.",
+          "note": "Formal inverted conditional / rasmiy inversion."
+        }
+      ],
+      "watch_en": "Do not confuse a precaution with a condition: in case is not a substitute for if. As/so long as and provided (that) state a requirement; unless introduces an exception. In inverted conditionals, preserve the correct auxiliary and verb form.",
+      "watch_uz": "Ehtiyot chorasi bilan shartni aralashtirmang: in case if o‘rnini bosa olmaydi. As/so long as va provided (that) bajarilishi kerak bo‘lgan shartni bildiradi; unless esa istisno kiritadi. Inverted conditionalda yordamchi fe’l va undan keyingi fe’l shaklini to‘g‘ri saqlang.",
+      "id": "GP-05-L04",
+      "order": 4,
+      "form_uz": "unless + gap — “agar ... bo‘lmasa”; in case + gap — ehtimoliy holat uchun oldindan chora; as/so long as + gap va provided (that) + gap — “... sharti bilan / faqat ... bo‘lsa”. Formal inversion: Should + ega + fe’lning asosiy shakli; Were + ega (+ to-infinitive); Had + ega + past participle."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "community",
+        "uz": "hamjamiyat",
+        "definition_en": "people living or working in the same area or sharing an interest",
+        "definition_uz": "hamjamiyat",
+        "example_en": "The community discussed the new park."
+      },
+      {
+        "term": "inequality",
+        "uz": "tengsizlik",
+        "definition_en": "an unfair difference in status, opportunity or resources",
+        "definition_uz": "tengsizlik",
+        "example_en": "The report examines inequality."
+      },
+      {
+        "term": "volunteer",
+        "uz": "ko‘ngilli",
+        "definition_en": "a person who gives time without payment",
+        "definition_uz": "ko‘ngilli",
+        "example_en": "Volunteers organised the event."
+      },
+      {
+        "term": "access",
+        "uz": "foydalanish imkoniyati",
+        "definition_en": "the ability or right to use something",
+        "definition_uz": "foydalanish imkoniyati",
+        "example_en": "Access to education should be fair."
+      },
+      {
+        "term": "initiative",
+        "uz": "tashabbus",
+        "definition_en": "a new plan intended to solve a problem",
+        "definition_uz": "tashabbus",
+        "example_en": "The initiative supports local libraries."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "set up",
+        "uz": "tashkil qilmoq",
+        "definition_en": "to establish or arrange an organisation, system or activity",
+        "definition_uz": "tashkilot, tizim yoki faoliyatni tashkil qilmoq",
+        "example_en": "Residents set up a reading club."
+      },
+      {
+        "term": "speak up",
+        "uz": "fikrini ochiq aytmoq",
+        "definition_en": "to express an opinion clearly or more loudly",
+        "definition_uz": "fikrini aniqroq yoki balandroq ovozda bildirmoq",
+        "example_en": "Young people should feel able to speak up."
+      },
+      {
+        "term": "look after",
+        "uz": "g‘amxo‘rlik qilmoq",
+        "definition_en": "to take care of a person, animal or thing",
+        "definition_uz": "shaxs, hayvon yoki narsaga g‘amxo‘rlik qilmoq",
+        "example_en": "The centre looks after older residents."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "equal opportunities",
+        "uz": "teng imkoniyatlar",
+        "definition_en": "the same fair chances for people to participate or succeed",
+        "definition_uz": "odamlar uchun qatnashish yoki muvaffaqiyatga erishishda teng imkoniyatlar",
+        "example_en": "The policy aims to provide equal opportunities for all applicants."
+      },
+      {
+        "term": "public services",
+        "uz": "jamoat xizmatlari",
+        "definition_en": "services provided for the benefit of the community",
+        "definition_uz": "jamiyat ehtiyoji uchun ko‘rsatiladigan davlat yoki jamoat xizmatlari",
+        "example_en": "Public services need clear information for residents."
+      },
+      {
+        "term": "social responsibility",
+        "uz": "ijtimoiy mas’uliyat",
+        "definition_en": "the duty to consider the effect of actions on society",
+        "definition_uz": "qaror va harakatlarning jamiyatga ta’sirini hisobga olish mas’uliyati",
+        "example_en": "Businesses should take social responsibility seriously."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "contribute to + noun/-ing",
+        "uz": "…ga hissa qo‘shmoq",
+        "definition_en": "to help cause or improve a result",
+        "definition_uz": "natija yuzaga kelishiga yoki yaxshilanishiga hissa qo‘shmoq",
+        "example_en": "Residents contributed to improving the square."
+      },
+      {
+        "term": "benefit from + noun",
+        "uz": "…dan foyda ko‘rmoq",
+        "definition_en": "to gain an advantage or improvement from something",
+        "definition_uz": "biror narsadan foyda yoki ijobiy natija olmoq",
+        "example_en": "Students benefit from mentoring."
+      }
+    ],
+    "formation": [
+      {
+        "term": "equal → equality → unequal",
+        "uz": "equal / equality / unequal",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The policy aims to reduce inequality."
+      },
+      {
+        "term": "participate → participant → participation",
+        "uz": "participate / participant / participation",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "Participation increased this year."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "A neighbourhood plan",
+    "title_uz": "Mahalla rejasi",
+    "text_en": "A group of residents is discussing how to make the district safer and more accessible. If the council approves the proposal, it will improve lighting near the bus stops. If the area had more cycle lanes, some residents would travel by bicycle instead of driving. The group also considered what might have happened if the old footbridge had been repaired earlier; fewer people would have needed to use the busy road. The proposal will go ahead provided that the maintenance budget is confirmed. Residents have been asked to carry a copy of the map in case the meeting room changes. Should the plan receive approval, a public timetable will be published.",
+    "tasks_en": [
+      "Classify the conditional meaning in each highlighted sentence: general, real future, unreal present, unreal past or mixed.",
+      "Explain why “in case” is not interchangeable with “unless”.",
+      "Rewrite the final sentence as an if-clause and compare its register."
+    ],
+    "tasks_uz": [
+      "Ajratilgan gaplardagi conditional ma’nolarni tasniflang: umumiy fakt, real kelajak, hozirgi faraz, o‘tgan faraz yoki mixed.",
+      "Nega “in case” “unless” bilan almashtirilmasligini tushuntiring.",
+      "Oxirgi gapni if-clause bilan qayta yozing va uslub farqini solishtiring."
+    ],
+    "questions": [
+      {
+        "prompt_en": "Which sentence describes an unreal past condition and result?",
+        "prompt_uz": "Qaysi gap o‘tmishdagi noreal shart va natijani ifodalaydi?",
+        "options": [
+          "If the council approves the proposal…",
+          "If the area had more cycle lanes…",
+          "If the bridge had been repaired earlier…"
+        ],
+        "correct_index": 2,
+        "feedback_en": "The bridge condition and the reduced need are imagined in the past.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-05-R01"
+      },
+      {
+        "prompt_en": "Why should residents carry a map?",
+        "prompt_uz": "Nega aholi o‘zi bilan xarita olib yurishi kerak?",
+        "options": [
+          "As a precaution in case the room changes",
+          "Unless the meeting is cancelled",
+          "So that the council approves the plan"
+        ],
+        "correct_index": 0,
+        "feedback_en": "In case introduces a precaution.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-05-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "A council meeting",
+    "title_uz": "Kengash yig‘ilishi",
+    "script_en": "If the council approves the plan, work will begin in May. If the road were safer, more families might walk to school. We would have reduced the delay if the bridge had been repaired last year. Please bring a printed map in case the online connection fails. The project will continue provided that the maintenance budget remains available.",
+    "tasks_en": [
+      "Classify the three conditional meanings.",
+      "Explain the precaution introduced by in case."
+    ],
+    "tasks_uz": [
+      "Uch conditional ma’nosini tasniflang.",
+      "In case orqali bildirilgan ehtiyot chorasini tushuntiring."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "If water reaches its boiling point, it ___.",
+      "prompt_uz": "Suv qaynash nuqtasiga yetsa, u ... .",
+      "options": [
+        "will boil",
+        "boils",
+        "would boil"
+      ],
+      "correct_index": 1,
+      "feedback_en": "A general fact uses zero conditional.",
+      "feedback_uz": "Umumiy ilmiy haqiqat zero conditional bilan ifodalanadi; ikkala clause ham Present Simple.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "If the council approves the plan, work ___ in May.",
+      "prompt_uz": "Kengash rejani tasdiqlasa, ish mayda ... .",
+      "options": [
+        "begins",
+        "will begin",
+        "would begin"
+      ],
+      "correct_index": 1,
+      "feedback_en": "A possible future condition uses first conditional.",
+      "feedback_uz": "Mumkin bo‘lgan kelajak sharti first conditional bilan beriladi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "If I ___ the director, I would publish the data.",
+      "prompt_uz": "Men direktor ... ma’lumotni e’lon qilardim.",
+      "options": [
+        "am",
+        "were",
+        "will be"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Second conditional uses a past form for hypothetical distance.",
+      "feedback_uz": "If I were the director — hozirgi faraziy vaziyat; were formal second conditional shakli.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "If the team had checked the figures, it ___ the error.",
+      "prompt_uz": "Jamoa raqamlarni tekshirganida, xatoni ... .",
+      "options": [
+        "would notice",
+        "would have noticed",
+        "will notice"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Third conditional imagines a past condition and past result.",
+      "feedback_uz": "If-clause va natija ikkalasi ham o‘tmishdagi bajarilmagan vaziyat; third conditional ishlatiladi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Take a printed copy ___ the network fails.",
+      "prompt_uz": "Tarmoq ishlamay qolishi ... bosma nusxa oling.",
+      "options": [
+        "unless",
+        "in case",
+        "provided that"
+      ],
+      "correct_index": 1,
+      "feedback_en": "In case introduces a precaution for a possible event.",
+      "feedback_uz": "In case ehtimoliy muammo yuz berishi uchun oldindan ehtiyot chorasi ko‘rishni bildiradi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "___ the funding arrive, the project will continue.",
+      "prompt_uz": "Mablag‘ kelgan taqdirda, loyiha davom etadi.",
+      "options": [
+        "Should",
+        "Had",
+        "Were"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Should + subject is a formal inverted first conditional.",
+      "feedback_uz": "Should + subject formal inverted first conditional hosil qiladi; if ishlatilmaydi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P06"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "You may use the lab ___ you follow the safety instructions.",
+      "prompt_uz": "Xavfsizlik ko‘rsatmalariga rioya qilsangiz, laboratoriyadan foydalanishingiz mumkin.",
+      "options": [
+        "in case",
+        "as long as",
+        "unless"
+      ],
+      "correct_index": 1,
+      "feedback_en": "As long as introduces a condition that must be met.",
+      "feedback_uz": "As long as bajarilishi kerak bo‘lgan shartni bildiradi: xavfsizlik ko‘rsatmalariga rioya qilish sharti bilan.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P07"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The outdoor lesson will go ahead ___ the weather warning is lifted.",
+      "prompt_uz": "Ob-havo ogohlantirishi bekor qilingan ... ochiq havodagi dars o‘tkaziladi.",
+      "options": [
+        "unless",
+        "in case",
+        "provided that"
+      ],
+      "correct_index": 2,
+      "feedback_en": "Provided that introduces the necessary condition for the lesson to go ahead.",
+      "feedback_uz": "Provided that dars o‘tkazilishi uchun zarur shartni bildiradi: ogohlantirish bekor qilinishi kerak.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-05-P08"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Community proposal",
+    "title_uz": "Jamoat taklifi",
+    "prompt_en": "Write 150–190 words proposing a local improvement. Include a real future condition, an unreal alternative and one past counterfactual.",
+    "prompt_uz": "Mahalliy yaxshilanish bo‘yicha 150–190 so‘zli taklif yozing. Real kelajak sharti, noreal muqobil va bitta o‘tgan voqeaga oid counterfactual kiriting.",
+    "success_criteria": [
+      "Separate condition time from result time.",
+      "Choose linkers by their exact logical meaning.",
+      "Use inverted conditional only where formal style is suitable.",
+      "Punctuate clauses clearly."
+    ],
+    "success_criteria_uz": [
+      "Zero va first conditional’ni umumiy fakt hamda real kelajak ehtimoliga qarab tanlang.",
+      "Second conditional’da hozirgi faraziy masofani ifodalang.",
+      "Third va mixed conditional’da shart va natija vaqtini alohida aniqlang.",
+      "Unless, in case va inverted conditional shakllarini mantiqiga ko‘ra ishlating."
+    ],
+    "word_count_min": 150,
+    "word_count_max": 190
+  },
+  "speaking_task": {
+    "title_en": "Discuss a community scenario",
+    "title_uz": "Jamiyatga oid vaziyatni muhokama qilish",
+    "prompt_en": "Discuss a local problem. Explain what will happen if a practical action is taken, what you would change and what might have happened in the past.",
+    "prompt_uz": "Mahalliy muammoni muhokama qiling. Amaliy chora ko‘rilsa nima bo‘lishi, nimani o‘zgartirishingiz va o‘tmishda nima bo‘lishi mumkinligini tushuntiring.",
+    "success_criteria": [
+      "Are conditional meanings clearly distinguished?",
+      "Are linkers logically accurate?",
+      "Is the hypothetical timeline clear?"
+    ],
+    "success_criteria_uz": [
+      "Conditional turi vaziyatning vaqtiga va ehtimoliga mosmi?",
+      "Shart va natija zamonlari to‘g‘ri bog‘langanmi?",
+      "Bog‘lovchi aniq mantiqiy munosabatni ifodalayaptimi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Zero and first conditionals",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Zero va First Conditional"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Zero and first conditionals",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Zero va First Conditional"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Zero and first conditionals",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Zero and first conditionals. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Zero and first conditionals. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Zero va First Conditional"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "Second conditional",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Second Conditional"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "Second conditional",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Second conditional. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: Second conditional. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Second Conditional"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Zero and first conditionals",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Zero va First Conditional"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Zero and first conditionals",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Zero va First Conditional"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Third and mixed conditionals",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Third va Mixed Conditional"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Condition linkers and inverted forms",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Conditional bog‘lovchilari va inversion"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Third and mixed conditionals",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Third and mixed conditionals. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Third and mixed conditionals. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Third va Mixed Conditional"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Condition linkers and inverted forms",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Condition linkers and inverted forms. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Condition linkers and inverted forms. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Conditional bog‘lovchilari va inversion"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Condition linkers and inverted forms",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Condition linkers and inverted forms. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Condition linkers and inverted forms. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Conditional bog‘lovchilari va inversion"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Condition linkers and inverted forms",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Condition linkers and inverted forms. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Condition linkers and inverted forms. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from People and society in original sentences.",
+          "description_uz": "Odamlar va jamiyat mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Conditional bog‘lovchilari va inversion"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Zero and first conditionals",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Zero va First Conditional"
+    }
+  ],
+  "review_checkpoint": "Review 5 — Units 9–10 (book p.64)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}

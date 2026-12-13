@@ -1,0 +1,1239 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-12",
+  "order": 12,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "Relative clauses and participles",
+  "title_uz": "Relative clauses va participles",
+  "vocabulary_topic_en": "Entertainment",
+  "vocabulary_topic_uz": "Ko‘ngilochar soha",
+  "grammar_scope": "Relative clauses; participles.",
+  "grammar_scope_uz": "Relative clauses va participles.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "OPG Units 1–3 sentence roles; GP-09 verb forms; noun phrase and reference control from GP-04.",
+  "opg_cross_reference": "Units 137–143; participle forms supported by verb-form knowledge.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 23,
+      "printed_grammar_page": 142,
+      "pdf_page_range": [
+        144,
+        145
+      ],
+      "scope_basis": "Relative clauses; participles."
+    },
+    "paired_vocabulary": {
+      "unit": 24,
+      "printed_page": 148
+    },
+    "review": "Review 12 — Units 23–24 (book p.152)",
+    "review_printed_page": 152,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Units 137–143; participle forms supported by verb-form knowledge."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Defining relative clauses",
+      "title_uz": "Defining relative clause",
+      "core_en": "A defining relative clause identifies which person or thing is meant. It is essential to the reference and is not separated by commas.",
+      "core_uz": "Defining relative clause qaysi odam yoki narsa nazarda tutilganini aniqlaydi. U referens uchun zarur va vergul bilan ajratilmaydi.",
+      "form": "who for people; which for things; that for people/things in many defining clauses; whose for possession; where/when for place/time.",
+      "meaning_en": "The clause narrows the reference: without it, the reader may not know which one is intended.",
+      "meaning_uz": "Bu clause qaysi shaxs yoki narsa nazarda tutilayotganini aniqlaydi. Uni olib tashlasak, o‘quvchi qaysi biri haqida gap ketayotganini bilmasligi mumkin.",
+      "use_en": "Check whether the relative pronoun is subject or object. An object relative pronoun can often be omitted; a subject pronoun cannot.",
+      "use_uz": "Relative pronoun egami yoki objectmi — tekshiring. Subject pronounni odatda tushirib bo‘lmaydi; object pronoun esa ayrim defining clause’larda tushirilishi mumkin.",
+      "contrast_en": "“The film that won the award” identifies the film; “the actor I interviewed” omits an object pronoun.",
+      "contrast_uz": "“The film that won the award” filmni aniqlaydi. “The actor I interviewed” gapida object relative pronoun tushirilgan.",
+      "examples": [
+        {
+          "en": "The series that won the audience award is available online.",
+          "uz": "Tomoshabinlar mukofotini olgan serial onlayn mavjud.",
+          "note": "Defining clause identifies the series."
+        },
+        {
+          "en": "The reviewer whose article we discussed has replied.",
+          "uz": "Maqolasini muhokama qilgan taqrizchi javob berdi.",
+          "note": "Whose marks possession."
+        }
+      ],
+      "watch_en": "Do not omit a relative pronoun when it is the subject of its clause.",
+      "watch_uz": "Relative olmosh clause ichida ega bo‘lsa, uni tushirib qoldirmang.",
+      "id": "GP-12-L01",
+      "order": 1,
+      "form_uz": "Defining relative clause’da who/which/that kabi relative pronoun subject yoki object bo‘lishi mumkin. Object bo‘lsa, ayrim vaziyatlarda tushirib qoldiriladi."
+    },
+    {
+      "title_en": "Non-defining clauses and punctuation",
+      "title_uz": "Non-defining clause va tinish belgilari",
+      "core_en": "A non-defining relative clause adds extra information about an already identified person or thing. The clause is separated by commas.",
+      "core_uz": "Non-defining relative clause allaqachon aniqlangan odam yoki narsa haqida qo‘shimcha ma’lumot beradi. U vergullar bilan ajratiladi.",
+      "form": "who/which/whose/where and other appropriate relatives; commas mark the extra information. That is not normally used in non-defining clauses.",
+      "meaning_en": "The main sentence remains identifiable without the extra clause. Punctuation changes how the information is presented.",
+      "meaning_uz": "Bunday clause qaysi predmet ekanini tanlamaydi; allaqachon ma’lum shaxs yoki narsaga qo‘shimcha izoh beradi. Tinish belgisi ma’no taqdimotiga ta’sir qiladi.",
+      "use_en": "Ask whether the clause selects which person/thing or simply adds information about one already known.",
+      "use_uz": "Clause qaysi birini tanlayaptimi yoki allaqachon ma’lum predmetga izoh qo‘shyaptimi — shuni aniqlang. Non-defining clause vergullar bilan ajratiladi.",
+      "contrast_en": "“The director, who joined last year, introduced the new programme.” The director is already identified.",
+      "contrast_uz": "“The director, who joined last year, introduced the new programme.” Direktor avvaldan aniq; clause faqat qo‘shimcha ma’lumot beradi.",
+      "examples": [
+        {
+          "en": "The festival, which attracts international visitors, begins in July.",
+          "uz": "Xalqaro mehmonlarni jalb qiladigan festival iyulda boshlanadi.",
+          "note": "Extra information between commas."
+        },
+        {
+          "en": "Nadia, whose short film received an award, will lead the workshop.",
+          "uz": "Qisqa filmi mukofot olgan Nadia seminarga rahbarlik qiladi.",
+          "note": "Possessive extra information."
+        }
+      ],
+      "watch_en": "Do not remove the commas from a non-defining clause; the information relationship changes.",
+      "watch_uz": "Non-defining clause vergullarini olib tashlamang; ma’lumotning gapdagi munosabati o‘zgaradi.",
+      "id": "GP-12-L02",
+      "order": 2,
+      "form_uz": "Non-defining clause qo‘shimcha ma’lumot beradi; asosiy referens undan oldin ham aniq bo‘ladi. Odatda vergullar bilan ajratiladi."
+    },
+    {
+      "title_en": "Participles and reduced information",
+      "title_uz": "Participle va qisqartirilgan ma’lumot",
+      "core_en": "Participles can make information more concise by reducing some relative or adverbial clauses. The subject and time relationship must remain clear.",
+      "core_uz": "Participle ayrim relative yoki adverbial clause’larni qisqartirib, ma’lumotni ixcham beradi. Ega va vaqt munosabati aniq qolishi kerak.",
+      "form": "Present participle: verb-ing; past participle: often -ed or irregular form; perfect participle: having + past participle.",
+      "meaning_en": "An -ing participle often presents an active or simultaneous relation; a past participle often has passive/result meaning; having + participle marks an earlier completed action.",
+      "meaning_uz": "Participle clause ma’lumotni ixchamlashtiradi. Uning tushuniladigan egasi asosiy gapdagi tegishli shaxs yoki narsa bilan mantiqan mos kelishi zarur.",
+      "use_en": "Check that the understood subject of the participle is the subject logically connected to the main clause.",
+      "use_uz": "Participle clause kim tomonidan bajarilganini tekshiring. Agar uning mantiqiy egasi asosiy gap subjectiga ulanmasa, gap noaniq yoki noto‘g‘ri bo‘lib qolishi mumkin.",
+      "contrast_en": "“Having finished the review, the editor approved the trailer.” The editor finished the review.",
+      "contrast_uz": "“Having finished the review, the editor approved the trailer.” Ko‘rib chiqishni tugatgan shaxs — muharrirning o‘zi.",
+      "examples": [
+        {
+          "en": "The audience waiting outside was offered refreshments.",
+          "uz": "Tashqarida kutayotgan tomoshabinlarga ichimlik taklif qilindi.",
+          "note": "Active -ing reduction."
+        },
+        {
+          "en": "The scenes filmed at night create a different mood.",
+          "uz": "Tunda suratga olingan sahnalar boshqacha kayfiyat yaratadi.",
+          "note": "Passive/result participle."
+        }
+      ],
+      "watch_en": "Avoid a dangling participle: the understood doer must match the logical subject of the main clause.",
+      "watch_uz": "Dangling participle’dan saqlaning: participle’dagi yashirin bajaruvchi asosiy gapning mantiqiy egasiga mos bo‘lsin.",
+      "id": "GP-12-L03",
+      "order": 3,
+      "form_uz": "-ing participle odatda faol yoki bir paytda kechayotgan munosabatni; past participle passiv/natijaviy munosabatni; having + participle esa oldin tugallangan ishni ko‘rsatishi mumkin."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "screening",
+        "uz": "namoyish / ko‘rsatish",
+        "definition_en": "a showing of a film or recorded work",
+        "definition_uz": "namoyish / ko‘rsatish",
+        "example_en": "The screening starts at 6.30."
+      },
+      {
+        "term": "adaptation",
+        "uz": "moslashtirish",
+        "definition_en": "a version changed for another medium or context",
+        "definition_uz": "moslashtirish",
+        "example_en": "The adaptation received positive reviews."
+      },
+      {
+        "term": "venue",
+        "uz": "tadbir joyi",
+        "definition_en": "a place where an event happens",
+        "definition_uz": "tadbir joyi",
+        "example_en": "The venue holds 300 people."
+      },
+      {
+        "term": "cast",
+        "uz": "aktyorlar tarkibi",
+        "definition_en": "the actors in a film or play",
+        "definition_uz": "aktyorlar tarkibi",
+        "example_en": "The cast attended the premiere."
+      },
+      {
+        "term": "review",
+        "uz": "taqriz",
+        "definition_en": "an evaluation of a creative work",
+        "definition_uz": "taqriz",
+        "example_en": "The review praised the direction."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "come out",
+        "uz": "nashrdan / ekranlarga chiqmoq",
+        "definition_en": "to be published, released or become available",
+        "definition_uz": "nashr etilmoq, taqdim qilinmoq yoki ommaga chiqmoq",
+        "example_en": "The documentary comes out next month."
+      },
+      {
+        "term": "draw on",
+        "uz": "…dan foydalanmoq",
+        "definition_en": "to use knowledge, experience or information as a resource",
+        "definition_uz": "bilim, tajriba yoki ma’lumotdan manba sifatida foydalanmoq",
+        "example_en": "The director draws on historical sources."
+      },
+      {
+        "term": "sell out",
+        "uz": "chiptalari tugamoq",
+        "definition_en": "to sell all available tickets or items",
+        "definition_uz": "mavjud barcha chipta yoki mahsulotlarni sotib tugatmoq",
+        "example_en": "The final show sold out."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "standing ovation",
+        "uz": "tik turib olqishlash",
+        "definition_en": "applause given by an audience that stands up",
+        "definition_uz": "tomoshabinlar o‘rnidan turib bildiradigan olqish",
+        "example_en": "The final performance received a standing ovation."
+      },
+      {
+        "term": "critical acclaim",
+        "uz": "tanqidchilar e’tirofi",
+        "definition_en": "strong praise from professional reviewers or critics",
+        "definition_uz": "professional tanqidchilar tomonidan yuqori baho berilishi",
+        "example_en": "The film received critical acclaim at the festival."
+      },
+      {
+        "term": "box-office success",
+        "uz": "kassabop muvaffaqiyat",
+        "definition_en": "a film or show that earns a large amount from ticket sales",
+        "definition_uz": "chipta savdosidan katta daromad keltirgan film yoki tomosha",
+        "example_en": "The film became a box-office success in several countries."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "be based on + noun",
+        "uz": "…asosida yaratilmoq",
+        "definition_en": "to use something as the main source or foundation",
+        "definition_uz": "biror narsani asos yoki manba qilib olmoq",
+        "example_en": "The series is based on a novel."
+      },
+      {
+        "term": "be associated with + noun",
+        "uz": "…bilan bog‘liq bo‘lmoq",
+        "definition_en": "to be connected in people’s minds or in fact with something",
+        "definition_uz": "biror narsa bilan bog‘liq deb qaralmoq",
+        "example_en": "The actor is associated with comedy roles."
+      }
+    ],
+    "formation": [
+      {
+        "term": "perform → performance → performer",
+        "uz": "perform / performance / performer",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The performance was memorable."
+      },
+      {
+        "term": "entertain → entertainment → entertaining",
+        "uz": "entertain / entertainment / entertaining",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The programme is entertaining."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "A review that adds detail",
+    "title_uz": "Tafsilot qo‘shadigan taqriz",
+    "text_en": "The new documentary, which was filmed over three years, follows a group of young musicians. The director, whose earlier work focused on local history, wanted to show how a community changes when a new venue opens. The musicians who appear in the final section were selected from several schools. Some scenes recorded during rehearsals show the performers discussing their ideas. Having collected interviews from different neighbourhoods, the team produced a balanced account. The film is informative without becoming overly technical, and it gives viewers a clear sense of the people involved.",
+    "tasks_en": [
+      "Identify defining and non-defining relative clauses and explain the punctuation.",
+      "Find a participle clause and identify its understood subject.",
+      "Explain how the clauses add information without repeating a full sentence."
+    ],
+    "tasks_uz": [
+      "Defining va non-defining relative clause’larni aniqlang va tinish belgilarini tushuntiring.",
+      "Participle clause’ni toping va uning tushuniladigan egasini aniqlang.",
+      "Clause’lar to‘liq gapni takrorlamasdan qanday qo‘shimcha ma’lumot berishini tushuntiring."
+    ],
+    "questions": [
+      {
+        "prompt_en": "Which clause is non-defining?",
+        "prompt_uz": "Qaysi relative clause qo‘shimcha, ajratilgan ma’lumot beradi?",
+        "options": [
+          "who appear in the final section",
+          "which was filmed over three years",
+          "recorded during rehearsals"
+        ],
+        "correct_index": 1,
+        "feedback_en": "The clause is set off by commas and adds extra information.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-12-R01"
+      },
+      {
+        "prompt_en": "Who collected the interviews?",
+        "prompt_uz": "Intervyularni kim to‘plagan?",
+        "options": [
+          "The musicians",
+          "The director alone",
+          "The team"
+        ],
+        "correct_index": 2,
+        "feedback_en": "The main clause subject “the team” is linked to having collected.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-12-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "Film festival introduction",
+    "title_uz": "Kinofestival tanishtiruvi",
+    "script_en": "The film that opens the festival was produced by a local team. Its director, who has worked in documentary media for years, will answer questions after the screening. The scenes filmed in the mountains are especially striking. Having completed the final edit, the team submitted the film to the festival committee.",
+    "tasks_en": [
+      "Identify a defining and a non-defining relative clause.",
+      "Find a reduced participle clause."
+    ],
+    "tasks_uz": [
+      "Defining va non-defining relative clause’ni aniqlang.",
+      "Qisqartirilgan participle clause’ni toping."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "The artist ___ painted the mural lives nearby.",
+      "prompt_uz": "Devoriy suratni chizgan rassom shu yaqin atrofda yashaydi.",
+      "options": [
+        "who",
+        "whose",
+        "where"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Who refers to a person as the subject of the relative clause.",
+      "feedback_uz": "Who odamga ishora qiladi va relative clause ichida subject vazifasida.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-12-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The gallery, ___ opened last year, is free on Sundays.",
+      "prompt_uz": "O‘tgan yili ochilgan galereya yakshanba kunlari bepul.",
+      "options": [
+        "that",
+        "which",
+        "what"
+      ],
+      "correct_index": 1,
+      "feedback_en": "A non-defining clause takes which, not that.",
+      "feedback_uz": "Non-defining clause uchun which ishlatiladi; that odatda bu vergulli qo‘shimcha clause’da ishlatilmaydi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-12-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The book ___ I borrowed was returned yesterday.",
+      "prompt_uz": "Men qarzga olgan kitob kecha qaytarildi.",
+      "options": [
+        "who",
+        "where",
+        "which"
+      ],
+      "correct_index": 2,
+      "feedback_en": "Which refers to a thing as the object of the defining clause.",
+      "feedback_uz": "Which narsa uchun object relative pronoun bo‘lib keladi; defining clause’da bu yerda tushirilishi ham mumkin edi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-12-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The scenes ___ in winter look very different.",
+      "prompt_uz": "Qishda suratga olingan sahnalar boshqacha ko‘rinadi.",
+      "options": [
+        "filming",
+        "filmed",
+        "having film"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Past participle gives a passive/reduced relative meaning.",
+      "feedback_uz": "Filmlangan sahnalar ma’nosi passiv; past participle reduced relative clause hosil qiladi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-12-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "___ the interviews, the team wrote the report.",
+      "prompt_uz": "Intervyularni yig‘ib bo‘lgach, jamoa hisobot yozdi.",
+      "options": [
+        "Having completed",
+        "Completing had",
+        "To completed"
+      ],
+      "correct_index": 0,
+      "feedback_en": "Having + past participle marks an earlier completed action.",
+      "feedback_uz": "Having completed avval tugallangan ishni asosiy gapdan oldin bajarilganini ko‘rsatadi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-12-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Which clause is essential to identify the person?",
+      "prompt_uz": "Qaysi clause odamni aniqlash uchun zarur?",
+      "options": [
+        "My tutor, who works online, gave feedback.",
+        "The tutor who reviewed my draft gave feedback.",
+        "The tutor, whose office is nearby, gave feedback."
+      ],
+      "correct_index": 1,
+      "feedback_en": "The defining clause identifies which tutor is meant.",
+      "feedback_uz": "Who reviewed my draft tutorni aniqlaydi; clause olib tashlansa qaysi tutor ekani noma’lum bo‘ladi.",
+      "error_class": 0,
+      "evidence_dimension": "understanding",
+      "id": "GP-12-P06"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Review or profile",
+    "title_uz": "Sharh yoki profil",
+    "prompt_en": "Write 140–180 words reviewing an entertainment work or profiling a creator. Combine information with relative clauses and use one participle structure clearly.",
+    "prompt_uz": "Ko‘ngilochar asar haqida 140–180 so‘zli sharh yoki ijodkor profili yozing. Relative clause bilan ma’lumotlarni birlashtiring va bitta participle tuzilmasini aniq ishlating.",
+    "success_criteria": [
+      "Distinguish defining and non-defining information.",
+      "Punctuate non-defining clauses.",
+      "Omit an object relative only when grammatical.",
+      "Avoid dangling participles."
+    ],
+    "success_criteria_uz": [
+      "Relative clause qaysi referensni aniqlayotganini tekshiring.",
+      "Non-defining clause’da vergul va relative pronoun tanlovini to‘g‘ri bajaring.",
+      "Participle clause’ning mantiqiy egasini tekshiring.",
+      "Relative pronounni vazifasiga qarab tanlang va participle clause egasini asosiy gap bilan moslang."
+    ],
+    "word_count_min": 140,
+    "word_count_max": 180
+  },
+  "speaking_task": {
+    "title_en": "Recommend a creative work",
+    "title_uz": "Ijodiy asarni tavsiya qilish",
+    "prompt_en": "Recommend a film, book or performance. Add defining information about the work, extra information about its creator and one concise participle structure.",
+    "prompt_uz": "Film, kitob yoki spektaklni tavsiya qiling. Asar haqida defining ma’lumot, ijodkor haqida qo‘shimcha ma’lumot va bitta ixcham participle tuzilmasini qo‘shing.",
+    "success_criteria": [
+      "Are clauses defining or extra information as intended?",
+      "Are commas and relative pronouns accurate?",
+      "Is the participle logically attached?"
+    ],
+    "success_criteria_uz": [
+      "Defining va non-defining ma’no farqi saqlanganmi?",
+      "Relative pronoun va tinish belgilari to‘g‘rimi?",
+      "Participle clause noto‘g‘ri osilib qolmaganmi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Defining relative clauses",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Defining relative clause"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Defining relative clauses",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Defining relative clause"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Defining relative clauses",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Defining relative clauses. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Defining relative clauses. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Defining relative clause"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "Non-defining clauses and punctuation",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Non-defining clause va tinish belgilari"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "Non-defining clauses and punctuation",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Non-defining clauses and punctuation. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: Non-defining clauses and punctuation. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Non-defining clause va tinish belgilari"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Defining relative clauses",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Defining relative clause"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Defining relative clauses",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Defining relative clause"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Participles and reduced information",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Participle va qisqartirilgan ma’lumot"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Participles and reduced information",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Participle va qisqartirilgan ma’lumot"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Participles and reduced information",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Participles and reduced information. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Participles and reduced information. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Participle va qisqartirilgan ma’lumot"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Participles and reduced information",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Participles and reduced information. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Participles and reduced information. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Participle va qisqartirilgan ma’lumot"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Participles and reduced information",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Participles and reduced information. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Participles and reduced information. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Participle va qisqartirilgan ma’lumot"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Participles and reduced information",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Participles and reduced information. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Participles and reduced information. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Entertainment in original sentences.",
+          "description_uz": "Ko‘ngilochar soha mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Participle va qisqartirilgan ma’lumot"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Defining relative clauses",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Defining relative clause"
+    }
+  ],
+  "review_checkpoint": "Review 12 — Units 23–24 (book p.152)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}

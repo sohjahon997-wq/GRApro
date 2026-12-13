@@ -1,0 +1,67 @@
+{
+  "release": "GRApro Final 16.2",
+  "status": "PASS",
+  "checks_total": 163,
+  "checks_passed": 163,
+  "failures": [],
+  "counts": {
+    "opg_units": 153,
+    "support_strands": 18,
+    "diagnostic_items": 108,
+    "guided_practice_items": 108,
+    "b2_modules": 14,
+    "b2_lessons": 50,
+    "b2_grammar_practice": 91,
+    "reading_texts": 14,
+    "reading_questions": 28,
+    "listening_scripts": 14,
+    "writing_tasks": 14,
+    "speaking_tasks": 14,
+    "vocabulary_items": 210,
+    "journey_milestones": 33
+  },
+  "runtime_harness": {
+    "test_suite": "GRApro runtime logic + render harness",
+    "status": "PASS",
+    "tests": 304,
+    "passed": 304,
+    "failures": [],
+    "checks": [
+      "single learner store initialisation",
+      "one continuous path progress 33/33",
+      "18 foundation evidence gates",
+      "14 B2 module evidence gates",
+      "B2+ portfolio gate",
+      "module evidence revocation after edits",
+      "writing minimum and maximum",
+      "first-attempt history survives retries",
+      "current mastery updates after correction",
+      "spaced review requires fresh answers",
+      "spaced review closes its due interval",
+      "final portfolio word ceiling",
+      "all 18 support checkpoints render in Uzbek and English",
+      "all 14 modules render all 7 tabs in Uzbek and English",
+      "today/path/diagnostic/review/progress/sources/settings/B2+ render in both languages",
+      "source register has one Starting Test reference",
+      "Google account switch isolation",
+      "offline sign-out suppression",
+      "streak requires unique meaningful learning evidence",
+      "account switch detaches prior device push endpoint",
+      "signed-out device detects a different Google account",
+      "cloud owner marker is excluded from cloud payload and backup",
+      "profile controls and streak reward screens render in Uzbek and English",
+      "backup strips Google identity and push permissions",
+      "45 XP daily cap and 3/7/14/30 streak rewards"
+    ]
+  },
+  "browser_e2e": {
+    "status": "NOT_RUN",
+    "reason": "Browser navigation was blocked by the execution environment; this report does not claim end-to-end browser validation."
+  },
+  "public_launch_blockers": [
+    "Configure a real Google Web OAuth Client ID, authorized domain/origin and HTTPS deployment.",
+    "Set PRIVACY_CONTACT_EMAIL to an operator-controlled contact and publish the policy.",
+    "Provision PostgreSQL/session secrets; configure VAPID keys only when background push is required.",
+    "Complete independent grammar expert review and a real-student pilot before claiming validated B2+ outcomes."
+  ]
+}

@@ -1,0 +1,1274 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GRApro",
+  "stage": 6,
+  "module_id": "GP-03",
+  "order": 3,
+  "status": "author_draft_requires_independent_sme_review",
+  "title_en": "Future time and time/place prepositions",
+  "title_uz": "Kelasi zamon va vaqt/joy predloglari",
+  "vocabulary_topic_en": "Science and technology",
+  "vocabulary_topic_uz": "Fan va texnologiya",
+  "grammar_scope": "Future time; present tenses in time clauses; prepositions of time and place.",
+  "grammar_scope_uz": "Kelasi zamonni ifodalash; vaqt ergash gaplarida present shakllari; vaqt va joy predloglari.",
+  "learning_outcomes_en": [
+    "Explain the form, meaning and use of each target structure.",
+    "Choose between related forms in context and justify the choice.",
+    "Recognise the target grammar in an original reading or listening text.",
+    "Use the target grammar in independent writing and speaking.",
+    "Retrieve the knowledge after a delay and identify any recurring error pattern."
+  ],
+  "learning_outcomes_uz": [
+    "Har bir maqsadli grammatik shakl, ma’no va qo‘llanishini tushuntirish.",
+    "Kontekstda o‘xshash shakllardan to‘g‘risini tanlash va sababini izohlash.",
+    "Original reading yoki listening matnida maqsadli grammatikani aniqlash.",
+    "Maqsadli grammatikani mustaqil writing va speaking’da qo‘llash.",
+    "Vaqt o‘tgach bilimni qayta eslash va takroriy xato sababini aniqlash."
+  ],
+  "prerequisite": "GP-01 and GP-02 time-reference concepts; OPG future forms and basic preposition repair.",
+  "opg_cross_reference": "Units 22–30 and 118–125.",
+  "source_traceability": {
+    "primary": {
+      "title": "Destination B2: Grammar & Vocabulary with Answer Key",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "unit": 5,
+      "printed_grammar_page": 30,
+      "pdf_page_range": [
+        32,
+        33
+      ],
+      "scope_basis": "Future time; present tenses in time clauses; prepositions of time and place."
+    },
+    "paired_vocabulary": {
+      "unit": 6,
+      "printed_page": 36
+    },
+    "review": "Review 3 — Units 5–6 (book p.40)",
+    "review_printed_page": 40,
+    "supporting": "Oxford Practice Grammar, John Eastwood, Second Edition; unit/page cross-reference as specified in Stage 1.",
+    "supporting_opg_units": "Units 22–30 and 118–125."
+  },
+  "editorial_note": "All explanatory prose, examples, reading/listening texts and practice questions in this GRApro content pack are newly authored. The source books determine the scope and sequence; this pack does not reproduce their protected lesson text or exercises.",
+  "lessons": [
+    {
+      "title_en": "Choosing a future form",
+      "title_uz": "Kelajak shaklini tanlash",
+      "core_en": "English uses several forms to talk about the future. Choose according to intention, evidence, decision timing, arrangement or schedule.",
+      "core_uz": "Ingliz tilida kelajakni ifodalash uchun bir nechta shakl bor. Niyat, dalil, qaror qabul qilingan vaqt, kelishuv yoki jadvalga qarab tanlang.",
+      "form": "will + base verb; be going to + base verb; present continuous for arrangements; present simple for schedules.",
+      "meaning_en": "Will can express a decision made now, an offer or a prediction. Going to commonly expresses an intention or prediction based on present evidence. Present continuous often presents a fixed arrangement.",
+      "meaning_uz": "Will hozir qabul qilingan qaror, taklif yoki bashoratni bera oladi. Going to ko‘pincha niyat yoki hozirgi dalilga asoslangan bashoratni bildiradi. Present Continuous esa kelishib qo‘yilgan rejani ko‘rsatadi.",
+      "use_en": "Ask what kind of future meaning is intended before selecting a form. Some contexts allow more than one form with a different emphasis.",
+      "use_uz": "Shakl tanlashdan oldin kelajakdagi maqsadni aniqlang: qaror, niyat, dalilga asoslangan taxmin, kelishuv yoki jadval. Bir vaziyatda bir nechta shakl mumkin, ammo urg‘u farq qiladi.",
+      "contrast_en": "“I’ll answer the call” is a decision now; “I’m going to replace the router” is an intention; “We’re meeting the technician at ten” is an arrangement.",
+      "contrast_uz": "“I’ll answer the call” — hozir qabul qilingan qaror. “I’m going to replace the router” — niyat. “We’re meeting the technician at ten” — kelishilgan reja.",
+      "examples": [
+        {
+          "en": "The research team is presenting its prototype on Friday.",
+          "uz": "Tadqiqot jamoasi juma kuni prototipini taqdim etadi.",
+          "note": "Arranged event."
+        },
+        {
+          "en": "Look at the dark clouds; the launch is going to be delayed.",
+          "uz": "Qora bulutlarga qarang; uchirish kechikadiganga o‘xshaydi.",
+          "note": "Prediction based on evidence."
+        },
+        {
+          "en": "I’ll send you the updated schedule.",
+          "uz": "Sizga yangilangan jadvalni yuboraman.",
+          "note": "Decision/offer now."
+        }
+      ],
+      "watch_en": "A future time phrase does not decide the tense by itself. Identify the speaker’s intention or the type of event.",
+      "watch_uz": "Kelajak vaqtini bildiruvchi iboraning o‘zi shaklni belgilamaydi. Gapiruvchining niyati va voqea turini aniqlang.",
+      "id": "GP-03-L01",
+      "order": 1,
+      "form_uz": "Will + asosiy shakl; be going to + asosiy shakl; kelishilgan reja uchun Present Continuous; jadval uchun Present Simple ham ishlatiladi."
+    },
+    {
+      "title_en": "Future continuous and future perfect",
+      "title_uz": "Future Continuous va Future Perfect",
+      "core_en": "These forms locate an activity or completed action in relation to a future reference point.",
+      "core_uz": "Bu shakllar faoliyat yoki tugallangan ishni kelajakdagi ma’lum bir vaqtga nisbatan joylashtiradi.",
+      "form": "Future continuous: will be + verb-ing. Future perfect: will have + past participle. Future perfect continuous: will have been + verb-ing.",
+      "meaning_en": "Future continuous views an action in progress at a future time. Future perfect looks back from a future point at something completed by then. Future perfect continuous foregrounds duration up to that point.",
+      "meaning_uz": "Future Continuous kelajakdagi ma’lum paytda davom etayotgan ishni ko‘rsatadi. Future Perfect o‘sha kelajak nuqtasigacha tugagan ishni bildiradi. Future Perfect Continuous esa shu nuqtagacha bo‘lgan davomiylikni ta’kidlaydi.",
+      "use_en": "Use a clearly stated or understood future reference point such as by Friday or this time tomorrow.",
+      "use_uz": "By Friday yoki this time tomorrow kabi aniq yoki tushunarli kelajak tayanch nuqtasini belgilang. Harakat o‘sha paytda davom etadimi, undan oldin tugaydimi yoki qancha davom etgani muhimmi — shunga qarab tanlang.",
+      "contrast_en": "“At noon, I’ll be presenting” focuses on the activity at noon; “By noon, I’ll have presented” focuses on completion before noon.",
+      "contrast_uz": "“At noon, I’ll be presenting” — tush paytidagi jarayon. “By noon, I’ll have presented” — tushgacha taqdimot tugagan bo‘ladi.",
+      "examples": [
+        {
+          "en": "This time tomorrow, the developers will be testing the new system.",
+          "uz": "Ertaga shu paytda dasturchilar yangi tizimni sinab ko‘rayotgan bo‘ladi.",
+          "note": "In progress at a future point."
+        },
+        {
+          "en": "By the end of the week, we will have completed the first trial.",
+          "uz": "Hafta oxirigacha birinchi sinovni tugatgan bo‘lamiz.",
+          "note": "Completed by a future point."
+        }
+      ],
+      "watch_en": "Do not confuse “at a future time” with “by a future deadline”: the first often points to progress, the second to completion.",
+      "watch_uz": "“Kelajakdagi paytda” va “kelajakdagi muddatgacha” farqini yodda tuting: biri jarayonni, ikkinchisi tugallanishni ko‘rsatishi mumkin.",
+      "id": "GP-03-L02",
+      "order": 2,
+      "form_uz": "Future Continuous: will be + fe’l-ing. Future Perfect: will have + past participle. Future Perfect Continuous: will have been + fe’l-ing."
+    },
+    {
+      "title_en": "Present tenses in future time clauses",
+      "title_uz": "Kelajak vaqt ergash gaplarida present shakllar",
+      "core_en": "After time linkers such as when, as soon as, before, after and until, English normally uses a present form for a future meaning in the time clause.",
+      "core_uz": "When, as soon as, before, after va until kabi vaqt bog‘lovchilaridan keyingi ergash gapda kelajak ma’nosi bo‘lsa ham, odatda present shakl ishlatiladi.",
+      "form": "Main clause: future form where appropriate. Time clause: present simple, present continuous or present perfect according to meaning.",
+      "meaning_en": "The clause describes the time or completion condition for a future event; the present form does not mean the event is happening now.",
+      "meaning_uz": "Ergash gap kelajak voqeasining qachon yoki qaysi shart bajarilgandan keyin sodir bo‘lishini ko‘rsatadi. Present shakli ishlatilishi voqea hozir sodir bo‘layotganini anglatmaydi.",
+      "use_en": "Use present simple for a future event or schedule in the time clause; present perfect can emphasise completion before the next event.",
+      "use_uz": "Vaqt ergash gapida kelajak voqeasi yoki jadval uchun Present Simple; keyingi hodisadan oldin tugallanishni ta’kidlash zarur bo‘lsa Present Perfect ishlating.",
+      "contrast_en": "“I’ll message you when the meeting ends” rather than placing will directly after when.",
+      "contrast_uz": "“I’ll message you when the meeting ends” deyiladi; when dan keyin odatda will qo‘yilmaydi.",
+      "examples": [
+        {
+          "en": "We will publish the results as soon as the checks are complete.",
+          "uz": "Tekshiruvlar tugashi bilan natijalarni e’lon qilamiz.",
+          "note": "Future main clause + present time clause."
+        },
+        {
+          "en": "Please back up the files before you install the update.",
+          "uz": "Yangilanishni o‘rnatishdan oldin fayllarni zaxiralang.",
+          "note": "Time clause with present form."
+        }
+      ],
+      "watch_en": "Do not insert will automatically into every clause that refers to the future.",
+      "watch_uz": "Kelajakni bildiradigan har bir ergash gapga avtomatik ravishda will qo‘shmang.",
+      "id": "GP-03-L03",
+      "order": 3,
+      "form_uz": "Vaqt ergash gaplarida when, before, after, until, as soon as kabi bog‘lovchilardan keyin kelajak ma’nosi bo‘lsa ham, odatda Present shakli ishlatiladi."
+    },
+    {
+      "title_en": "Time and place prepositions",
+      "title_uz": "Vaqt va joy predloglari",
+      "core_en": "Prepositions organise relationships: when something happens and where it is located. Learn them as patterns with a clear reference point.",
+      "core_uz": "Predloglar munosabatni bildiradi: voqea qachon sodir bo‘ladi va narsa qayerda joylashgan. Ularni aniq tayanch nuqtasi bilan birga o‘rganing.",
+      "form": "Common time patterns: at + clock time/precise point; on + day/date; in + month/year/long period. Place patterns depend on point, surface, area and movement.",
+      "meaning_en": "A preposition expresses a relationship, not a direct one-word translation. The same preposition may appear in several fixed patterns.",
+      "meaning_uz": "Predlogning ma’nosi kontekstga bog‘liq. Bir predlog bir nechta turg‘un qolipda kelishi mumkin; uni o‘zbekchadagi bitta so‘z bilan doim tarjima qilib bo‘lmaydi.",
+      "use_en": "Use a time line and a simple map when learning; record the whole phrase rather than a preposition in isolation.",
+      "use_uz": "Vaqt chizig‘i va oddiy xaritadan foydalaning. Predlogni undan keyingi ot bilan birga yozib o‘rganing: masalan, vaqt, manzil va joy turiga qarab tanlang.",
+      "contrast_en": "“At the station” identifies a point; “on the platform” identifies a surface/area; “in the terminal” identifies an enclosed space.",
+      "contrast_uz": "“At the station” — aniq nuqta; “on the platform” — sath/hudud; “in the terminal” — ichki makon.",
+      "examples": [
+        {
+          "en": "The workshop starts at 9.30 on Thursday in Room 4.",
+          "uz": "Seminar payshanba kuni 9:30 da 4-xonada boshlanadi.",
+          "note": "Time and location pattern."
+        },
+        {
+          "en": "The service runs through the tunnel and stops near the airport.",
+          "uz": "Xizmat tunneldan o‘tadi va aeroport yaqinida to‘xtaydi.",
+          "note": "Place and movement."
+        }
+      ],
+      "watch_en": "Do not translate a preposition word by word from Uzbek. Store it with its noun or verb phrase.",
+      "watch_uz": "Predlogni o‘zbekchadan so‘zma-so‘z tarjima qilmang. Uni ot yoki fe’l birikmasi bilan birga yodlang.",
+      "id": "GP-03-L04",
+      "order": 4,
+      "form_uz": "Vaqt va joy predloglari munosabatni bildiradi; ularni ko‘pincha alohida so‘z sifatida emas, butun birikma sifatida o‘rganish kerak."
+    }
+  ],
+  "vocabulary": {
+    "topic": [
+      {
+        "term": "prototype",
+        "uz": "prototip",
+        "definition_en": "an early model used to test an idea",
+        "definition_uz": "prototip",
+        "example_en": "The prototype will be tested next month."
+      },
+      {
+        "term": "breakthrough",
+        "uz": "katta ilmiy yutuq",
+        "definition_en": "an important discovery or development",
+        "definition_uz": "katta ilmiy yutuq",
+        "example_en": "The team reported a breakthrough."
+      },
+      {
+        "term": "data set",
+        "uz": "ma’lumotlar to‘plami",
+        "definition_en": "a collection of related information",
+        "definition_uz": "ma’lumotlar to‘plami",
+        "example_en": "The data set contains three years of readings."
+      },
+      {
+        "term": "renewable",
+        "uz": "qayta tiklanuvchi",
+        "definition_en": "able to be replaced naturally",
+        "definition_uz": "qayta tiklanuvchi",
+        "example_en": "The project uses renewable energy."
+      },
+      {
+        "term": "launch",
+        "uz": "ishga tushirish / taqdimot",
+        "definition_en": "the introduction of a product or project",
+        "definition_uz": "ishga tushirish / taqdimot",
+        "example_en": "The launch is scheduled for June."
+      }
+    ],
+    "phrasal": [
+      {
+        "term": "carry out",
+        "uz": "amalga oshirmoq",
+        "definition_en": "to perform or complete a task, plan or investigation",
+        "definition_uz": "vazifa, reja yoki tadqiqotni amalga oshirmoq",
+        "example_en": "Researchers will carry out another trial."
+      },
+      {
+        "term": "roll out",
+        "uz": "bosqichma-bosqich joriy qilmoq",
+        "definition_en": "to introduce a new product or service to users",
+        "definition_uz": "yangi mahsulot yoki xizmatni foydalanuvchilarga taqdim etmoq",
+        "example_en": "The service will be rolled out in autumn."
+      },
+      {
+        "term": "phase in",
+        "uz": "asta-sekin kiritmoq",
+        "definition_en": "to introduce a change gradually over a period of time",
+        "definition_uz": "o‘zgarishni ma’lum vaqt davomida bosqichma-bosqich joriy qilmoq",
+        "example_en": "The new system will be phased in."
+      }
+    ],
+    "collocations": [
+      {
+        "term": "conduct research",
+        "uz": "tadqiqot olib bormoq",
+        "definition_en": "to carry out a planned investigation to discover or verify information",
+        "definition_uz": "ma’lumotni aniqlash yoki tekshirish uchun rejalashtirilgan tadqiqot olib bormoq",
+        "example_en": "The university will conduct research into battery storage."
+      },
+      {
+        "term": "meet a deadline",
+        "uz": "muddatga ulgurmoq",
+        "definition_en": "to finish and submit work by the required time",
+        "definition_uz": "ishni belgilangan muddatgacha tugatmoq",
+        "example_en": "The design team worked late to meet the deadline."
+      },
+      {
+        "term": "long-term forecast",
+        "uz": "uzoq muddatli prognoz",
+        "definition_en": "a prediction about conditions over an extended future period",
+        "definition_uz": "uzoq kelajak davridagi sharoit haqida bashorat",
+        "example_en": "The long-term forecast suggests warmer winters."
+      }
+    ],
+    "patterns": [
+      {
+        "term": "invest in + noun",
+        "uz": "…ga sarmoya kiritmoq",
+        "definition_en": "to put money, time or effort into something for future benefit",
+        "definition_uz": "kelajakdagi foyda uchun pul, vaqt yoki kuch sarflamoq",
+        "example_en": "The city is investing in clean transport."
+      },
+      {
+        "term": "be responsible for + noun/-ing",
+        "uz": "… uchun javobgar bo‘lmoq",
+        "definition_en": "to have a duty to manage or take care of something",
+        "definition_uz": "biror ish yoki natija uchun mas’ul bo‘lmoq",
+        "example_en": "The lab is responsible for testing the sensor."
+      }
+    ],
+    "formation": [
+      {
+        "term": "innovate → innovation → innovative",
+        "uz": "innovate / innovation / innovative",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "Innovative design can reduce waste."
+      },
+      {
+        "term": "predict → prediction → predictable",
+        "uz": "predict / prediction / predictable",
+        "definition_en": "A word-family relationship: notice the part of speech and meaning change.",
+        "definition_uz": "So‘z oilasi munosabati: so‘z turkumi va ma’no o‘zgarishiga e’tibor bering.",
+        "example_en": "The prediction was based on recent data."
+      }
+    ]
+  },
+  "reading": {
+    "title_en": "The next generation of energy storage",
+    "title_uz": "Energiyani saqlashning keyingi avlodi",
+    "text_en": "A new energy-storage laboratory is opening in September. The research team is going to test batteries that use fewer rare materials. Its first trial is already arranged: engineers are meeting the suppliers on 12 September. By the end of the year, the team will have completed three controlled tests. At this time next year, researchers will be comparing the results with those from older systems. The director says the project may change how smaller communities store renewable energy. When the first test begins, the team will publish a short safety note. Visitors can attend demonstrations at the laboratory on selected Fridays.",
+    "tasks_en": [
+      "Classify each future form as intention, arrangement, completion by a future point or activity in progress.",
+      "Find a time clause that refers to the future but uses a present form.",
+      "Identify two time/place preposition patterns and explain their reference point."
+    ],
+    "tasks_uz": [
+      "Har bir future shaklini niyat, kelishilgan reja, kelajak nuqtasigacha tugallanish yoki davom etayotgan jarayon sifatida tasniflang.",
+      "Kelajak vaqtiga tegishli bo‘lsa-da, present shakli ishlatilgan time clause’ni toping.",
+      "Vaqt/joy predloglari bilan kelgan ikki qolipni toping va ular nimani ko‘rsatishini tushuntiring."
+    ],
+    "questions": [
+      {
+        "prompt_en": "Which event is already arranged?",
+        "prompt_uz": "Qaysi tadbir oldindan kelishib qo‘yilgan?",
+        "options": [
+          "The supplier meeting on 12 September",
+          "The project changing every community",
+          "The comparison next year"
+        ],
+        "correct_index": 0,
+        "feedback_en": "The meeting has a fixed date and arrangement.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-03-R01"
+      },
+      {
+        "prompt_en": "What will be completed by the end of the year?",
+        "prompt_uz": "Yil oxirigacha nima yakunlangan bo‘ladi?",
+        "options": [
+          "Three controlled tests",
+          "All future battery research",
+          "The public demonstrations"
+        ],
+        "correct_index": 0,
+        "feedback_en": "Future perfect marks completion by the deadline.",
+        "feedback_uz": "Matndan tegishli dalilni toping va javobni aniq gap bilan asoslang.",
+        "id": "GP-03-R02"
+      }
+    ]
+  },
+  "listening": {
+    "title_en": "Project launch briefing",
+    "title_uz": "Loyiha taqdimoti",
+    "script_en": "We are going to launch the pilot in October. The first group is meeting the engineers on the third, and the public demonstration starts at ten. By the end of the month, we will have collected feedback from all participants. This time next year, the team will be evaluating the long-term results. Please arrive at the research centre by 9.45 and wait in the main hall.",
+    "tasks_en": [
+      "Identify the intention and fixed arrangement.",
+      "Find a future perfect form and a future continuous form."
+    ],
+    "tasks_uz": [
+      "Niyat va belgilangan kelishuvni aniqlang.",
+      "Future Perfect va Future Continuous shakllarini toping."
+    ]
+  },
+  "practice": [
+    {
+      "type": "mcq",
+      "prompt_en": "Look at the dark clouds. It ___ soon.",
+      "prompt_uz": "Qora bulutlarga qarang. Tez orada ... .",
+      "options": [
+        "will rain",
+        "is going to rain",
+        "rains"
+      ],
+      "correct_index": 1,
+      "feedback_en": "The prediction is based on present evidence.",
+      "feedback_uz": "Qora bulutlar hozirgi dalil; dalilga asoslangan bashorat uchun going to ishlatiladi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-03-P01"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "This time tomorrow, we ___ the prototype.",
+      "prompt_uz": "Ertaga shu paytda biz prototipni ... .",
+      "options": [
+        "will test",
+        "will be testing",
+        "will have tested"
+      ],
+      "correct_index": 1,
+      "feedback_en": "An action in progress at a future point takes future continuous.",
+      "feedback_uz": "Kelajakdagi ma’lum paytda sinov jarayoni davom etadi; Future Continuous mos.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-03-P02"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "By Friday, the team ___ the first trial.",
+      "prompt_uz": "Juma kunigacha jamoa birinchi sinovni ... .",
+      "options": [
+        "will complete",
+        "will be completing",
+        "will have completed"
+      ],
+      "correct_index": 2,
+      "feedback_en": "By + future deadline points to completion by that time.",
+      "feedback_uz": "By Friday kelajakdagi tugash muddatini bildiradi; Future Perfect shu paytgacha yakunlanishni ko‘rsatadi.",
+      "error_class": 2,
+      "evidence_dimension": "selection",
+      "id": "GP-03-P03"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "I will call you as soon as the meeting ___.",
+      "prompt_uz": "Uchrashuv ... bilan sizga qo‘ng‘iroq qilaman.",
+      "options": [
+        "will finish",
+        "finishes",
+        "would finish"
+      ],
+      "correct_index": 1,
+      "feedback_en": "A future time clause normally uses a present form.",
+      "feedback_uz": "As soon as bilan kelajak vaqt clause’ida odatda Present Simple ishlatiladi.",
+      "error_class": 1,
+      "evidence_dimension": "selection",
+      "id": "GP-03-P04"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "The seminar begins ___ Monday ___ 10.00.",
+      "prompt_uz": "Seminar dushanba kuni soat 10:00 da boshlanadi.",
+      "options": [
+        "at / on",
+        "on / at",
+        "in / at"
+      ],
+      "correct_index": 1,
+      "feedback_en": "Use on with a day and at with a clock time.",
+      "feedback_uz": "Hafta kuni uchun on, aniq soat uchun at ishlatiladi.",
+      "error_class": 3,
+      "evidence_dimension": "selection",
+      "id": "GP-03-P05"
+    },
+    {
+      "type": "mcq",
+      "prompt_en": "Which sentence presents a fixed arrangement?",
+      "prompt_uz": "Qaysi gap oldindan kelishilgan rejani bildiradi?",
+      "options": [
+        "I think the system will improve.",
+        "We are meeting the supplier at noon.",
+        "The system is going to be useful."
+      ],
+      "correct_index": 1,
+      "feedback_en": "Present continuous commonly presents an arranged future event.",
+      "feedback_uz": "Present Continuous kelishib qo‘yilgan kelajak rejasini ifodalaydi.",
+      "error_class": 2,
+      "evidence_dimension": "understanding",
+      "id": "GP-03-P06"
+    }
+  ],
+  "writing_task": {
+    "title_en": "Technology project update",
+    "title_uz": "Texnologiya loyihasi yangiligi",
+    "prompt_en": "Write 130–170 words announcing a project. Distinguish intention, arrangement, prediction and a deadline; include one time clause and accurate time/place references.",
+    "prompt_uz": "Loyiha haqida 130–170 so‘zli xabar yozing. Niyat, kelishuv, bashorat va muddatni farqlang; bitta time clause va aniq vaqt/joy predloglarini ishlating.",
+    "success_criteria": [
+      "Choose future forms by meaning, not by a memorised list.",
+      "Use present forms in future time clauses.",
+      "Use future perfect only with a future reference deadline.",
+      "Check preposition patterns."
+    ],
+    "success_criteria_uz": [
+      "Future shaklini yodlangan ro‘yxatga emas, ma’noga qarab tanlang.",
+      "Kelajak time clause’larida present shakllarini ishlating.",
+      "Future Perfect’ni kelajakdagi tayanch muddatgacha tugallanish muhim bo‘lganda qo‘llang.",
+      "Vaqt va joy predloglari birikmalarini tekshiring."
+    ],
+    "word_count_min": 130,
+    "word_count_max": 170
+  },
+  "speaking_task": {
+    "title_en": "Present a future plan",
+    "title_uz": "Kelajak rejasini taqdim etish",
+    "prompt_en": "Present a future project plan, including an intention, a fixed arrangement, a prediction and a deadline. Answer a question about timing and location.",
+    "prompt_uz": "Kelajakdagi loyiha rejasini taqdim eting: niyat, kelishilgan reja, bashorat va muddatni kiriting. Vaqt va joy haqida savolga javob bering.",
+    "success_criteria": [
+      "Are future forms chosen by communicative purpose?",
+      "Are time clauses formed appropriately?",
+      "Are time/place prepositions precise?"
+    ],
+    "success_criteria_uz": [
+      "Future shakllari to‘g‘ri ma’no bilan tanlanganmi?",
+      "Time clause ichida will ishlatilmaganmi?",
+      "Vaqt va joy predloglari aniqmi?"
+    ]
+  },
+  "day_plan": [
+    {
+      "day": 1,
+      "active_session": true,
+      "active_session_number": 1,
+      "title_en": "Context and baseline",
+      "title_uz": "Kontekst va boshlang‘ich tekshiruv",
+      "focus": "Choosing a future form",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the short context, identify what you already know, and complete a small no-notes baseline check.",
+          "description_uz": "Matnni o‘qing, oldingi bilimingizni aniqlang va kitobsiz qisqa boshlang‘ich topshiriq bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Kelajak shaklini tanlash"
+    },
+    {
+      "day": 2,
+      "active_session": true,
+      "active_session_number": 2,
+      "title_en": "Focus 1: understand",
+      "title_uz": "1-fokus: tushunish",
+      "focus": "Choosing a future form",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the first form–meaning–use explanation and say what the form helps a speaker communicate.",
+          "description_uz": "Birinchi shakl–ma’no–qo‘llanish izohini o‘rganing va bu shakl qanday ma’no yetkazishini ayting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Kelajak shaklini tanlash"
+    },
+    {
+      "day": 3,
+      "active_session": true,
+      "active_session_number": 3,
+      "title_en": "Focus 1: controlled practice",
+      "title_uz": "1-fokus: nazoratli mashq",
+      "focus": "Choosing a future form",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Choosing a future form. Complete recognition and construction items. Explain one answer rather than guessing.",
+          "description_uz": "Qayta ko‘rib chiqing: Choosing a future form. Tanib olish va shakl tuzish mashqlarini bajaring. Bitta javobni taxmin qilmay, izohlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Kelajak shaklini tanlash"
+    },
+    {
+      "day": 4,
+      "active_session": true,
+      "active_session_number": 4,
+      "title_en": "Focus 2: understand",
+      "title_uz": "2-fokus: tushunish",
+      "focus": "Future continuous and future perfect",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next contrast or structure. Compare it with the first focus using paired examples.",
+          "description_uz": "Keyingi farq yoki tuzilmani o‘rganing. Uni birinchi fokus bilan juft misollar orqali taqqoslang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Future Continuous va Future Perfect"
+    },
+    {
+      "day": 5,
+      "active_session": true,
+      "active_session_number": 5,
+      "title_en": "Focus 2: choose and build",
+      "title_uz": "2-fokus: tanlash va tuzish",
+      "focus": "Future continuous and future perfect",
+      "kind": "practice",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Future continuous and future perfect. Choose the structure in a new context, then build two original sentences.",
+          "description_uz": "Qayta ko‘rib chiqing: Future continuous and future perfect. Yangi kontekstda kerakli shaklni tanlang va ikkita original gap tuzing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Use the target grammar in a meaningful context.",
+          "description_uz": "Maqsadli grammatikani mazmunli kontekstda ishlating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Future Continuous va Future Perfect"
+    },
+    {
+      "day": 6,
+      "active_session": true,
+      "active_session_number": 6,
+      "title_en": "Reading and vocabulary",
+      "title_uz": "Reading va vocabulary",
+      "focus": "Choosing a future form",
+      "kind": "reading",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Read the module text, notice target grammar, and study the paired vocabulary patterns.",
+          "description_uz": "Modul matnini o‘qing, maqsadli grammatikani aniqlang va mavzuga oid so‘z qoliplarini o‘rganing."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Read the module text and notice the target grammar.",
+          "description_uz": "Modul matnini o‘qing va maqsadli grammatikani aniqlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Kelajak shaklini tanlash"
+    },
+    {
+      "day": 7,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Choosing a future form",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Kelajak shaklini tanlash"
+    },
+    {
+      "day": 8,
+      "active_session": true,
+      "active_session_number": 7,
+      "title_en": "Focus 3: understand",
+      "title_uz": "3-fokus: tushunish",
+      "focus": "Present tenses in future time clauses",
+      "kind": "learn",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Study the next lesson focus. Use the examples to explain the meaning in your own words.",
+          "description_uz": "Keyingi dars fokusini o‘rganing. Misollar asosida ma’noni o‘z so‘zlaringiz bilan tushuntiring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Create two original examples linked to your own context.",
+          "description_uz": "O‘z hayotingizga bog‘liq ikkita original misol yarating."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Kelajak vaqt ergash gaplaridagi present shakllar"
+    },
+    {
+      "day": 9,
+      "active_session": true,
+      "active_session_number": 8,
+      "title_en": "Mixed grammar and listening",
+      "title_uz": "Aralash grammar va listening",
+      "focus": "Time and place prepositions",
+      "kind": "listening",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Listen to the short script, identify the target forms, and complete mixed practice.",
+          "description_uz": "Qisqa audio matnni tinglang, maqsadli shakllarni aniqlang va aralash mashqlarni bajaring."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Listen to the module script and note the target forms.",
+          "description_uz": "Modul audio matnini tinglang va maqsadli shakllarni qayd eting."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Vaqt va joy predloglari"
+    },
+    {
+      "day": 10,
+      "active_session": true,
+      "active_session_number": 9,
+      "title_en": "Writing transfer",
+      "title_uz": "Writing orqali ko‘chirish",
+      "focus": "Present tenses in future time clauses",
+      "kind": "writing",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Present tenses in future time clauses. Write the module task. Prioritise accurate meaning and clear sentence relationships over complexity.",
+          "description_uz": "Qayta ko‘rib chiqing: Present tenses in future time clauses. Modul writing topshirig‘ini bajaring. Murakkablikdan ko‘ra ma’no aniqligi va gaplar munosabatiga e’tibor bering."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Write a short transfer response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa javob yozing."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Kelajak vaqt ergash gaplaridagi present shakllar"
+    },
+    {
+      "day": 11,
+      "active_session": true,
+      "active_session_number": 10,
+      "title_en": "Speaking transfer",
+      "title_uz": "Speaking orqali ko‘chirish",
+      "focus": "Time and place prepositions",
+      "kind": "speaking",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Time and place prepositions. Complete the speaking prompt aloud. Use the target grammar to communicate, not to display a rule.",
+          "description_uz": "Qayta ko‘rib chiqing: Time and place prepositions. Speaking topshirig‘ini ovoz chiqarib bajaring. Grammatikani qoidani ko‘rsatish uchun emas, fikr yetkazish uchun ishlating."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Give a short spoken response using the target grammar.",
+          "description_uz": "Maqsadli grammatikadan foydalanib qisqa og‘zaki javob bering."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Vaqt va joy predloglari"
+    },
+    {
+      "day": 12,
+      "active_session": true,
+      "active_session_number": 11,
+      "title_en": "Mixed assessment",
+      "title_uz": "Aralash baholash",
+      "focus": "Time and place prepositions",
+      "kind": "assessment",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Time and place prepositions. Complete the module quiz without notes, review explanations, and record recurring error types.",
+          "description_uz": "Qayta ko‘rib chiqing: Time and place prepositions. Modul testini daftarga qaramasdan bajaring, izohlarni ko‘ring va takroriy xato turlarini qayd eting."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete selected mixed quiz items and explain one choice.",
+          "description_uz": "Tanlangan aralash test savollarini bajaring va bitta tanlovni izohlang."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Vaqt va joy predloglari"
+    },
+    {
+      "day": 13,
+      "active_session": true,
+      "active_session_number": 12,
+      "title_en": "Delayed retrieval and reflection",
+      "title_uz": "Kechiktirilgan eslash va reflection",
+      "focus": "Time and place prepositions",
+      "kind": "retrieval",
+      "tasks": [
+        {
+          "id": "recall",
+          "minutes": 5,
+          "label_en": "Recall",
+          "label_uz": "Eslash",
+          "description_en": "Answer 2–3 no-notes prompts from the current and previous learning.",
+          "description_uz": "Joriy va oldingi o‘rganganlaringiz bo‘yicha daftarsiz 2–3 savolga javob bering."
+        },
+        {
+          "id": "learn",
+          "minutes": 12,
+          "label_en": "Grammar focus",
+          "label_uz": "Grammar fokusi",
+          "description_en": "Revisit: Time and place prepositions. Return after a gap, answer a short mixed check, and revise one weak point using evidence.",
+          "description_uz": "Qayta ko‘rib chiqing: Time and place prepositions. Tanaffusdan keyin qayting, qisqa aralash tekshiruv bajaring va dalilga tayangan holda bitta zaif nuqtani mustahkamlang."
+        },
+        {
+          "id": "practice",
+          "minutes": 10,
+          "label_en": "Practice",
+          "label_uz": "Mashq",
+          "description_en": "Complete a short recognition → choice → construction sequence.",
+          "description_uz": "Tanib olish → tanlash → gap tuzish ketma-ketligidagi qisqa mashqlarni bajaring."
+        },
+        {
+          "id": "vocab",
+          "minutes": 6,
+          "label_en": "Vocabulary",
+          "label_uz": "Lug‘at",
+          "description_en": "Use two items from Science and technology in original sentences.",
+          "description_uz": "Fan va texnologiya mavzusidan ikki birlikni original gaplarda ishlating."
+        },
+        {
+          "id": "skill",
+          "minutes": 9,
+          "label_en": "Integrated skill",
+          "label_uz": "Integratsiyalashgan ko‘nikma",
+          "description_en": "Complete a delayed mixed retrieval check.",
+          "description_uz": "Kechiktirilgan aralash eslash tekshiruvini bajaring."
+        },
+        {
+          "id": "reflect",
+          "minutes": 3,
+          "label_en": "Reflect",
+          "label_uz": "Tahlil",
+          "description_en": "Record one secure point and one point to revisit.",
+          "description_uz": "Bitta yaxshi o‘zlashtirilgan nuqta va qayta ko‘rish kerak bo‘lgan nuqtani qayd eting."
+        }
+      ],
+      "reference_minutes": 45,
+      "focus_uz": "Vaqt va joy predloglari"
+    },
+    {
+      "day": 14,
+      "active_session": false,
+      "active_session_number": null,
+      "title_en": "Recovery day",
+      "title_uz": "Tiklanish kuni",
+      "focus": "Choosing a future form",
+      "kind": "rest",
+      "tasks": [
+        {
+          "id": "rest",
+          "minutes": 0,
+          "label_en": "Recovery",
+          "label_uz": "Dam olish",
+          "description_en": "No required study. Optional short recall only if it feels useful.",
+          "description_uz": "Majburiy o‘qish yo‘q. Foydali deb bilsangiz, ixtiyoriy qisqa eslash."
+        }
+      ],
+      "reference_minutes": 0,
+      "focus_uz": "Kelajak shaklini tanlash"
+    }
+  ],
+  "review_checkpoint": "Review 3 — Units 5–6 (book p.40)",
+  "mastery_evidence": {
+    "recognition": "At least 8 scorable observations across two contexts.",
+    "understanding": "At least 4 short meaning/choice explanations.",
+    "controlled_production": "At least 6 responses across two formats.",
+    "independent_transfer": "At least two outputs in separate contexts; writing and speaking are preferred.",
+    "delayed_retrieval": "At least two checks separated in time, including one mixed check.",
+    "warning": "These are GRApro pilot evidence requirements inherited from Stage 3, not a CEFR-certified score or an independently validated mastery standard."
+  }
+}
